@@ -1,0 +1,1789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="BPSC 72 Geo" />
+  <meta name="theme-color" content="#0f766e" />
+  <link rel="manifest" href="manifest.json" />
+  <title>72nd BPSC Prelims — NCERT Class XI Geography Quiz Hub</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --card-sub: #f8fafc;
+      --pill-bg: #f1f5f9;
+      --border: #e2e8f0;
+      --border-soft: #f1f5f9;
+      --text: #0f172a;
+      --text-2: #334155;
+      --muted: #64748b;
+      --indigo: #0f766e;
+      --indigo-soft: #f0fdfa;
+      --indigo-text: #3730a3;
+      --green: #059669;
+      --green-soft: #ecfdf5;
+      --green-border: #6ee7b7;
+      --green-text: #065f46;
+      --red: #e11d48;
+      --red-soft: #fff1f2;
+      --red-border: #fda4af;
+      --red-text: #9f1239;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --amber-border: #fcd34d;
+      --amber-text: #92400e;
+      --sky-soft: #e0f2fe;
+      --sky-text: #075985;
+      --dark-btn: #0f172a;
+      --dark-btn-text: #ffffff;
+    }
+    html.dark {
+      --bg: #0b1120;
+      --card: #131c31;
+      --card-sub: #0f172a;
+      --pill-bg: #1e293b;
+      --border: #26334d;
+      --border-soft: #1e293b;
+      --text: #f1f5f9;
+      --text-2: #cbd5e1;
+      --muted: #94a3b8;
+      --indigo: #6366f1;
+      --indigo-soft: #1e1b4b;
+      --indigo-text: #c7d2fe;
+      --green: #10b981;
+      --green-soft: #064e3b;
+      --green-border: #059669;
+      --green-text: #a7f3d0;
+      --red: #f43f5e;
+      --red-soft: #4c0519;
+      --red-border: #be123c;
+      --red-text: #fecdd3;
+      --amber: #f59e0b;
+      --amber-soft: #451a03;
+      --amber-border: #b45309;
+      --amber-text: #fde68a;
+      --sky-soft: #0c4a6e;
+      --sky-text: #bae6fd;
+      --dark-btn: #e2e8f0;
+      --dark-btn-text: #0f172a;
+    }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: 40px;
+      transition: background 0.18s, color 0.18s;
+    }
+    .container { max-width: 840px; margin: 0 auto; padding: 12px; }
+    @media (min-width: 640px) { .container { padding: 20px; } }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      margin-bottom: 12px;
+    }
+    .topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      margin-bottom: 14px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+    .brand-icon {
+      width: 38px; height: 38px; border-radius: 11px; background: var(--indigo); color: #fff;
+      display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; flex-shrink: 0;
+    }
+    .brand-title { font-size: 16px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+    .brand-sub { font-size: 11.5px; color: var(--muted); font-weight: 500; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .between { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+    .badge {
+      display: inline-flex; align-items: center; padding: 2px 9px;
+      border-radius: 999px; font-size: 11px; font-weight: 700;
+    }
+    .b-indigo { background: var(--indigo-soft); color: var(--indigo-text); }
+    .b-slate { background: var(--pill-bg); color: var(--text-2); font-weight: 600; }
+    .b-amber { background: var(--amber-soft); color: var(--amber-text); }
+    .b-red { background: var(--red-soft); color: var(--red-text); }
+    .b-green { background: var(--green-soft); color: var(--green-text); }
+    .b-sky { background: var(--sky-soft); color: var(--sky-text); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      border: 1px solid var(--border); background: var(--card); color: var(--text-2);
+      padding: 8px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 600;
+      cursor: pointer; touch-action: manipulation; transition: all 0.12s;
+    }
+    .btn:active:not(:disabled) { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .btn-primary { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+    .btn-dark { background: var(--dark-btn); border-color: var(--dark-btn); color: var(--dark-btn-text); }
+    .btn-red { background: var(--red); border-color: var(--red); color: #fff; }
+    .btn-green { background: var(--green); border-color: var(--green); color: #fff; }
+    .btn-amber-on { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber-text); }
+    .btn-indigo-on { background: var(--indigo-soft); border-color: var(--indigo); color: var(--indigo-text); }
+    .seg-group {
+      display: inline-flex; background: var(--pill-bg); padding: 3px;
+      border-radius: 10px; border: 1px solid var(--border);
+    }
+    .seg-btn {
+      border: 0; background: transparent; padding: 6px 11px; border-radius: 7px;
+      font-size: 12px; font-weight: 600; color: var(--muted); cursor: pointer;
+    }
+    .seg-btn.active { background: var(--card); color: var(--indigo); box-shadow: 0 1px 2px rgba(0,0,0,0.08); }
+    .stats-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    @media (min-width: 560px) { .stats-grid { grid-template-columns: repeat(4, 1fr); } }
+    .stat-box { border-radius: 12px; padding: 10px 12px; border: 1px solid var(--border); background: var(--card-sub); }
+    .stat-box.green { background: var(--green-soft); border-color: var(--green-border); color: var(--green-text); }
+    .stat-box.red { background: var(--red-soft); border-color: var(--red-border); color: var(--red-text); }
+    .stat-box.indigo { background: var(--indigo-soft); border-color: var(--indigo); color: var(--indigo-text); }
+    .stat-box.amber { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber-text); }
+    .stat-label { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.85; }
+    .stat-val { font-size: 18px; font-weight: 800; margin-top: 2px; }
+    .action-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 14px; }
+    @media (min-width: 600px) { .action-grid { grid-template-columns: repeat(2, 1fr); } }
+    .action-tile {
+      text-align: left; background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px; cursor: pointer; transition: border-color 0.12s, transform 0.12s; color: var(--text);
+    }
+    .action-tile:hover { border-color: var(--indigo); }
+    .action-tile:active { transform: scale(0.99); }
+    .tile-title { font-size: 14px; font-weight: 800; margin-bottom: 3px; }
+    .tile-desc { font-size: 12px; color: var(--muted); }
+    .ch-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 15px;
+      margin-bottom: 10px;
+    }
+    .ch-title { font-size: 16px; font-weight: 800; margin: 4px 0 2px; }
+    .ch-sub { font-size: 12.5px; color: var(--muted); margin-bottom: 10px; }
+    .prog-track { width: 100%; height: 7px; background: var(--pill-bg); border-radius: 999px; overflow: hidden; margin-bottom: 12px; }
+    .prog-fill { height: 100%; background: var(--indigo); border-radius: 999px; transition: width 0.2s; }
+    .cat-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .cat-pill {
+      border: 0; padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      background: var(--pill-bg); color: var(--text-2); cursor: pointer;
+    }
+    .cat-pill.active { background: var(--indigo); color: #fff; }
+    .palette-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 8px; }
+    @media (min-width: 560px) { .palette-grid { grid-template-columns: repeat(10, 1fr); } }
+    .pal-btn {
+      position: relative; padding: 8px 0; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--pill-bg); color: var(--text-2); font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .pal-btn.correct { background: var(--green-soft); border-color: var(--green-border); color: var(--green-text); }
+    .pal-btn.wrong { background: var(--red-soft); border-color: var(--red-border); color: var(--red-text); }
+    .pal-btn.answered { background: var(--indigo-soft); border-color: var(--indigo); color: var(--indigo-text); }
+    .pal-btn.current { outline: 2px solid var(--indigo); outline-offset: 1px; }
+    .pal-flag {
+      position: absolute; top: -3px; right: -3px; width: 9px; height: 9px;
+      border-radius: 50%; background: #f59e0b; border: 1.5px solid var(--card);
+    }
+    .q-text { font-size: 15.5px; font-weight: 700; color: var(--text); line-height: 1.55; margin: 12px 0 12px; white-space: pre-line; }
+    .conf-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 10px; border-radius: 10px; background: var(--card-sub); border: 1px solid var(--border);
+      margin-bottom: 12px; font-size: 12px;
+    }
+    .blind-gate {
+      text-align: center; padding: 26px 16px; border: 2px dashed var(--border); border-radius: 14px;
+      background: var(--card-sub); margin: 8px 0;
+    }
+    .options { display: flex; flex-direction: column; gap: 10px; }
+    .opt-btn {
+      width: 100%; text-align: left; display: flex; align-items: flex-start; gap: 10px;
+      padding: 13px 12px; border-radius: 12px; border: 2px solid var(--border);
+      background: var(--card); color: var(--text); font-size: 14px; line-height: 1.4; cursor: pointer;
+      touch-action: manipulation;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: var(--indigo); }
+    .opt-btn.selected { border-color: var(--indigo); background: var(--indigo-soft); color: var(--indigo-text); font-weight: 600; }
+    .opt-btn.correct { border-color: var(--green); background: var(--green-soft); color: var(--green-text); font-weight: 600; }
+    .opt-btn.wrong { border-color: var(--red); background: var(--red-soft); color: var(--red-text); }
+    .opt-btn.dim { opacity: 0.6; background: var(--card-sub); }
+    .opt-letter {
+      width: 26px; height: 26px; border-radius: 7px; border: 1px solid var(--border);
+      background: var(--pill-bg); color: var(--text-2); display: inline-flex; align-items: center;
+      justify-content: center; font-size: 12px; font-weight: 800; flex-shrink: 0; margin-top: 1px;
+    }
+    .opt-btn.selected .opt-letter { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+    .opt-btn.correct .opt-letter { background: var(--green); border-color: var(--green); color: #fff; }
+    .opt-btn.wrong .opt-letter { background: var(--red); border-color: var(--red); color: #fff; }
+    .opt-mark { margin-left: auto; font-size: 12px; font-weight: 800; flex-shrink: 0; padding-left: 6px; }
+    .feedback { margin-top: 16px; border-radius: 12px; border: 1px solid var(--border); padding: 14px; }
+    .feedback.right { background: var(--green-soft); border-color: var(--green-border); }
+    .feedback.wrong { background: var(--red-soft); border-color: var(--red-border); }
+    .feedback.skip { background: var(--card-sub); border-color: var(--border); }
+    .fb-pill { font-size: 11px; font-weight: 800; text-transform: uppercase; padding: 2px 8px; border-radius: 6px; color: #fff; }
+    .fb-pill.right { background: var(--green); }
+    .fb-pill.wrong { background: var(--red); }
+    .fb-pill.skip { background: #64748b; }
+    .fb-hook {
+      margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(128,128,128,0.18);
+      font-size: 13px; color: var(--amber-text); font-weight: 600;
+    }
+    .nav-footer {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border-soft);
+    }
+    .cutoff-wrap {
+      position: relative; width: 100%; height: 14px; background: var(--pill-bg);
+      border-radius: 999px; overflow: visible; margin: 10px 0 6px;
+    }
+    .cutoff-fill { height: 100%; border-radius: 999px; transition: width 0.3s; }
+    .cutoff-marker {
+      position: absolute; top: -4px; bottom: -4px; width: 3px; background: var(--amber);
+      border-radius: 2px;
+    }
+    .hook-card {
+      border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
+      background: var(--card); margin-bottom: 8px;
+    }
+    .hook-box {
+      background: var(--amber-soft); border: 1px solid var(--amber-border); border-radius: 8px;
+      padding: 7px 10px; font-size: 12.5px; color: var(--amber-text); margin-top: 6px; font-weight: 600;
+    }
+    .search-input {
+      width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--card-sub); color: var(--text); font-size: 14px; margin-bottom: 12px; outline: none;
+    }
+    .search-input:focus { border-color: var(--indigo); }
+    .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+    .dot-amber { background: #f59e0b; }
+    .dot-slate { background: #94a3b8; }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(15,23,42,0.55); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 90; }
+    .modal-box { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 16px; max-width: 460px; width: 100%; padding: 18px; box-shadow: 0 12px 32px rgba(0,0,0,0.3); max-height: 90vh; overflow-y: auto; }
+    .sync-textarea { width: 100%; height: 84px; border: 1px solid var(--border); background: var(--card-sub); color: var(--text); border-radius: 10px; padding: 8px 10px; font-family: ui-monospace, monospace; font-size: 11.5px; resize: none; margin: 8px 0; }
+    .chk-row { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 6px; cursor: pointer; font-size: 13px; }
+    .hidden { display: none !important; }
+    .toast {
+      position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+      background: #0f172a; color: #fff; font-size: 12px; font-weight: 600;
+      padding: 10px 16px; border-radius: 999px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); z-index: 99;
+      white-space: nowrap;
+    }
+    .sprint-banner {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 12px 14px; border-radius: 14px; margin-bottom: 12px;
+      background: linear-gradient(135deg, var(--indigo-soft), var(--card));
+      border: 1.5px solid var(--indigo); cursor: pointer;
+    }
+    .day-card {
+      border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
+      background: var(--card-sub); margin-bottom: 8px;
+    }
+    .day-card.today { border: 2px solid var(--indigo); background: var(--card); }
+    .day-card.done { border-color: var(--green-border); background: var(--green-soft); }
+    .hm-row {
+      display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center;
+      padding: 10px 12px; border: 1px solid var(--border); border-radius: 11px;
+      background: var(--card-sub); margin-bottom: 7px;
+    }
+    .hm-bar-wrap { width: 100%; height: 6px; background: var(--pill-bg); border-radius: 999px; overflow: hidden; margin-top: 6px; }
+    .hm-bar { height: 100%; border-radius: 999px; transition: width 0.2s; }
+    .srs-stack { display: flex; width: 100%; height: 14px; border-radius: 999px; overflow: hidden; background: var(--pill-bg); margin: 10px 0; }
+    .srs-seg { height: 100%; transition: width 0.25s; }
+    .mini-grid-5 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+    @media (min-width: 560px) { .mini-grid-5 { grid-template-columns: repeat(5, 1fr); } }
+    .date-input {
+      padding: 5px 8px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text); font-size: 12px; font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Global Topbar -->
+    <div class="topbar">
+      <div id="btn-home-brand" class="brand" role="button" tabindex="0">
+        <div class="brand-icon">G</div>
+        <div>
+          <div class="brand-title">BPSC 72nd Geography</div>
+          <div class="brand-sub">NCERT Class XI (Physical &amp; India) · SRS &amp; Exam Hub</div>
+        </div>
+      </div>
+      <div class="row">
+        <button id="btn-nav-home" type="button" class="btn hidden">← Hub</button>
+        <button id="btn-nav-analytics" type="button" class="btn">📊 Analytics</button>
+        <button id="btn-nav-hooks" type="button" class="btn">Hooks</button>
+        <button id="btn-nav-backup" type="button" class="btn">Backup</button>
+        <button id="btn-theme" type="button" class="btn" title="Toggle Dark Mode">🌙</button>
+      </div>
+    </div>
+
+    <!-- VIEW 1: HOME DASHBOARD -->
+    <section id="view-home">
+      <div id="home-sprint-banner" class="sprint-banner" role="button" tabindex="0">
+        <div style="flex:1;min-width:200px;">
+          <div class="row" style="gap:6px;margin-bottom:3px;">
+            <span class="badge b-indigo">🚀 6-Day 1st-Attempt Sprint</span>
+            <span id="hsb-day-badge" class="badge b-amber">Day 1 / 6</span>
+          </div>
+          <div id="hsb-headline" style="font-size:13.5px;font-weight:800;">0 / 785 done · Pace needed: 131 Qs/day</div>
+          <div class="hm-bar-wrap" style="margin-top:6px;"><div id="hsb-bar" class="hm-bar" style="width:0%;background:var(--indigo);"></div></div>
+        </div>
+        <button type="button" class="btn btn-primary">Tracker &amp; Analytics →</button>
+      </div>
+      <div class="card">
+        <div class="stats-grid">
+          <div class="stat-box indigo"><div class="stat-label">Total Bank</div><div id="home-total" class="stat-val">0</div></div>
+          <div class="stat-box green"><div class="stat-label">Mastered</div><div id="home-mastered" class="stat-val">0</div></div>
+          <div class="stat-box amber"><div class="stat-label">Due Today (SRS)</div><div id="home-due" class="stat-val">0</div></div>
+          <div class="stat-box red"><div class="stat-label">Mistakes / 50-50</div><div id="home-mistakes" class="stat-val">0</div></div>
+        </div>
+      </div>
+
+      <!-- High-Impact Study Actions -->
+      <div class="action-grid">
+        <button id="tile-srs" type="button" class="action-tile">
+          <div class="tile-title">📅 Spaced Revision Queue (1d→3d→7d)</div>
+          <div id="tile-srs-desc" class="tile-desc">Drill questions due today + lucky 50-50 guesses before you forget them.</div>
+        </button>
+        <button id="tile-daily" type="button" class="action-tile">
+          <div class="tile-title">🤝 Today's Shared 20-Q Challenge</div>
+          <div id="tile-daily-desc" class="tile-desc">Same date-locked 20 questions for you &amp; your friend to compare scores.</div>
+        </button>
+        <button id="tile-custom" type="button" class="action-tile">
+          <div class="tile-title">🎛️ Custom Mock Builder</div>
+          <div class="tile-desc">Pick exact chapters, question count, Exam/Practice mode &amp; −1/3 marking.</div>
+        </button>
+        <button id="tile-mistakes" type="button" class="action-tile">
+          <div class="tile-title">🎯 Mistake, Guess &amp; Flagged Bank</div>
+          <div id="tile-mistakes-desc" class="tile-desc">Re-drill every missed, flagged, or 50-50 guessed question across chapters.</div>
+        </button>
+      </div>
+
+      <h2 style="font-size:15px;font-weight:800;margin:4px 0 10px;color:var(--text-2);">NCERT Class XI Chapters (20)</h2>
+      <div id="chapters-list"></div>
+    </section>
+
+    <!-- VIEW 2: QUIZ ENGINE -->
+    <section id="view-quiz" class="hidden">
+      <div class="card">
+        <div class="between">
+          <div>
+            <div class="badges" style="margin-bottom:4px;">
+              <span id="quiz-source-badge" class="badge b-indigo"></span>
+              <span id="quiz-timer-badge" class="badge b-slate">⏱ 00:00</span>
+              <span id="quiz-qtime-badge" class="badge b-slate">Q: 0s</span>
+            </div>
+            <h1 id="quiz-title" style="font-size:16.5px;font-weight:800;"></h1>
+          </div>
+          <div class="row">
+            <div class="seg-group" role="group">
+              <button id="btn-mode-practice" type="button" class="seg-btn active">Practice</button>
+              <button id="btn-mode-exam" type="button" class="seg-btn">Exam</button>
+            </div>
+            <button id="btn-neg-toggle" type="button" class="btn btn-amber-on">
+              <span id="neg-dot" class="dot dot-amber"></span>
+              <span>−1/3</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="stats-grid" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border-soft);">
+          <div class="stat-box"><div class="stat-label">Progress</div><div id="stat-progress" class="stat-val" style="font-size:15.5px;">0/0</div></div>
+          <div class="stat-box green"><div class="stat-label">Correct</div><div id="stat-correct" class="stat-val" style="font-size:15.5px;">0</div></div>
+          <div class="stat-box red"><div class="stat-label">Wrong</div><div id="stat-wrong" class="stat-val" style="font-size:15.5px;">0</div></div>
+          <div class="stat-box indigo"><div id="stat-score-label" class="stat-label">BPSC Net</div><div id="stat-score" class="stat-val" style="font-size:15.5px;">0.00</div></div>
+        </div>
+
+        <div id="category-tabs" class="cat-tabs"></div>
+      </div>
+
+      <div class="between" style="margin-bottom:10px;">
+        <div class="row">
+          <button id="btn-toggle-palette" type="button" class="btn">Grid</button>
+          <button id="btn-blind-toggle" type="button" class="btn">👁 Hide Options</button>
+          <button id="btn-shuffle" type="button" class="btn">Shuffle</button>
+          <button id="btn-reset" type="button" class="btn">Reset</button>
+        </div>
+        <div class="row">
+          <button id="btn-flag" type="button" class="btn">☆ Flag</button>
+          <button id="btn-finish" type="button" class="btn btn-primary">Finish &amp; Review</button>
+        </div>
+      </div>
+
+      <div id="palette-panel" class="card hidden">
+        <div style="font-size:12px;font-weight:700;color:var(--muted);">Tap any question number to jump</div>
+        <div id="palette-grid" class="palette-grid"></div>
+      </div>
+
+      <article class="card">
+        <div class="between">
+          <div class="badges">
+            <span id="q-counter" class="badge b-indigo">Q 1 / 30</span>
+            <span id="q-category" class="badge b-slate"></span>
+            <span id="q-page" class="badge b-slate"></span>
+          </div>
+          <span id="q-badge" class="badge hidden"></span>
+        </div>
+
+        <div id="q-text" class="q-text"></div>
+
+        <!-- Confidence Tagging Bar -->
+        <div class="conf-bar">
+          <span style="font-weight:700;color:var(--muted);">Confidence before answering:</span>
+          <div class="seg-group">
+            <button id="btn-conf-sure" type="button" class="seg-btn active">✓ Sure</button>
+            <button id="btn-conf-guess" type="button" class="seg-btn">🎲 50-50 Guess</button>
+          </div>
+        </div>
+
+        <!-- Blind Recall Gate -->
+        <div id="blind-gate" class="blind-gate hidden">
+          <p style="font-size:13.5px;font-weight:700;margin-bottom:10px;">Recall the answer from memory first!</p>
+          <button id="btn-reveal-options" type="button" class="btn btn-primary">Reveal A / B / C / D Options</button>
+        </div>
+
+        <div id="options-container" class="options"></div>
+
+        <div id="feedback-box" class="feedback hidden">
+          <div class="between" style="margin-bottom:6px;">
+            <div class="row">
+              <span id="feedback-status" class="fb-pill"></span>
+              <span id="feedback-ref" style="font-size:12px;color:var(--muted);font-weight:600;"></span>
+            </div>
+            <span id="feedback-srs" class="badge b-amber"></span>
+          </div>
+          <p id="feedback-explanation" style="font-size:13.5px;color:var(--text);"></p>
+          <div class="fb-hook">Memory Hook: <span id="feedback-hook" style="font-weight:500;"></span></div>
+        </div>
+
+        <div class="nav-footer">
+          <button id="btn-prev" type="button" class="btn" style="padding:10px 14px;">← Prev</button>
+          <button id="btn-next" type="button" class="btn btn-dark" style="padding:10px 18px;">Next →</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- VIEW 3: SUMMARY & ANALYTICS -->
+    <section id="view-summary" class="card hidden">
+      <div class="between" style="padding-bottom:12px;border-bottom:1px solid var(--border-soft);">
+        <div>
+          <h2 style="font-size:18px;font-weight:800;">Drill Analytics &amp; Risk Report</h2>
+          <p id="summary-subtitle" style="font-size:12.5px;color:var(--muted);margin-top:2px;"></p>
+        </div>
+        <div class="row">
+          <button id="btn-share-score" type="button" class="btn btn-green">Share Score</button>
+          <button id="btn-retry-missed" type="button" class="btn btn-red">Drill Weak Spots</button>
+          <button id="btn-back-to-quiz" type="button" class="btn">Review</button>
+        </div>
+      </div>
+
+      <div class="stats-grid" style="margin:14px 0 14px;">
+        <div class="stat-box indigo"><div class="stat-label">Net Score</div><div id="sum-net" class="stat-val">0</div></div>
+        <div class="stat-box green"><div class="stat-label">Correct</div><div id="sum-correct" class="stat-val">0</div></div>
+        <div class="stat-box red"><div class="stat-label">Wrong</div><div id="sum-wrong" class="stat-val">0</div></div>
+        <div class="stat-box amber"><div class="stat-label">Avg Time / Q</div><div id="sum-avgtime" class="stat-val">0s</div></div>
+      </div>
+
+      <!-- Cutoff Benchmark Bar -->
+      <div class="hook-card" style="margin-bottom:14px;">
+        <div class="between" style="font-size:12.5px;font-weight:700;">
+          <span>BPSC Target Cutoff Benchmark (70%)</span>
+          <span id="cutoff-verdict"></span>
+        </div>
+        <div class="cutoff-wrap">
+          <div id="cutoff-fill" class="cutoff-fill" style="width:0%;background:var(--indigo);"></div>
+          <div class="cutoff-marker" style="left:70%;" title="70% Target Cutoff"></div>
+        </div>
+        <div id="risk-analysis" style="font-size:12px;color:var(--muted);margin-top:8px;"></div>
+      </div>
+
+      <h3 style="font-size:14px;font-weight:800;margin-bottom:8px;">Missed, 50-50 Guessed, Slow (&gt;40s) &amp; Flagged Sheet</h3>
+      <div id="missed-list"></div>
+    </section>
+
+    <!-- VIEW 4: MEMORY HOOKS SHEET -->
+    <section id="view-hooks" class="hidden">
+      <div class="card">
+        <div class="between" style="margin-bottom:10px;">
+          <div>
+            <h2 style="font-size:17px;font-weight:800;">Last-Week Memory Hooks &amp; Trap Sheet</h2>
+            <p style="font-size:12px;color:var(--muted);">Searchable rapid-revision sheet across both Class XI Geography books</p>
+          </div>
+          <span id="hooks-count" class="badge b-amber">0 hooks</span>
+        </div>
+        <input id="hooks-search" type="search" class="search-input" placeholder="Search keyword (e.g. Moho, El Nino, Koppen, Karewas, Luni, Bhangar)..." />
+        <div id="hooks-list"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 5: ANALYTICS & 6-DAY SPRINT TRACKER -->
+    <section id="view-analytics" class="hidden">
+      <!-- Card 1: 6-Day 1st-Attempt Sprint Tracker -->
+      <div class="card">
+        <div class="between" style="margin-bottom:10px;">
+          <div>
+            <h2 style="font-size:17px;font-weight:800;">🚀 6-Day First-Attempt Sprint Tracker</h2>
+            <p id="sprint-sub" style="font-size:12px;color:var(--muted);">Finish all 785 questions once in 6 days (~131 Qs/day)</p>
+          </div>
+          <div class="row" style="gap:6px;">
+            <label style="font-size:11.5px;font-weight:700;color:var(--muted);">Start:
+              <input id="sprint-start-input" type="date" class="date-input" />
+            </label>
+          </div>
+        </div>
+
+        <div class="stats-grid" style="margin-bottom:12px;">
+          <div class="stat-box indigo"><div class="stat-label">1st Attempt Done</div><div id="sp-done" class="stat-val">0 / 785</div></div>
+          <div class="stat-box amber"><div class="stat-label">Sprint Day</div><div id="sp-day" class="stat-val">Day 1 / 6</div></div>
+          <div class="stat-box green"><div class="stat-label">Done Today</div><div id="sp-today" class="stat-val">0 Qs</div></div>
+          <div class="stat-box red"><div class="stat-label">Required Pace</div><div id="sp-pace" class="stat-val">131 / day</div></div>
+        </div>
+
+        <div class="between" style="font-size:12px;font-weight:700;margin-bottom:4px;">
+          <span id="sp-pct-label">0% completed</span>
+          <span id="sp-status-label" style="color:var(--muted);"></span>
+        </div>
+        <div class="cutoff-wrap" style="margin-bottom:14px;">
+          <div id="sp-overall-fill" class="cutoff-fill" style="width:0%;background:var(--indigo);"></div>
+          <div id="sp-target-marker" class="cutoff-marker" style="left:16.7%;" title="Expected pace by end of today"></div>
+        </div>
+
+        <div style="font-size:13px;font-weight:800;margin-bottom:8px;color:var(--text-2);">6-Day Balanced Chapter Roadmap (Ch. 1A → Ch. 51)</div>
+        <div id="sprint-days-list"></div>
+      </div>
+
+      <!-- Card 2: Chapter-by-Chapter Heatmap -->
+      <div class="card">
+        <div class="between" style="margin-bottom:10px;">
+          <div>
+            <h2 style="font-size:16.5px;font-weight:800;">🔥 Chapter-by-Chapter Heatmap (30 Modules)</h2>
+            <p style="font-size:12px;color:var(--muted);">Green ≥70% · Amber 50–69% · Red &lt;50% · Tap any module to drill pending/weak Qs</p>
+          </div>
+          <button id="btn-drill-weak3" type="button" class="btn btn-red">🎯 Drill Weakest 3</button>
+        </div>
+
+        <div class="between" style="margin-bottom:10px;">
+          <div class="seg-group" id="hm-sort-group">
+            <button type="button" class="seg-btn active" data-sort="weak">Weakest First</button>
+            <button type="button" class="seg-btn" data-sort="order">Ch. Order</button>
+          </div>
+          <div class="row" id="hm-filter-group" style="gap:5px;">
+            <button type="button" class="cat-pill active" data-flt="all">All (30)</button>
+            <button type="button" class="cat-pill" data-flt="unfinished">Unfinished</button>
+            <button type="button" class="cat-pill" data-flt="weak">Weak &lt;70%</button>
+          </div>
+        </div>
+        <div id="heatmap-list"></div>
+      </div>
+
+      <!-- Card 3: SRS Mastery Pipeline & Speed Diagnostics -->
+      <div class="card">
+        <div class="between" style="margin-bottom:8px;">
+          <div>
+            <h2 style="font-size:16.5px;font-weight:800;">🧠 SRS Mastery Pipeline &amp; ⏱ Speed Diagnostics</h2>
+            <p style="font-size:12px;color:var(--muted);">Spaced repetition progression (1d→3d→7d→14d) &amp; slow-question audit</p>
+          </div>
+          <button id="btn-analytics-srs" type="button" class="btn btn-primary">📅 Drill Due SRS</button>
+        </div>
+
+        <div id="srs-stack-bar" class="srs-stack"></div>
+        <div id="srs-boxes-grid" class="mini-grid-5" style="margin-bottom:14px;"></div>
+
+        <div style="padding-top:12px;border-top:1px solid var(--border-soft);">
+          <div class="between" style="margin-bottom:10px;">
+            <div style="font-size:13.5px;font-weight:800;">⏱ Speed Breakdown</div>
+            <button id="btn-drill-slow" type="button" class="btn btn-amber-on">⏱ Drill Slow (&ge;40s)</button>
+          </div>
+          <div class="stats-grid" style="margin-bottom:10px;">
+            <div class="stat-box"><div class="stat-label">Avg Time / Q</div><div id="spd-avg" class="stat-val">0s</div></div>
+            <div class="stat-box green"><div class="stat-label">Fast (&lt;20s)</div><div id="spd-fast" class="stat-val">0</div></div>
+            <div class="stat-box amber"><div class="stat-label">Moderate (20–39s)</div><div id="spd-mod" class="stat-val">0</div></div>
+            <div class="stat-box red"><div class="stat-label">Slow (&ge;40s)</div><div id="spd-slow" class="stat-val">0</div></div>
+          </div>
+          <div id="slow-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOM MOCK BUILDER MODAL -->
+    <div id="custom-modal" class="modal-backdrop hidden">
+      <div class="modal-box">
+        <div class="between" style="margin-bottom:10px;">
+          <h3 style="font-size:15px;font-weight:800;">Custom Mock Builder</h3>
+          <button id="btn-close-custom" type="button" class="btn" style="padding:4px 10px;">✕</button>
+        </div>
+        <div style="font-size:12px;font-weight:700;color:var(--muted);margin-bottom:6px;">Select Chapters:</div>
+        <div id="custom-chapters-list" style="margin-bottom:12px;"></div>
+        <div class="between" style="margin-bottom:12px;">
+          <span style="font-size:12.5px;font-weight:700;">Questions:</span>
+          <div class="seg-group" id="custom-count-group">
+            <button type="button" class="seg-btn" data-cnt="10">10</button>
+            <button type="button" class="seg-btn active" data-cnt="20">20</button>
+            <button type="button" class="seg-btn" data-cnt="30">30</button>
+            <button type="button" class="seg-btn" data-cnt="999">All</button>
+          </div>
+        </div>
+        <div class="between" style="margin-bottom:14px;">
+          <span style="font-size:12.5px;font-weight:700;">Mode:</span>
+          <div class="seg-group" id="custom-mode-group">
+            <button type="button" class="seg-btn active" data-mode="exam">Exam (−1/3)</button>
+            <button type="button" class="seg-btn" data-mode="practice">Practice</button>
+          </div>
+        </div>
+        <button id="btn-launch-custom" type="button" class="btn btn-primary" style="width:100%;padding:11px;">Launch Custom Mock</button>
+      </div>
+    </div>
+
+    <!-- BACKUP / RESTORE MODAL -->
+    <div id="backup-modal" class="modal-backdrop hidden">
+      <div class="modal-box">
+        <div class="between" style="margin-bottom:8px;">
+          <h3 style="font-size:15px;font-weight:800;">Backup &amp; Restore Progress</h3>
+          <button id="btn-close-backup" type="button" class="btn" style="padding:4px 10px;">✕</button>
+        </div>
+        <p style="font-size:12px;color:var(--muted);">Copy your sync code to WhatsApp Saved Messages or download a backup file so browser cleanup never wipes your SRS schedule, scores, or Mistake Bank.</p>
+        <textarea id="sync-code-box" class="sync-textarea" placeholder="Your sync code appears here — or paste a saved code to restore..."></textarea>
+        <div class="row" style="margin-bottom:10px;">
+          <button id="btn-copy-sync" type="button" class="btn btn-primary">Copy Sync Code</button>
+          <button id="btn-restore-sync" type="button" class="btn">Restore Code</button>
+        </div>
+        <div class="row" style="padding-top:10px;border-top:1px solid var(--border-soft);">
+          <button id="btn-download-json" type="button" class="btn">Download .json</button>
+          <label class="btn" style="cursor:pointer;">Upload .json<input id="input-upload-json" type="file" accept=".json" class="hidden" /></label>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+  </div>
+
+  <!-- Load NCERT Class XI Geography Chapter Data Files -->
+  <script src="data/fpg_ch01_discipline.js"></script>
+  <script src="data/fpg_ch02_earth_origin.js"></script>
+  <script src="data/fpg_ch03_interior.js"></script>
+  <script src="data/fpg_ch04_oceans_continents.js"></script>
+  <script src="data/fpg_ch05_geomorphic.js"></script>
+  <script src="data/fpg_ch06_landforms.js"></script>
+  <script src="data/fpg_ch07_atmosphere.js"></script>
+  <script src="data/fpg_ch08_solar_heat.js"></script>
+  <script src="data/fpg_ch09_circulation.js"></script>
+  <script src="data/fpg_ch10_water_atm.js"></script>
+  <script src="data/fpg_ch11_world_climate.js"></script>
+  <script src="data/fpg_ch12_oceans.js"></script>
+  <script src="data/fpg_ch13_ocean_movements.js"></script>
+  <script src="data/fpg_ch14_biodiversity.js"></script>
+  <script src="data/ipe_ch01_location.js"></script>
+  <script src="data/ipe_ch02_physiography.js"></script>
+  <script src="data/ipe_ch03_drainage.js"></script>
+  <script src="data/ipe_ch04_climate.js"></script>
+  <script src="data/ipe_ch05_vegetation.js"></script>
+  <script src="data/ipe_ch06_hazards.js"></script>
+
+  <script>
+    const CHAPTERS = window.BPSC_CHAPTERS || [];
+    const ALL_QUESTIONS = CHAPTERS.flatMap(ch =>
+      ch.questions.map(q => ({ ...q, chapterId: ch.id, chapterTitle: ch.title, chapterNum: ch.chapterNumber, source: ch.source }))
+    );
+
+    const STORAGE_KEY = 'bpsc72_geo_hub_state_v1';
+    const SRS_INTERVALS_DAYS = [0, 1, 3, 7, 14]; // Box 0 (missed/guess) -> 1d -> 3d -> 7d -> 14d
+
+    let store = {
+      answers: {},       // { [qId]: optIdx }
+      confidence: {},    // { [qId]: 'sure' | 'guess' }
+      qTime: {},         // { [qId]: seconds }
+      srs: {},           // { [qId]: { box: 0..4, nextDue: timestampMs } }
+      flagged: [],       // [qId]
+      firstAttempted: {}, // { [qId]: 'YYYY-MM-DD' }
+      sprintStart: '2026-12-29',
+      sprintDays: 6,
+      negativeMarking: true,
+      darkMode: false
+    };
+
+    const SPRINT_PLAN = [
+      { day: 1, title: 'Discipline, Earth Origin, Interior & Plate Tectonics', range: 'FPG Ch. 1–4', ids: ['fpg_ch01_discipline','fpg_ch02_earth_origin','fpg_ch03_interior','fpg_ch04_oceans_continents'] },
+      { day: 2, title: 'Geomorphic Processes, Landforms & Atmosphere', range: 'FPG Ch. 5–7', ids: ['fpg_ch05_geomorphic','fpg_ch06_landforms','fpg_ch07_atmosphere'] },
+      { day: 3, title: 'Heat Balance, Winds, Pressure Belts & Precipitation', range: 'FPG Ch. 8–10', ids: ['fpg_ch08_solar_heat','fpg_ch09_circulation','fpg_ch10_water_atm'] },
+      { day: 4, title: 'World Climate, Oceans, Currents & Biodiversity', range: 'FPG Ch. 11–14', ids: ['fpg_ch11_world_climate','fpg_ch12_oceans','fpg_ch13_ocean_movements','fpg_ch14_biodiversity'] },
+      { day: 5, title: 'India: Location, Physiography & Drainage System', range: 'IPE Ch. 1–3', ids: ['ipe_ch01_location','ipe_ch02_physiography','ipe_ch03_drainage'] },
+      { day: 6, title: 'India: Climate, Natural Vegetation & Hazards', range: 'IPE Ch. 4–6', ids: ['ipe_ch04_climate','ipe_ch05_vegetation','ipe_ch06_hazards'] }
+    ];
+    let analyticsState = { hmSort: 'weak', hmFilter: 'all' };
+
+    let session = {
+      view: 'home',
+      title: '',
+      sourceLabel: '',
+      mode: 'practice',
+      chapterObj: null,
+      activeCat: 'all',
+      qIds: [],
+      idx: 0,
+      submitted: false,
+      paletteOpen: false,
+      blindMode: false,
+      revealedIds: new Set(),
+      pendingConf: 'sure',
+      timerSec: 0,
+      qSec: 0,
+      timerHandle: null,
+      customCount: 20,
+      customMode: 'exam'
+    };
+
+    function loadStore() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const p = JSON.parse(raw);
+        if (p.answers && typeof p.answers === 'object') store.answers = p.answers;
+        if (p.confidence && typeof p.confidence === 'object') store.confidence = p.confidence;
+        if (p.qTime && typeof p.qTime === 'object') store.qTime = p.qTime;
+        if (p.srs && typeof p.srs === 'object') store.srs = p.srs;
+        if (Array.isArray(p.flagged)) store.flagged = p.flagged;
+        if (p.firstAttempted && typeof p.firstAttempted === 'object') store.firstAttempted = p.firstAttempted;
+        if (typeof p.sprintStart === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(p.sprintStart)) store.sprintStart = p.sprintStart;
+        if (typeof p.sprintDays === 'number' && p.sprintDays >= 1) store.sprintDays = p.sprintDays;
+        if (typeof p.negativeMarking === 'boolean') store.negativeMarking = p.negativeMarking;
+        if (typeof p.darkMode === 'boolean') store.darkMode = p.darkMode;
+      } catch (e) {}
+      // Backfill firstAttempted for any answers recorded before tracker existed
+      let backfilled = false;
+      Object.keys(store.answers).forEach(id => {
+        if (!store.firstAttempted[id]) { store.firstAttempted[id] = todayKey(); backfilled = true; }
+      });
+      if (backfilled) saveStore();
+      applyTheme();
+    }
+
+    function saveStore() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (e) {}
+    }
+
+    function applyTheme() {
+      document.documentElement.classList.toggle('dark', !!store.darkMode);
+      document.getElementById('btn-theme').textContent = store.darkMode ? '☀️' : '🌙';
+    }
+
+    function getQ(id) { return ALL_QUESTIONS.find(q => q.id === id); }
+    function getSessionQs() { return session.qIds.map(getQ).filter(Boolean); }
+    function isFlagged(id) { return store.flagged.includes(id); }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.add('hidden'), 2200);
+    }
+
+    function todayKey() {
+      const d = new Date();
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    }
+
+    function seededShuffle(arr, seedStr) {
+      let h = 2166136261;
+      for (let i = 0; i < seedStr.length; i++) {
+        h ^= seedStr.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      const out = [...arr];
+      for (let i = out.length - 1; i > 0; i--) {
+        h ^= h << 13; h ^= h >>> 17; h ^= h << 5;
+        const j = Math.abs(h) % (i + 1);
+        [out[i], out[j]] = [out[j], out[i]];
+      }
+      return out;
+    }
+
+    function updateSRS(qId, isCorrect, conf) {
+      const prev = store.srs[qId] || { box: 0, nextDue: 0 };
+      let nextBox = 1;
+      if (!isCorrect) {
+        nextBox = 1; // due in 1 day
+      } else if (conf === 'guess') {
+        nextBox = 1; // lucky guess still reviewed tomorrow
+      } else {
+        nextBox = Math.min(4, (prev.box || 0) + 1);
+      }
+      const days = SRS_INTERVALS_DAYS[nextBox] || 1;
+      const nextDue = Date.now() + days * 24 * 60 * 60 * 1000;
+      store.srs[qId] = { box: nextBox, nextDue };
+      return days;
+    }
+
+    function getDueSRSIds() {
+      const now = Date.now();
+      return ALL_QUESTIONS.filter(q => {
+        const s = store.srs[q.id];
+        const a = store.answers[q.id];
+        if (s && s.nextDue <= now) return true;
+        if (a !== undefined && a !== q.answer) return true;
+        if (a !== undefined && store.confidence[q.id] === 'guess') return true;
+        return false;
+      }).map(q => q.id);
+    }
+
+    function getMistakeAndFlaggedIds() {
+      return ALL_QUESTIONS.filter(q => {
+        const a = store.answers[q.id];
+        return (a !== undefined && a !== q.answer) || (a !== undefined && store.confidence[q.id] === 'guess') || isFlagged(q.id);
+      }).map(q => q.id);
+    }
+
+    function stopTimer() {
+      if (session.timerHandle) { clearInterval(session.timerHandle); session.timerHandle = null; }
+    }
+
+    function startTimer() {
+      stopTimer();
+      session.timerSec = 0;
+      session.qSec = 0;
+      const totalBadge = document.getElementById('quiz-timer-badge');
+      const qBadge = document.getElementById('quiz-qtime-badge');
+      totalBadge.textContent = '⏱ 00:00';
+      qBadge.textContent = 'Q: 0s';
+      session.timerHandle = setInterval(() => {
+        if (session.view !== 'quiz' || session.submitted) return;
+        session.timerSec++;
+        const q = getSessionQs()[session.idx];
+        const alreadyDone = q && session.mode === 'practice' && store.answers[q.id] !== undefined;
+        if (!alreadyDone) {
+          session.qSec++;
+          if (q) store.qTime[q.id] = (store.qTime[q.id] || 0) + 1;
+        }
+        const m = String(Math.floor(session.timerSec / 60)).padStart(2, '0');
+        const s = String(session.timerSec % 60).padStart(2, '0');
+        totalBadge.textContent = `⏱ ${m}:${s}`;
+        qBadge.textContent = `Q: ${session.qSec}s`;
+        qBadge.className = session.qSec >= 40 ? 'badge b-red' : 'badge b-slate';
+      }, 1000);
+    }
+
+    function calcStats(qs) {
+      let attempted = 0, correct = 0, wrong = 0, totalTime = 0, timedCount = 0;
+      let guessRight = 0, guessWrong = 0, sureRight = 0, sureWrong = 0;
+      qs.forEach(q => {
+        const a = store.answers[q.id];
+        if (a !== undefined) {
+          attempted++;
+          const right = a === q.answer;
+          const isGuess = store.confidence[q.id] === 'guess';
+          if (right) { correct++; if (isGuess) guessRight++; else sureRight++; }
+          else { wrong++; if (isGuess) guessWrong++; else sureWrong++; }
+        }
+        if (store.qTime[q.id]) { totalTime += store.qTime[q.id]; timedCount++; }
+      });
+      const net = store.negativeMarking ? (correct - wrong / 3) : correct;
+      const avgSec = timedCount ? Math.round(totalTime / timedCount) : 0;
+      return { total: qs.length, attempted, correct, wrong, skipped: qs.length - attempted, net, avgSec, guessRight, guessWrong, sureRight, sureWrong };
+    }
+
+    function setView(v) {
+      session.view = v;
+      if (v !== 'quiz') stopTimer();
+      document.getElementById('view-home').classList.toggle('hidden', v !== 'home');
+      document.getElementById('view-quiz').classList.toggle('hidden', v !== 'quiz');
+      document.getElementById('view-summary').classList.toggle('hidden', v !== 'summary');
+      document.getElementById('view-hooks').classList.toggle('hidden', v !== 'hooks');
+      document.getElementById('view-analytics').classList.toggle('hidden', v !== 'analytics');
+      document.getElementById('btn-nav-home').classList.toggle('hidden', v === 'home');
+      render();
+    }
+
+    function launchQuiz({ title, sourceLabel, mode, chapterObj, qIds }) {
+      session.title = title;
+      session.sourceLabel = sourceLabel;
+      session.mode = mode || 'practice';
+      session.chapterObj = chapterObj || null;
+      session.activeCat = 'all';
+      session.qIds = qIds;
+      session.idx = 0;
+      session.submitted = false;
+      session.paletteOpen = false;
+      session.revealedIds = new Set();
+      session.pendingConf = 'sure';
+      setView('quiz');
+      startTimer();
+    }
+
+    function renderHome() {
+      renderHomeSprintBanner();
+      const s = calcStats(ALL_QUESTIONS);
+      const due = getDueSRSIds();
+      const mistakes = getMistakeAndFlaggedIds();
+
+      document.getElementById('home-total').textContent = String(ALL_QUESTIONS.length);
+      document.getElementById('home-mastered').textContent = String(s.correct);
+      document.getElementById('home-due').textContent = String(due.length);
+      document.getElementById('home-mistakes').textContent = String(mistakes.length);
+
+      document.getElementById('tile-srs-desc').textContent = due.length
+        ? `${due.length} question${due.length > 1 ? 's' : ''} due for spaced revision right now.`
+        : 'All caught up! Answer questions below to build your 1d→3d→7d schedule.';
+      document.getElementById('tile-daily-desc').textContent =
+        `Date seed: ${todayKey()} — same 20 questions for you & your friend.`;
+      document.getElementById('tile-mistakes-desc').textContent = mistakes.length
+        ? `${mistakes.length} wrong, flagged, or 50-50 guessed item${mistakes.length > 1 ? 's' : ''} ready to re-drill.`
+        : 'No weak spots logged yet — start any chapter below.';
+
+      const listEl = document.getElementById('chapters-list');
+      listEl.innerHTML = '';
+      CHAPTERS.forEach(ch => {
+        const qs = ch.questions;
+        const cs = calcStats(qs);
+        const pctDone = qs.length ? Math.round((cs.attempted / qs.length) * 100) : 0;
+        const accCh = cs.attempted ? Math.round((cs.correct / cs.attempted) * 100) : 0;
+
+        const card = document.createElement('div');
+        card.className = 'ch-card';
+        card.innerHTML = `
+          <div class="between">
+            <div class="badges">
+              <span class="badge b-indigo">Ch. ${ch.chapterNumber}</span>
+              <span class="badge b-slate">${qs.length} Qs</span>
+              <span class="badge b-slate">${ch.source}</span>
+            </div>
+            <span class="badge ${cs.attempted ? 'b-green' : 'b-slate'}">${cs.attempted ? `${cs.correct}/${cs.attempted} right (${accCh}%)` : 'Not started'}</span>
+          </div>
+          <div class="ch-title">${ch.title}</div>
+          <div class="ch-sub">${ch.subtitle}</div>
+          <div class="prog-track"><div class="prog-fill" style="width:${pctDone}%"></div></div>
+          <div class="row">
+            <button type="button" class="btn btn-primary js-practice">Practice</button>
+            <button type="button" class="btn js-exam">BPSC Exam</button>
+            <button type="button" class="btn js-blind">Blind Recall</button>
+            <button type="button" class="btn js-hooks">Hooks</button>
+          </div>
+        `;
+        card.querySelector('.js-practice').addEventListener('click', () => {
+          session.blindMode = false;
+          launchQuiz({ title: `Ch. ${ch.chapterNumber}: ${ch.title}`, sourceLabel: ch.source, mode: 'practice', chapterObj: ch, qIds: qs.map(q => q.id) });
+        });
+        card.querySelector('.js-exam').addEventListener('click', () => {
+          session.blindMode = false;
+          qs.forEach(q => { delete store.answers[q.id]; delete store.qTime[q.id]; });
+          saveStore();
+          launchQuiz({ title: `Ch. ${ch.chapterNumber}: ${ch.title} (Exam)`, sourceLabel: ch.source, mode: 'exam', chapterObj: ch, qIds: qs.map(q => q.id) });
+        });
+        card.querySelector('.js-blind').addEventListener('click', () => {
+          session.blindMode = true;
+          qs.forEach(q => { delete store.answers[q.id]; delete store.qTime[q.id]; });
+          saveStore();
+          launchQuiz({ title: `Ch. ${ch.chapterNumber}: ${ch.title} (Blind Recall)`, sourceLabel: ch.source, mode: 'practice', chapterObj: ch, qIds: qs.map(q => q.id) });
+        });
+        card.querySelector('.js-hooks').addEventListener('click', () => {
+          document.getElementById('hooks-search').value = '';
+          setView('hooks');
+        });
+        listEl.appendChild(card);
+      });
+    }
+
+    function renderQuiz() {
+      document.getElementById('quiz-title').textContent = session.title;
+      document.getElementById('quiz-source-badge').textContent = session.sourceLabel;
+
+      document.getElementById('btn-mode-practice').className = session.mode === 'practice' ? 'seg-btn active' : 'seg-btn';
+      document.getElementById('btn-mode-exam').className = session.mode === 'exam' ? 'seg-btn active' : 'seg-btn';
+      document.getElementById('btn-neg-toggle').className = store.negativeMarking ? 'btn btn-amber-on' : 'btn';
+      document.getElementById('neg-dot').className = store.negativeMarking ? 'dot dot-amber' : 'dot dot-slate';
+      document.getElementById('btn-blind-toggle').className = session.blindMode ? 'btn btn-indigo-on' : 'btn';
+      document.getElementById('btn-blind-toggle').textContent = session.blindMode ? '👁 Blind ON' : '👁 Hide Options';
+
+      const qs = getSessionQs();
+      const s = calcStats(qs);
+      const revealStats = (session.mode === 'practice' || session.submitted);
+      document.getElementById('stat-progress').textContent = `${s.attempted} / ${s.total}`;
+      document.getElementById('stat-correct').textContent = revealStats ? String(s.correct) : '—';
+      document.getElementById('stat-wrong').textContent = revealStats ? String(s.wrong) : '—';
+      document.getElementById('stat-score-label').textContent = store.negativeMarking ? 'BPSC Net (−1/3)' : 'Raw Score';
+      document.getElementById('stat-score').textContent = revealStats ? s.net.toFixed(2) : 'Hidden';
+
+      const catWrap = document.getElementById('category-tabs');
+      catWrap.innerHTML = '';
+      if (session.chapterObj && session.chapterObj.categories) {
+        const allCats = [{ id: 'all', label: 'All' }, ...session.chapterObj.categories];
+        allCats.forEach(cat => {
+          const cnt = cat.id === 'all' ? session.chapterObj.questions.length : session.chapterObj.questions.filter(q => q.cat === cat.id).length;
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = session.activeCat === cat.id ? 'cat-pill active' : 'cat-pill';
+          b.textContent = `${cat.label} (${cnt})`;
+          b.addEventListener('click', () => {
+            session.activeCat = cat.id;
+            session.qIds = (cat.id === 'all' ? session.chapterObj.questions : session.chapterObj.questions.filter(q => q.cat === cat.id)).map(q => q.id);
+            session.idx = 0;
+            session.qSec = 0;
+            renderQuiz();
+          });
+          catWrap.appendChild(b);
+        });
+      }
+
+      const palPanel = document.getElementById('palette-panel');
+      palPanel.classList.toggle('hidden', !session.paletteOpen);
+      if (session.paletteOpen) {
+        const grid = document.getElementById('palette-grid');
+        grid.innerHTML = '';
+        qs.forEach((q, i) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const a = store.answers[q.id];
+          let cls = 'pal-btn';
+          if (a !== undefined) {
+            if (revealStats) cls += (a === q.answer ? ' correct' : ' wrong');
+            else cls += ' answered';
+          }
+          if (i === session.idx) cls += ' current';
+          btn.className = cls;
+          btn.textContent = String(i + 1);
+          if (isFlagged(q.id)) {
+            const d = document.createElement('span');
+            d.className = 'pal-flag';
+            btn.appendChild(d);
+          }
+          btn.addEventListener('click', () => { session.idx = i; session.qSec = 0; renderQuiz(); });
+          grid.appendChild(btn);
+        });
+      }
+
+      if (!qs.length) return;
+      if (session.idx >= qs.length) session.idx = 0;
+      const q = qs[session.idx];
+      const sel = store.answers[q.id];
+      const reveal = (session.mode === 'practice' && sel !== undefined) || session.submitted;
+
+      document.getElementById('q-counter').textContent = `Q ${session.idx + 1} / ${qs.length}`;
+      document.getElementById('q-category').textContent = q.catLabel;
+      document.getElementById('q-page').textContent = `${q.page}`;
+      const bEl = document.getElementById('q-badge');
+      if (q.badge) {
+        bEl.classList.remove('hidden');
+        bEl.textContent = q.badge;
+        const bc = q.badge === 'BPSC Trap' ? 'b-red' : q.badge === 'Mapping' ? 'b-green' : q.badge === 'Conceptual' ? 'b-amber' : 'b-sky';
+        bEl.className = 'badge ' + bc;
+      } else { bEl.classList.add('hidden'); }
+
+      document.getElementById('q-text').textContent = q.text;
+      const fBtn = document.getElementById('btn-flag');
+      const fl = isFlagged(q.id);
+      fBtn.textContent = fl ? '★ Flagged' : '☆ Flag';
+      fBtn.className = fl ? 'btn btn-amber-on' : 'btn';
+
+      // Confidence state
+      const activeConf = store.confidence[q.id] || session.pendingConf || 'sure';
+      document.getElementById('btn-conf-sure').className = activeConf === 'sure' ? 'seg-btn active' : 'seg-btn';
+      document.getElementById('btn-conf-guess').className = activeConf === 'guess' ? 'seg-btn active' : 'seg-btn';
+
+      // Blind Recall Gate
+      const hideOpts = session.blindMode && sel === undefined && !session.revealedIds.has(q.id) && !session.submitted;
+      document.getElementById('blind-gate').classList.toggle('hidden', !hideOpts);
+      const optsWrap = document.getElementById('options-container');
+      optsWrap.classList.toggle('hidden', hideOpts);
+      optsWrap.innerHTML = '';
+
+      if (!hideOpts) {
+        const letters = ['A', 'B', 'C', 'D'];
+        q.options.forEach((opt, i) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          let cls = 'opt-btn';
+          let mark = '';
+          if (reveal) {
+            if (i === q.answer) { cls += ' correct'; mark = '<span class="opt-mark" style="color:var(--green);">✓</span>'; }
+            else if (sel === i) { cls += ' wrong'; mark = '<span class="opt-mark" style="color:var(--red);">✕</span>'; }
+            else { cls += ' dim'; }
+          } else if (sel === i) { cls += ' selected'; }
+          btn.className = cls;
+          if (session.mode === 'practice' && sel !== undefined) btn.disabled = true;
+          btn.innerHTML = `<span class="opt-letter">${letters[i]}</span><span>${opt}</span>${mark}`;
+          btn.addEventListener('click', () => handleAnswer(q, i));
+          optsWrap.appendChild(btn);
+        });
+      }
+
+      const fb = document.getElementById('feedback-box');
+      if (reveal) {
+        fb.classList.remove('hidden');
+        const right = sel === q.answer;
+        const skip = sel === undefined;
+        fb.className = 'feedback ' + (right ? 'right' : (skip ? 'skip' : 'wrong'));
+        const st = document.getElementById('feedback-status');
+        st.textContent = right ? 'Correct' : (skip ? 'Unattempted' : 'Incorrect');
+        st.className = 'fb-pill ' + (right ? 'right' : (skip ? 'skip' : 'wrong'));
+        document.getElementById('feedback-ref').textContent = `${q.page} · ${store.qTime[q.id] || 0}s`;
+        const srsInfo = store.srs[q.id];
+        const days = srsInfo ? (SRS_INTERVALS_DAYS[srsInfo.box] || 1) : 1;
+        document.getElementById('feedback-srs').textContent =
+          (right && store.confidence[q.id] === 'guess') ? 'SRS: Lucky guess → Review in 1d' : `SRS: Next review in ${days}d`;
+        document.getElementById('feedback-explanation').textContent = q.explanation;
+        document.getElementById('feedback-hook').textContent = q.hook;
+      } else { fb.classList.add('hidden'); }
+
+      document.getElementById('btn-prev').disabled = session.idx === 0;
+      document.getElementById('btn-next').textContent = session.idx === qs.length - 1 ? 'Summary →' : 'Next →';
+    }
+
+    function handleAnswer(q, optIdx) {
+      if (session.mode === 'practice' && store.answers[q.id] !== undefined) return;
+      if (session.mode === 'exam' && session.submitted) return;
+      const conf = session.pendingConf || 'sure';
+      store.answers[q.id] = optIdx;
+      if (!store.firstAttempted[q.id]) store.firstAttempted[q.id] = todayKey();
+      store.confidence[q.id] = conf;
+      updateSRS(q.id, optIdx === q.answer, conf);
+      saveStore();
+      renderQuiz();
+    }
+
+    function renderSummary() {
+      const qs = getSessionQs();
+      const s = calcStats(qs);
+      const acc = s.total ? Math.round((s.correct / s.total) * 100) : 0;
+      const netPct = s.total ? Math.max(0, Math.min(100, Math.round((s.net / s.total) * 100))) : 0;
+
+      document.getElementById('summary-subtitle').textContent =
+        `${session.title} · ${s.attempted}/${s.total} attempted · ${acc}% raw accuracy`;
+      document.getElementById('sum-net').textContent = `${s.net.toFixed(2)}/${s.total}`;
+      document.getElementById('sum-correct').textContent = String(s.correct);
+      document.getElementById('sum-wrong').textContent = String(s.wrong);
+      document.getElementById('sum-avgtime').textContent = `${s.avgSec}s`;
+
+      // Cutoff bar
+      const fill = document.getElementById('cutoff-fill');
+      fill.style.width = `${netPct}%`;
+      fill.style.background = netPct >= 70 ? 'var(--green)' : (netPct >= 50 ? 'var(--amber)' : 'var(--red)');
+      document.getElementById('cutoff-verdict').textContent = netPct >= 70
+        ? `✓ Above 70% Cutoff (${netPct}%)`
+        : `${70 - netPct}% below 70% Cutoff (${netPct}%)`;
+
+      // 50-50 Risk Analysis
+      const gTotal = s.guessRight + s.guessWrong;
+      const gNet = store.negativeMarking ? (s.guessRight - s.guessWrong / 3) : s.guessRight;
+      document.getElementById('risk-analysis').textContent = gTotal
+        ? `50-50 Guess Audit: ${s.guessRight} right, ${s.guessWrong} wrong → Net ${gNet >= 0 ? '+' : ''}${gNet.toFixed(2)} marks (${gNet >= 0 ? 'educated guesses paid off' : 'over-guessing cost marks'}). Sure picks: ${s.sureRight} right, ${s.sureWrong} wrong.`
+        : `Confidence Audit: All ${s.attempted} attempted questions were marked "Sure" (${s.sureRight} right, ${s.sureWrong} wrong). Tag uncertain picks as "50-50 Guess" next run to track risk!`;
+
+      const weak = qs.filter(q =>
+        store.answers[q.id] !== q.answer ||
+        store.confidence[q.id] === 'guess' ||
+        (store.qTime[q.id] || 0) >= 40 ||
+        isFlagged(q.id)
+      );
+      const rBtn = document.getElementById('btn-retry-missed');
+      rBtn.disabled = weak.length === 0;
+      rBtn.textContent = weak.length ? `Drill Weak Spots (${weak.length})` : '100% Mastered!';
+
+      const ml = document.getElementById('missed-list');
+      ml.innerHTML = '';
+      if (!weak.length) {
+        ml.innerHTML = '<div class="feedback right" style="margin-top:0;">Clean sweep! Fast, confident, and 100% accurate.</div>';
+      } else {
+        weak.forEach(q => {
+          const a = store.answers[q.id];
+          const tags = [];
+          if (a === undefined) tags.push('<span class="badge b-slate">Skipped</span>');
+          else if (a !== q.answer) tags.push('<span class="badge b-red">Wrong</span>');
+          if (store.confidence[q.id] === 'guess') tags.push('<span class="badge b-amber">50-50 Guess</span>');
+          if ((store.qTime[q.id] || 0) >= 40) tags.push(`<span class="badge b-sky">Slow ${store.qTime[q.id]}s</span>`);
+          if (isFlagged(q.id)) tags.push('<span class="badge b-amber">★ Flagged</span>');
+
+          const c = document.createElement('div');
+          c.className = 'hook-card';
+          c.innerHTML = `
+            <div class="between" style="margin-bottom:4px;">
+              <span style="font-size:11px;font-weight:700;color:var(--muted);">Ch. ${q.chapterNum} · ${q.catLabel} · ${q.page}</span>
+              <div class="badges">${tags.join('')}</div>
+            </div>
+            <p style="font-size:13.5px;font-weight:700;margin-bottom:4px;">${q.text.split('\n')[0]}</p>
+            <p style="font-size:13px;font-weight:700;color:var(--green-text);">Answer: ${q.options[q.answer]}</p>
+            <div class="hook-box">Hook: ${q.hook}</div>
+          `;
+          ml.appendChild(c);
+        });
+      }
+    }
+
+    function renderHooks() {
+      const qStr = (document.getElementById('hooks-search').value || '').trim().toLowerCase();
+      const filtered = ALL_QUESTIONS.filter(q =>
+        !qStr ||
+        q.hook.toLowerCase().includes(qStr) ||
+        q.text.toLowerCase().includes(qStr) ||
+        q.catLabel.toLowerCase().includes(qStr) ||
+        q.chapterTitle.toLowerCase().includes(qStr)
+      );
+      document.getElementById('hooks-count').textContent = `${filtered.length} hooks`;
+      const list = document.getElementById('hooks-list');
+      list.innerHTML = '';
+      filtered.forEach(q => {
+        const c = document.createElement('div');
+        c.className = 'hook-card';
+        c.innerHTML = `
+          <div class="between" style="margin-bottom:4px;">
+            <span class="badge b-indigo">Ch. ${q.chapterNum}: ${q.chapterTitle}</span>
+            <span class="badge b-slate">${q.catLabel} · ${q.page}</span>
+          </div>
+          <div class="hook-box" style="margin-top:6px;">${q.hook}</div>
+        `;
+        list.appendChild(c);
+      });
+    }
+
+    function render() {
+      if (session.view === 'home') renderHome();
+      else if (session.view === 'quiz') renderQuiz();
+      else if (session.view === 'summary') renderSummary();
+      else if (session.view === 'hooks') renderHooks();
+      else if (session.view === 'analytics') renderAnalytics();
+    }
+
+    function parseLocalYMD(ymd) {
+      const parts = (ymd || todayKey()).split('-').map(Number);
+      return new Date(parts[0], (parts[1] || 1) - 1, parts[2] || 1);
+    }
+
+    function formatShortDate(baseDate, offsetDays) {
+      const d = new Date(baseDate.getFullYear(), baseDate.getMonth(), baseDate.getDate() + offsetDays);
+      return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+    }
+
+    function getSprintMeta() {
+      const total = ALL_QUESTIONS.length;
+      const doneCount = ALL_QUESTIONS.filter(q => store.firstAttempted[q.id] || store.answers[q.id] !== undefined).length;
+      const tKey = todayKey();
+      const todayCount = ALL_QUESTIONS.filter(q => store.firstAttempted[q.id] === tKey).length;
+      const startDate = parseLocalYMD(store.sprintStart || '2026-12-29');
+      const nowDate = parseLocalYMD(tKey);
+      const diffDays = Math.floor((nowDate - startDate) / (24 * 60 * 60 * 1000));
+      const totalDays = store.sprintDays || 6;
+      const currentDay = Math.max(1, Math.min(totalDays, diffDays + 1));
+      const daysRemaining = Math.max(1, totalDays - Math.max(0, diffDays));
+      const remainingQs = Math.max(0, total - doneCount);
+      const paceNeeded = Math.ceil(remainingQs / daysRemaining);
+      const pctDone = total ? Math.round((doneCount / total) * 100) : 0;
+      const expectedPct = Math.min(100, Math.round((currentDay / totalDays) * 100));
+      return { total, doneCount, todayCount, startDate, currentDay, totalDays, daysRemaining, remainingQs, paceNeeded, pctDone, expectedPct, diffDays };
+    }
+
+    function renderHomeSprintBanner() {
+      const m = getSprintMeta();
+      document.getElementById('hsb-day-badge').textContent = `Day ${m.currentDay} / ${m.totalDays}`;
+      document.getElementById('hsb-headline').textContent = m.remainingQs === 0
+        ? `🎉 1st Attempt Complete! (${m.doneCount}/${m.total})`
+        : `${m.doneCount} / ${m.total} done (${m.pctDone}%) · Today: ${m.todayCount} Qs · Pace: ${m.paceNeeded} Qs/day`;
+      const bar = document.getElementById('hsb-bar');
+      bar.style.width = `${m.pctDone}%`;
+      bar.style.background = m.pctDone >= m.expectedPct ? 'var(--green)' : 'var(--indigo)';
+    }
+
+    function renderAnalytics() {
+      const m = getSprintMeta();
+      const startInput = document.getElementById('sprint-start-input');
+      startInput.value = store.sprintStart || '2026-12-29';
+
+      document.getElementById('sprint-sub').textContent =
+        `${formatShortDate(m.startDate, 0)} → ${formatShortDate(m.startDate, m.totalDays - 1)} · ${m.total} total Qs across ${CHAPTERS.length} modules`;
+      document.getElementById('sp-done').textContent = `${m.doneCount} / ${m.total}`;
+      document.getElementById('sp-day').textContent = `Day ${m.currentDay} / ${m.totalDays}`;
+      document.getElementById('sp-today').textContent = `${m.todayCount} Qs`;
+      document.getElementById('sp-pace').textContent = m.remainingQs === 0 ? 'Done ✓' : `${m.paceNeeded} / day`;
+
+      document.getElementById('sp-pct-label').textContent = `${m.pctDone}% 1st-attempt complete (${m.remainingQs} left)`;
+      const deltaPct = m.pctDone - m.expectedPct;
+      document.getElementById('sp-status-label').textContent = m.remainingQs === 0
+        ? '✓ Sprint finished!'
+        : (deltaPct >= 0 ? `✓ Ahead of Day ${m.currentDay} pace (${m.expectedPct}%)` : `Target by end of Day ${m.currentDay}: ${m.expectedPct}%`);
+      const fill = document.getElementById('sp-overall-fill');
+      fill.style.width = `${m.pctDone}%`;
+      fill.style.background = m.pctDone >= m.expectedPct ? 'var(--green)' : 'var(--indigo)';
+      document.getElementById('sp-target-marker').style.left = `${m.expectedPct}%`;
+
+      // 6-Day Balanced Chapter Roadmap
+      const daysList = document.getElementById('sprint-days-list');
+      daysList.innerHTML = '';
+      SPRINT_PLAN.forEach(dp => {
+        const dayQs = ALL_QUESTIONS.filter(q => dp.ids.includes(q.chapterId));
+        const doneQs = dayQs.filter(q => store.firstAttempted[q.id] || store.answers[q.id] !== undefined);
+        const pendingQs = dayQs.filter(q => !store.firstAttempted[q.id] && store.answers[q.id] === undefined);
+        const pct = dayQs.length ? Math.round((doneQs.length / dayQs.length) * 100) : 0;
+        const isToday = dp.day === m.currentDay && m.diffDays >= 0 && m.diffDays < m.totalDays;
+        const isDone = pendingQs.length === 0 && dayQs.length > 0;
+
+        const card = document.createElement('div');
+        card.className = 'day-card' + (isDone ? ' done' : (isToday ? ' today' : ''));
+        card.innerHTML = `
+          <div class="between" style="margin-bottom:4px;">
+            <div class="badges">
+              <span class="badge ${isToday ? 'b-indigo' : 'b-slate'}">Day ${dp.day} · ${formatShortDate(m.startDate, dp.day - 1)}</span>
+              <span class="badge b-slate">${dp.range}</span>
+              ${isToday ? '<span class="badge b-amber">TODAY</span>' : ''}
+              ${isDone ? '<span class="badge b-green">DONE ✓</span>' : ''}
+            </div>
+            <span style="font-size:12px;font-weight:800;">${doneQs.length}/${dayQs.length} (${pct}%)</span>
+          </div>
+          <div class="between" style="gap:8px;margin-top:4px;">
+            <div style="font-size:12.5px;font-weight:700;color:var(--text-2);flex:1;">${dp.title}</div>
+            <button type="button" class="btn ${isDone ? '' : 'btn-primary'} js-day-drill" style="padding:5px 10px;font-size:11.5px;">
+              ${isDone ? 'Re-drill' : `Drill Pending (${pendingQs.length})`}
+            </button>
+          </div>
+          <div class="hm-bar-wrap"><div class="hm-bar" style="width:${pct}%;background:${isDone ? 'var(--green)' : 'var(--indigo)'};"></div></div>
+        `;
+        card.querySelector('.js-day-drill').addEventListener('click', () => {
+          const targetIds = pendingQs.length ? pendingQs.map(q => q.id) : dayQs.map(q => q.id);
+          if (!pendingQs.length) {
+            targetIds.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+            saveStore();
+          }
+          session.blindMode = false;
+          launchQuiz({
+            title: `Day ${dp.day} Sprint (${dp.range})`,
+            sourceLabel: `${targetIds.length} Qs · ${formatShortDate(m.startDate, dp.day - 1)}`,
+            mode: 'practice',
+            chapterObj: null,
+            qIds: targetIds
+          });
+        });
+        daysList.appendChild(card);
+      });
+
+      // Card 2: Chapter-by-Chapter Heatmap
+      const modRows = CHAPTERS.map((ch, idx) => {
+        const qs = ch.questions;
+        const st = calcStats(qs);
+        const firstDone = qs.filter(q => store.firstAttempted[q.id] || store.answers[q.id] !== undefined).length;
+        const acc = st.attempted ? Math.round((st.correct / st.attempted) * 100) : null;
+        const cov = qs.length ? Math.round((firstDone / qs.length) * 100) : 0;
+        return { ch, idx, qs, st, firstDone, acc, cov };
+      });
+
+      // Weakest 3 button logic
+      const weakBtn = document.getElementById('btn-drill-weak3');
+      const attemptedMods = modRows.filter(r => r.acc !== null).sort((a, b) => a.acc - b.acc);
+      weakBtn.onclick = () => {
+        const pickedMods = (attemptedMods.length ? attemptedMods : modRows).slice(0, 3);
+        const pool = pickedMods.flatMap(r => r.qs);
+        const weakQs = pool.filter(q => store.answers[q.id] !== q.answer);
+        const target = (weakQs.length ? weakQs : pool).map(q => q.id);
+        target.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+        saveStore();
+        session.blindMode = false;
+        launchQuiz({
+          title: `Weakest 3 Chapters Drill (${pickedMods.map(r => 'Ch.' + r.ch.chapterNumber).join(', ')})`,
+          sourceLabel: `${target.length} Qs`,
+          mode: 'practice',
+          chapterObj: null,
+          qIds: target
+        });
+      };
+
+      let shown = [...modRows];
+      if (analyticsState.hmFilter === 'unfinished') shown = shown.filter(r => r.firstDone < r.qs.length);
+      else if (analyticsState.hmFilter === 'weak') shown = shown.filter(r => r.acc !== null && r.acc < 70);
+
+      if (analyticsState.hmSort === 'weak') {
+        shown.sort((a, b) => {
+          const av = a.acc === null ? 999 : a.acc;
+          const bv = b.acc === null ? 999 : b.acc;
+          return av - bv || a.cov - b.cov;
+        });
+      }
+
+      const hmList = document.getElementById('heatmap-list');
+      hmList.innerHTML = '';
+      if (!shown.length) {
+        hmList.innerHTML = '<div style="font-size:12.5px;color:var(--muted);padding:10px 0;">No modules match this filter yet.</div>';
+      } else {
+        shown.forEach(r => {
+          const color = r.acc === null ? 'var(--muted)' : (r.acc >= 70 ? 'var(--green)' : (r.acc >= 50 ? 'var(--amber)' : 'var(--red)'));
+          const badgeCls = r.acc === null ? 'b-slate' : (r.acc >= 70 ? 'b-green' : (r.acc >= 50 ? 'b-amber' : 'b-red'));
+          const row = document.createElement('div');
+          row.className = 'hm-row';
+          row.innerHTML = `
+            <div>
+              <div class="between" style="gap:6px;">
+                <span style="font-size:13px;font-weight:800;">Ch. ${r.ch.chapterNumber} · ${r.ch.title.replace(/ \(Expanded Standalone\)| \(Standalone\)/g, '')}</span>
+                <span class="badge ${badgeCls}">${r.acc === null ? 'Unseen' : `${r.acc}% · Net ${r.st.net.toFixed(1)}`}</span>
+              </div>
+              <div style="font-size:11.5px;color:var(--muted);margin-top:2px;">Coverage: ${r.firstDone}/${r.qs.length} (${r.cov}%) · Right: ${r.st.correct} · Wrong: ${r.st.wrong}</div>
+              <div class="hm-bar-wrap"><div class="hm-bar" style="width:${r.acc === null ? r.cov : r.acc}%;background:${color};"></div></div>
+            </div>
+            <button type="button" class="btn js-hm-drill" style="padding:6px 10px;font-size:11.5px;">Drill</button>
+          `;
+          row.querySelector('.js-hm-drill').addEventListener('click', () => {
+            const pend = r.qs.filter(q => store.answers[q.id] === undefined || store.answers[q.id] !== q.answer);
+            const ids = (pend.length ? pend : r.qs).map(q => q.id);
+            session.blindMode = false;
+            launchQuiz({ title: `Ch. ${r.ch.chapterNumber}: ${r.ch.title}`, sourceLabel: r.ch.source, mode: 'practice', chapterObj: r.ch, qIds: ids });
+          });
+          hmList.appendChild(row);
+        });
+      }
+
+      // Card 3: SRS Mastery Pipeline & Speed Diagnostics
+      const boxes = [0, 0, 0, 0, 0]; // 0=Unseen, 1=Box1(1d), 2=Box2(3d), 3=Box3(7d), 4=Box4(14d)
+      ALL_QUESTIONS.forEach(q => {
+        const s = store.srs[q.id];
+        if (!s || !s.box) boxes[0]++;
+        else boxes[Math.min(4, s.box)]++;
+      });
+      const srsColors = ['#94a3b8', '#e11d48', '#d97706', '#4f46e5', '#059669'];
+      const srsLabels = ['Unseen', 'Box 1 (1d)', 'Box 2 (3d)', 'Box 3 (7d)', 'Mastered (14d)'];
+      const stackBar = document.getElementById('srs-stack-bar');
+      stackBar.innerHTML = boxes.map((cnt, i) => {
+        const w = ALL_QUESTIONS.length ? (cnt / ALL_QUESTIONS.length) * 100 : 0;
+        return `<div class="srs-seg" style="width:${w}%;background:${srsColors[i]};" title="${srsLabels[i]}: ${cnt}"></div>`;
+      }).join('');
+
+      const srsGrid = document.getElementById('srs-boxes-grid');
+      const boxCls = ['', 'red', 'amber', 'indigo', 'green'];
+      srsGrid.innerHTML = boxes.map((cnt, i) => `
+        <div class="stat-box ${boxCls[i]}" style="padding:8px 10px;">
+          <div class="stat-label">${srsLabels[i]}</div>
+          <div class="stat-val" style="font-size:15.5px;">${cnt}</div>
+        </div>
+      `).join('');
+
+      const dueIds = getDueSRSIds();
+      const srsBtn = document.getElementById('btn-analytics-srs');
+      srsBtn.textContent = dueIds.length ? `📅 Drill Due SRS (${dueIds.length})` : '✓ SRS Caught Up';
+      srsBtn.disabled = dueIds.length === 0;
+      srsBtn.onclick = () => {
+        dueIds.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+        saveStore();
+        session.blindMode = false;
+        launchQuiz({ title: 'Spaced Revision Queue (Due Today)', sourceLabel: `${dueIds.length} SRS Due`, mode: 'practice', chapterObj: null, qIds: dueIds });
+      };
+
+      // Speed Diagnostics
+      let fast = 0, mod = 0, slow = 0, sumT = 0, timedCnt = 0;
+      const slowQs = [];
+      ALL_QUESTIONS.forEach(q => {
+        const t = store.qTime[q.id] || 0;
+        if (t > 0) {
+          sumT += t; timedCnt++;
+          if (t < 20) fast++;
+          else if (t < 40) mod++;
+          else { slow++; slowQs.push({ q, t }); }
+        }
+      });
+      slowQs.sort((a, b) => b.t - a.t);
+      document.getElementById('spd-avg').textContent = timedCnt ? `${Math.round(sumT / timedCnt)}s` : '—';
+      document.getElementById('spd-fast').textContent = String(fast);
+      document.getElementById('spd-mod').textContent = String(mod);
+      document.getElementById('spd-slow').textContent = String(slow);
+
+      const slowBtn = document.getElementById('btn-drill-slow');
+      slowBtn.disabled = slowQs.length === 0;
+      slowBtn.textContent = slowQs.length ? `⏱ Drill Slow (${slowQs.length})` : '⏱ No Slow Qs Yet';
+      slowBtn.onclick = () => {
+        const ids = slowQs.map(x => x.q.id);
+        ids.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+        saveStore();
+        session.blindMode = false;
+        launchQuiz({ title: `Slow Questions Drill (${ids.length} Qs ≥40s)`, sourceLabel: 'Speed Drill', mode: 'practice', chapterObj: null, qIds: ids });
+      };
+
+      const slowList = document.getElementById('slow-list');
+      slowList.innerHTML = '';
+      if (slowQs.length) {
+        slowQs.slice(0, 5).forEach(({ q, t }) => {
+          const d = document.createElement('div');
+          d.className = 'hook-card';
+          d.innerHTML = `
+            <div class="between" style="margin-bottom:3px;">
+              <span style="font-size:11px;font-weight:700;color:var(--muted);">Ch. ${q.chapterNum} · ${q.page}</span>
+              <span class="badge b-red">⏱ ${t}s</span>
+            </div>
+            <div style="font-size:12.5px;font-weight:700;">${q.text.split('\n')[0]}</div>
+          `;
+          slowList.appendChild(d);
+        });
+      }
+    }
+
+    // --- NAVIGATION & GLOBAL CONTROLS ---
+    document.getElementById('btn-home-brand').addEventListener('click', () => setView('home'));
+    document.getElementById('btn-nav-home').addEventListener('click', () => setView('home'));
+    document.getElementById('btn-nav-analytics').addEventListener('click', () => setView('analytics'));
+    document.getElementById('home-sprint-banner').addEventListener('click', () => setView('analytics'));
+    document.getElementById('sprint-start-input').addEventListener('change', (e) => {
+      if (e.target.value) { store.sprintStart = e.target.value; saveStore(); renderAnalytics(); showToast('Sprint start date updated'); }
+    });
+    document.querySelectorAll('#hm-sort-group .seg-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#hm-sort-group .seg-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        analyticsState.hmSort = btn.dataset.sort;
+        renderAnalytics();
+      });
+    });
+    document.querySelectorAll('#hm-filter-group .cat-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#hm-filter-group .cat-pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        analyticsState.hmFilter = btn.dataset.flt;
+        renderAnalytics();
+      });
+    });
+    document.getElementById('btn-nav-hooks').addEventListener('click', () => setView('hooks'));
+    document.getElementById('hooks-search').addEventListener('input', renderHooks);
+
+    document.getElementById('btn-theme').addEventListener('click', () => {
+      store.darkMode = !store.darkMode;
+      saveStore();
+      applyTheme();
+    });
+
+    // Home Tiles
+    document.getElementById('tile-srs').addEventListener('click', () => {
+      const ids = getDueSRSIds();
+      if (!ids.length) { showToast('No SRS questions due today!'); return; }
+      ids.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+      saveStore();
+      session.blindMode = false;
+      launchQuiz({ title: 'Spaced Revision Queue (Due Today)', sourceLabel: `${ids.length} SRS Due`, mode: 'practice', chapterObj: null, qIds: ids });
+    });
+
+    document.getElementById('tile-daily').addEventListener('click', () => {
+      const seed = todayKey();
+      const shuffled = seededShuffle(ALL_QUESTIONS.map(q => q.id), 'BPSC72_' + seed);
+      const picked = shuffled.slice(0, Math.min(20, shuffled.length));
+      picked.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+      saveStore();
+      session.blindMode = false;
+      launchQuiz({ title: `Daily Shared Challenge (${seed})`, sourceLabel: `Same ${picked.length} Qs for both`, mode: 'exam', chapterObj: null, qIds: picked });
+    });
+
+    document.getElementById('tile-mistakes').addEventListener('click', () => {
+      const ids = getMistakeAndFlaggedIds();
+      if (!ids.length) { showToast('No weak spots logged yet!'); return; }
+      ids.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+      saveStore();
+      session.blindMode = false;
+      launchQuiz({ title: 'Mistake, 50-50 & Flagged Bank', sourceLabel: `${ids.length} Weak Spots`, mode: 'practice', chapterObj: null, qIds: ids });
+    });
+
+    // Custom Mock Builder
+    document.getElementById('tile-custom').addEventListener('click', () => {
+      const list = document.getElementById('custom-chapters-list');
+      list.innerHTML = '';
+      CHAPTERS.forEach(ch => {
+        const lbl = document.createElement('label');
+        lbl.className = 'chk-row';
+        lbl.innerHTML = `<input type="checkbox" value="${ch.id}" checked /> <span><strong>Ch. ${ch.chapterNumber}:</strong> ${ch.title} (${ch.questions.length} Qs)</span>`;
+        list.appendChild(lbl);
+      });
+      document.getElementById('custom-modal').classList.remove('hidden');
+    });
+    document.getElementById('btn-close-custom').addEventListener('click', () => document.getElementById('custom-modal').classList.add('hidden'));
+    document.getElementById('custom-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'custom-modal') document.getElementById('custom-modal').classList.add('hidden');
+    });
+    document.querySelectorAll('#custom-count-group .seg-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#custom-count-group .seg-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        session.customCount = Number(btn.dataset.cnt);
+      });
+    });
+    document.querySelectorAll('#custom-mode-group .seg-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#custom-mode-group .seg-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        session.customMode = btn.dataset.mode;
+      });
+    });
+    document.getElementById('btn-launch-custom').addEventListener('click', () => {
+      const checked = Array.from(document.querySelectorAll('#custom-chapters-list input:checked')).map(i => i.value);
+      if (!checked.length) { showToast('Pick at least one chapter'); return; }
+      let pool = ALL_QUESTIONS.filter(q => checked.includes(q.chapterId)).map(q => q.id);
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+      const picked = pool.slice(0, Math.min(session.customCount, pool.length));
+      picked.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+      saveStore();
+      document.getElementById('custom-modal').classList.add('hidden');
+      session.blindMode = false;
+      launchQuiz({ title: `Custom Mock (${picked.length} Qs)`, sourceLabel: `${checked.length} Chapter(s)`, mode: session.customMode, chapterObj: null, qIds: picked });
+    });
+
+    // Quiz Controls
+    document.getElementById('btn-mode-practice').addEventListener('click', () => {
+      session.mode = 'practice'; session.submitted = false; showToast('Practice Mode ON'); renderQuiz();
+    });
+    document.getElementById('btn-mode-exam').addEventListener('click', () => {
+      session.mode = 'exam'; session.submitted = false; showToast('Exam Mode ON'); renderQuiz();
+    });
+    document.getElementById('btn-neg-toggle').addEventListener('click', () => {
+      store.negativeMarking = !store.negativeMarking; saveStore();
+      showToast(store.negativeMarking ? 'BPSC −1/3 negative ON' : 'Negative marking OFF'); renderQuiz();
+    });
+    document.getElementById('btn-blind-toggle').addEventListener('click', () => {
+      session.blindMode = !session.blindMode;
+      showToast(session.blindMode ? 'Blind Recall ON: options hidden first' : 'Blind Recall OFF');
+      renderQuiz();
+    });
+    document.getElementById('btn-reveal-options').addEventListener('click', () => {
+      const q = getSessionQs()[session.idx];
+      if (q) session.revealedIds.add(q.id);
+      renderQuiz();
+    });
+    document.getElementById('btn-conf-sure').addEventListener('click', () => {
+      const q = getSessionQs()[session.idx];
+      session.pendingConf = 'sure';
+      if (q && store.answers[q.id] === undefined) store.confidence[q.id] = 'sure';
+      renderQuiz();
+    });
+    document.getElementById('btn-conf-guess').addEventListener('click', () => {
+      const q = getSessionQs()[session.idx];
+      session.pendingConf = 'guess';
+      if (q && store.answers[q.id] === undefined) store.confidence[q.id] = 'guess';
+      renderQuiz();
+    });
+    document.getElementById('btn-toggle-palette').addEventListener('click', () => {
+      session.paletteOpen = !session.paletteOpen; renderQuiz();
+    });
+    document.getElementById('btn-shuffle').addEventListener('click', () => {
+      const arr = [...session.qIds];
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      session.qIds = arr; session.idx = 0; session.qSec = 0; showToast('Shuffled'); renderQuiz();
+    });
+    document.getElementById('btn-reset').addEventListener('click', () => {
+      session.qIds.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+      session.submitted = false; session.idx = 0; session.qSec = 0; session.revealedIds = new Set();
+      saveStore(); showToast('Current set reset'); renderQuiz();
+    });
+    document.getElementById('btn-flag').addEventListener('click', () => {
+      const q = getSessionQs()[session.idx];
+      if (!q) return;
+      if (isFlagged(q.id)) store.flagged = store.flagged.filter(x => x !== q.id);
+      else store.flagged.push(q.id);
+      saveStore(); renderQuiz();
+    });
+    document.getElementById('btn-prev').addEventListener('click', () => {
+      if (session.idx > 0) { session.idx--; session.qSec = 0; session.pendingConf = 'sure'; renderQuiz(); }
+    });
+    document.getElementById('btn-next').addEventListener('click', () => {
+      if (session.idx < getSessionQs().length - 1) { session.idx++; session.qSec = 0; session.pendingConf = 'sure'; renderQuiz(); }
+      else { session.submitted = true; setView('summary'); }
+    });
+    document.getElementById('btn-finish').addEventListener('click', () => {
+      session.submitted = true; setView('summary');
+    });
+    document.getElementById('btn-back-to-quiz').addEventListener('click', () => setView('quiz'));
+    document.getElementById('btn-retry-missed').addEventListener('click', () => {
+      const ids = getSessionQs().filter(q =>
+        store.answers[q.id] !== q.answer || store.confidence[q.id] === 'guess' || isFlagged(q.id)
+      ).map(q => q.id);
+      if (!ids.length) return;
+      ids.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
+      saveStore();
+      launchQuiz({ title: 'Weak Spots & 50-50 Re-Drill', sourceLabel: `${ids.length} Weak Spots`, mode: 'practice', chapterObj: null, qIds: ids });
+    });
+
+    // Share Score Card (WhatsApp friendly)
+    document.getElementById('btn-share-score').addEventListener('click', () => {
+      const qs = getSessionQs();
+      const s = calcStats(qs);
+      const acc = s.total ? Math.round((s.correct / s.total) * 100) : 0;
+      const msg = `BPSC 72nd Geography Quiz — ${session.title}\nNet Score: ${s.net.toFixed(2)}/${s.total} (${store.negativeMarking ? '−1/3 neg' : 'raw'})\nCorrect: ${s.correct} | Wrong: ${s.wrong} | Accuracy: ${acc}%\nAvg Speed: ${s.avgSec}s/Q`;
+      try { navigator.clipboard.writeText(msg); } catch (e) {}
+      showToast('Score summary copied — paste on WhatsApp!');
+    });
+
+    // Backup & Restore
+    function encodeSync() {
+      return btoa(unescape(encodeURIComponent(JSON.stringify(store))));
+    }
+    function applyImportedData(p) {
+      if (!p || typeof p !== 'object') throw new Error('invalid');
+      if (p.answers && typeof p.answers === 'object') store.answers = p.answers;
+      if (p.confidence && typeof p.confidence === 'object') store.confidence = p.confidence;
+      if (p.qTime && typeof p.qTime === 'object') store.qTime = p.qTime;
+      if (p.srs && typeof p.srs === 'object') store.srs = p.srs;
+      if (Array.isArray(p.flagged)) store.flagged = p.flagged;
+      if (p.firstAttempted && typeof p.firstAttempted === 'object') store.firstAttempted = p.firstAttempted;
+      if (typeof p.sprintStart === 'string') store.sprintStart = p.sprintStart;
+      if (typeof p.sprintDays === 'number') store.sprintDays = p.sprintDays;
+      if (typeof p.negativeMarking === 'boolean') store.negativeMarking = p.negativeMarking;
+      saveStore();
+      render();
+      document.getElementById('backup-modal').classList.add('hidden');
+      showToast('Progress, SRS & Mistake Bank restored!');
+    }
+    document.getElementById('btn-nav-backup').addEventListener('click', () => {
+      document.getElementById('sync-code-box').value = encodeSync();
+      document.getElementById('backup-modal').classList.remove('hidden');
+    });
+    document.getElementById('btn-close-backup').addEventListener('click', () => document.getElementById('backup-modal').classList.add('hidden'));
+    document.getElementById('backup-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'backup-modal') document.getElementById('backup-modal').classList.add('hidden');
+    });
+    document.getElementById('btn-copy-sync').addEventListener('click', () => {
+      const box = document.getElementById('sync-code-box');
+      box.value = encodeSync();
+      box.select();
+      try { navigator.clipboard.writeText(box.value); } catch (e) { try { document.execCommand('copy'); } catch (e2) {} }
+      showToast('Sync code copied — save in WhatsApp!');
+    });
+    document.getElementById('btn-restore-sync').addEventListener('click', () => {
+      const raw = (document.getElementById('sync-code-box').value || '').trim();
+      try {
+        const parsed = raw.startsWith('{') ? JSON.parse(raw) : JSON.parse(decodeURIComponent(escape(atob(raw))));
+        applyImportedData(parsed);
+      } catch (e) { showToast('Invalid sync code'); }
+    });
+    document.getElementById('btn-download-json').addEventListener('click', () => {
+      const blob = new Blob([JSON.stringify(store, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'bpsc72_quiz_backup.json';
+      a.click();
+      showToast('Backup JSON downloaded');
+    });
+    document.getElementById('input-upload-json').addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try { applyImportedData(JSON.parse(reader.result)); }
+        catch (err) { showToast('Invalid backup JSON file'); }
+      };
+      reader.readAsText(file);
+      e.target.value = '';
+    });
+
+    // Keyboard shortcuts
+    document.addEventListener('keydown', (e) => {
+      if (session.view !== 'quiz') return;
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+      const key = e.key.toLowerCase();
+      const q = getSessionQs()[session.idx];
+      if (!q) return;
+      const map = { a: 0, b: 1, c: 2, d: 3, '1': 0, '2': 1, '3': 2, '4': 3 };
+      if (key in map) handleAnswer(q, map[key]);
+      else if (e.key === 'ArrowRight' || e.key === 'Enter') document.getElementById('btn-next').click();
+      else if (e.key === 'ArrowLeft') document.getElementById('btn-prev').click();
+      else if (key === 'f') document.getElementById('btn-flag').click();
+      else if (key === 'g') { session.pendingConf = session.pendingConf === 'guess' ? 'sure' : 'guess'; renderQuiz(); }
+    });
+
+    // Register Offline Service Worker
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
+
+    loadStore();
+    render();
+  </script>
+</body>
+</html>
