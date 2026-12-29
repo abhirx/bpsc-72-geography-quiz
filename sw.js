@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bpsc72-geo-quiz-hub-v3';
+const CACHE_NAME = 'bpsc72-geo-quiz-hub-v4';
 const ASSETS = [
   './',
   './index.html',
@@ -22,7 +22,10 @@ const ASSETS = [
   './data/ipe_ch03_drainage.js',
   './data/ipe_ch04_climate.js',
   './data/ipe_ch05_vegetation.js',
-  './data/ipe_ch06_hazards.js'
+  './data/ipe_ch06_hazards.js',
+  './data/pyq_ch21_upsc_statement_traps.js',
+  './data/pyq_ch22_india_mapping_lakes_soils.js',
+  './data/pyq_ch23_bihar_special_geo.js'
 ];
 
 self.addEventListener('install', (e) => {

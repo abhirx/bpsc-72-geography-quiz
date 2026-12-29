@@ -411,6 +411,23 @@ window.BPSC_CHAPTERS.push({
       "answer": 2,
       "explanation": "NCERT p. 14 highlights Kayals (backwaters) as a distinguishing feature of the Malabar coast, with the famous Nehru Trophy Vallamkali boat race held annually in Punnamada Kayal, Kerala.",
       "hook": "Malabar Kayals = Nehru Trophy Vallamkali in Punnamada Kayal (Kerala)."
+    },
+    {
+      "id": "ipe02_q24",
+      "cat": "desert_coasts",
+      "catLabel": "Desert, Coasts & Islands",
+      "page": "IPE p. 15",
+      "badge": "Mapping",
+      "text": "Which TWO volcanic islands lie in Indian territory in the Andaman & Nicobar region (one active, one dormant)?",
+      "options": [
+        "Barren Island and Narcondam Island",
+        "Minicoy and Kavaratti",
+        "Sagar Island and Majuli",
+        "Pamban and Rameshwaram"
+      ],
+      "answer": 0,
+      "explanation": "BPSC 71st (2025) PYQ! Barren Island is India's only active volcano, while Narcondam Island (also in Andaman Sea) is an extinct/dormant volcanic island.",
+      "hook": "India's 2 volcanic islands = Barren (Active) + Narcondam (Dormant/Extinct)."
     }
   ]
 });

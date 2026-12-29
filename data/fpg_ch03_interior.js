@@ -330,6 +330,23 @@ window.BPSC_CHAPTERS.push({
       "answer": 0,
       "explanation": "NCERT p. 24 notes that the mid-ocean ridge system is more than 70,000 km long across all ocean basins, with frequent eruptions along its central rift.",
       "hook": "Mid-Ocean Ridge system = >70,000 km long (longest mountain chain on Earth)."
+    },
+    {
+      "id": "fpg03_q19",
+      "cat": "volcanoes",
+      "catLabel": "Volcanoes & Intrusive Forms",
+      "page": "FPG p. 23",
+      "badge": "BPSC Trap",
+      "text": "Consider the following products:\n1. Pyroclastic debris\n2. Ash and dust\n3. Nitrogen compounds\n4. Sulphur compounds\nHow many of the above are products of volcanic eruptions?",
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "answer": 3,
+      "explanation": "Direct NCERT p. 23 (UPSC 2024 PYQ!): Volcanic material reaching the surface includes lava flows, pyroclastic debris, volcanic bombs, ash & dust, and gases such as nitrogen compounds, sulphur compounds, and minor chlorine, hydrogen, and argon.",
+      "hook": "Volcanic products = Pyroclastic debris + Ash/dust + N & S compounds + minor Cl, H, Ar (All 4!)."
     }
   ]
 });
