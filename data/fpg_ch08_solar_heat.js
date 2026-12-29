@@ -258,6 +258,108 @@ window.BPSC_CHAPTERS.push({
       "answer": 0,
       "explanation": "On 21 June the Sun is overhead at 23.5°N; in the Northern Hemisphere summer, day length increases with latitude—so Chandigarh (northernmost) has the longest day!",
       "hook": "21 June overhead = 23.5°N | Longest summer day in India = highest latitude (Chandigarh)."
+    },
+    {
+      "id": "fpg08_q15",
+      "cat": "insolation",
+      "catLabel": "Insolation & Heating Processes",
+      "page": "FPG p. 67",
+      "badge": "Numerical",
+      "text": "What angle does Earth's axis make with the plane of its orbit around the Sun—a key factor governing latitudinal insolation?",
+      "options": [
+        "23.5°",
+        "66.5°",
+        "45°",
+        "90°"
+      ],
+      "answer": 1,
+      "explanation": "Watch the classic NCERT trap! Earth's axis is tilted 23.5° from the vertical, which means it makes an angle of 66½° (66.5°) with the plane of its orbit around the Sun.",
+      "hook": "Axis angle with ORBITAL PLANE = 66½° (tilt from vertical = 23½°)."
+    },
+    {
+      "id": "fpg08_q16",
+      "cat": "insolation",
+      "catLabel": "Insolation & Heating Processes",
+      "page": "FPG p. 68",
+      "badge": "Conceptual",
+      "text": "Why do higher latitudes receive less solar energy per unit area from slant sun rays than lower latitudes receiving vertical rays?",
+      "options": [
+        "Slant rays spread over a larger surface area AND pass through a greater depth of atmosphere (increasing absorption, scattering, and diffusion)",
+        "Slant rays travel slower than vertical rays",
+        "Atmosphere is absent over the equator",
+        "Slant rays have longer wavelengths"
+      ],
+      "answer": 0,
+      "explanation": "Slant rays cover a wider surface area (diluting net energy per unit area) and travel through a thicker atmospheric path, losing more energy to absorption, scattering, and diffusion.",
+      "hook": "Slant rays = Larger area + Thicker atmospheric path → lower insolation."
+    },
+    {
+      "id": "fpg08_q17",
+      "cat": "temp_dist",
+      "catLabel": "Isotherms & Inversion",
+      "page": "FPG p. 71",
+      "badge": "Mapping",
+      "text": "In the Southern Hemisphere during January, which latitudes do the 20°C, 10°C, and 0°C isotherms run roughly parallel to?",
+      "options": [
+        "20°C along 35°S · 10°C along 45°S · 0°C along 60°S",
+        "20°C along 10°S · 10°C along 20°S · 0°C along 30°S",
+        "20°C along 60°S · 10°C along 45°S · 0°C along 35°S",
+        "They bend sharply over South America like Siberia"
+      ],
+      "answer": 0,
+      "explanation": "Because the Southern Hemisphere is ocean-dominated, isotherms run almost parallel to latitudes: 20°C at 35°S, 10°C at 45°S, and 0°C at 60°S.",
+      "hook": "SH Jan Isotherms (parallel to lat): 20°C→35°S · 10°C→45°S · 0°C→60°S."
+    },
+    {
+      "id": "fpg08_q18",
+      "cat": "temp_dist",
+      "catLabel": "Isotherms & Inversion",
+      "page": "FPG p. 71",
+      "badge": "Mapping",
+      "text": "In January, along 60°E longitude, NCERT highlights that the mean temperature is −20°C at BOTH 80°N and 50°N, and continental interior temperatures in Eurasia plunge to:",
+      "options": [
+        "−18°C to −48°C (due to extreme continentality in Siberia)",
+        "0°C to −5°C",
+        "+10°C to +15°C",
+        "−80°C uniformly"
+      ],
+      "answer": 0,
+      "explanation": "In January, equatorial oceans average >27°C, tropics >24°C, mid-latitudes 2°C to 0°C, and Eurasian continental interior −18°C to −48°C.",
+      "hook": "Jan Eurasian interior = −18°C to −48°C | July 30°C+ = Subtropical Asia along 30°N."
+    },
+    {
+      "id": "fpg08_q19",
+      "cat": "temp_dist",
+      "catLabel": "Isotherms & Inversion",
+      "page": "FPG p. 73",
+      "badge": "Core Fact",
+      "text": "What is \"Specific Heat\" as defined in the NCERT Ch. 8 box, and why does it make coastal areas more equable than continental interiors?",
+      "options": [
+        "Energy needed to raise the temperature of 1 gram of a substance by 1°C — water has higher specific heat than land, so oceans heat up and cool down slowly",
+        "Energy required to freeze 1 kg of ice",
+        "Temperature difference between warmest and coldest months",
+        "Heat radiated by clouds at night"
+      ],
+      "answer": 0,
+      "explanation": "Specific heat = energy needed to raise 1 g of a substance by 1°C. Water heats and cools much more slowly than land, moderating coastal temperatures via sea/land breezes.",
+      "hook": "Specific Heat = Energy to raise 1 g by 1°C (Water > Land → equable coasts)."
+    },
+    {
+      "id": "fpg08_q20",
+      "cat": "insolation",
+      "catLabel": "Insolation & Heating Processes",
+      "page": "FPG p. 67",
+      "badge": "Conceptual",
+      "text": "Although Earth receives slightly MORE solar insolation at Perihelion (3 Jan) than at Aphelion (4 July), why does this NOT cause noticeable daily weather changes?",
+      "options": [
+        "Because its effect is masked by larger factors like land–sea distribution and atmospheric circulation",
+        "Because clouds block 100% of sunlight in January",
+        "Because Earth stops rotating at perihelion",
+        "Because oceans absorb no heat in January"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 67 explains that the slight solar output variation between 3 Jan (147M km) and 4 July (152M km) is masked by land–sea distribution and atmospheric circulation.",
+      "hook": "Perihelion (3 Jan) slightly more insolation, but masked by land–sea & circulation."
     }
   ]
 });

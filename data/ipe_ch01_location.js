@@ -156,6 +156,142 @@ window.BPSC_CHAPTERS.push({
       "answer": 0,
       "explanation": "Khyber & Bolan lie in the NW ranges (Hindukush/Sulaiman); Shipki La (Himachal Pradesh), Nathu La (Sikkim), and Bomdi La (Arunachal Pradesh) are key Himalayan passes.",
       "hook": "Passes W→E: Khyber/Bolan (NW) → Shipki La (HP) → Nathu La (Sikkim) → Bomdi La (Arunachal)."
+    },
+    {
+      "id": "ipe01_q9",
+      "cat": "extent",
+      "catLabel": "Latitudinal & Longitudinal Extent",
+      "page": "IPE p. 3",
+      "badge": "Mapping",
+      "text": "Which five Indian states does the Standard Meridian of India (82°30'E) pass through from North to South?",
+      "options": [
+        "Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, and Andhra Pradesh",
+        "Uttar Pradesh, Bihar, Jharkhand, West Bengal, and Odisha",
+        "Uttarakhand, UP, MP, Telangana, and Tamil Nadu",
+        "Rajasthan, MP, Chhattisgarh, Odisha, and Andhra Pradesh"
+      ],
+      "answer": 0,
+      "explanation": "From Fig. 1.1 (India Administrative Divisions), 82°30'E passes through 5 states: UP, MP, Chhattisgarh, Odisha, and Andhra Pradesh (NOT Bihar or Jharkhand!).",
+      "hook": "82°30'E IST (5 states) = UP · MP · Chhattisgarh · Odisha · Andhra Pradesh (Mnemonic: UMC-OA)."
+    },
+    {
+      "id": "ipe01_q10",
+      "cat": "extent",
+      "catLabel": "Latitudinal & Longitudinal Extent",
+      "page": "IPE p. 3",
+      "badge": "Mapping",
+      "text": "From West to East, which EIGHT Indian states does the Tropic of Cancer (23°30'N) pass through?",
+      "options": [
+        "Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram",
+        "Gujarat, Maharashtra, MP, Bihar, Jharkhand, WB, Assam, and Manipur",
+        "Gujarat, Rajasthan, MP, UP, Bihar, WB, Tripura, and Meghalaya",
+        "Rajasthan, MP, Chhattisgarh, Odisha, WB, Tripura, and Mizoram"
+      ],
+      "answer": 0,
+      "explanation": "Tropic of Cancer (23°30'N) crosses 8 states W→E: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram (Notice: it does NOT pass through Bihar or Odisha!).",
+      "hook": "Tropic of Cancer (8 states W→E) = GJ · RJ · MP · CG · JH · WB · TR · MZ (NOT Bihar/Odisha!)."
+    },
+    {
+      "id": "ipe01_q11",
+      "cat": "size_coast",
+      "catLabel": "Size, Coastline & Frontiers",
+      "page": "IPE p. 5",
+      "badge": "Core Fact",
+      "text": "Arrange the SIX countries larger in geographical area than India (7th largest) in descending order:",
+      "options": [
+        "Russia > Canada > China > USA > Brazil > Australia",
+        "Russia > China > Canada > USA > Brazil > Australia",
+        "Russia > Canada > USA > China > Australia > Brazil",
+        "Canada > Russia > China > USA > Brazil > Australia"
+      ],
+      "answer": 0,
+      "explanation": "Top 7 countries by area: 1. Russia, 2. Canada, 3. China, 4. USA, 5. Brazil, 6. Australia, 7. India (3.28 million sq km, 2.4% of world land).",
+      "hook": "Top 7 Area = RCC-U-BA-I (Russia, Canada, China, USA, Brazil, Australia, India)."
+    },
+    {
+      "id": "ipe01_q12",
+      "cat": "size_coast",
+      "catLabel": "Size, Coastline & Frontiers",
+      "page": "IPE p. 3",
+      "badge": "Mapping",
+      "text": "How many Indian STATES have a coastline (Arabian Sea + Bay of Bengal), and which state has the longest mainland coastline?",
+      "options": [
+        "9 states (Gujarat, Maharashtra, Goa, Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Odisha, West Bengal) | Longest: Gujarat",
+        "7 states | Longest: Maharashtra",
+        "10 states | Longest: Tamil Nadu",
+        "8 states | Longest: Andhra Pradesh"
+      ],
+      "answer": 0,
+      "explanation": "9 coastal states: 5 on west coast (Gujarat, Maharashtra, Goa, Karnataka, Kerala) + 4 on east coast (Tamil Nadu, Andhra Pradesh, Odisha, West Bengal). Gujarat has the longest mainland coastline.",
+      "hook": "9 Coastal States = 5 West (GJ, MH, GA, KA, KL) + 4 East (TN, AP, OD, WB) | Longest = Gujarat."
+    },
+    {
+      "id": "ipe01_q13",
+      "cat": "neighbours",
+      "catLabel": "Subcontinent & Neighbours",
+      "page": "IPE p. 6",
+      "badge": "Mapping",
+      "text": "Which of the following correctly ranks India's seven land-bordering neighbours from LONGEST to SHORTEST land frontier?",
+      "options": [
+        "Bangladesh > China > Pakistan > Nepal > Myanmar > Bhutan > Afghanistan",
+        "China > Bangladesh > Pakistan > Nepal > Myanmar > Bhutan > Afghanistan",
+        "Pakistan > Bangladesh > China > Nepal > Bhutan > Myanmar > Afghanistan",
+        "Bangladesh > Pakistan > China > Myanmar > Nepal > Bhutan > Afghanistan"
+      ],
+      "answer": 0,
+      "explanation": "India's 7 land borders longest→shortest: Bangladesh (~4,096 km) > China > Pakistan > Nepal > Myanmar > Bhutan > Afghanistan (~106 km). (Mnemonic: Bachpan MBA!)",
+      "hook": "Land Borders (Longest→Shortest) = Ba-Ch-Pa-N M-B-A (Bangladesh, China, Pak, Nepal, Myanmar, Bhutan, Afghan)."
+    },
+    {
+      "id": "ipe01_q14",
+      "cat": "extent",
+      "catLabel": "Latitudinal & Longitudinal Extent",
+      "page": "IPE p. 2",
+      "badge": "Conceptual",
+      "text": "Why does the southern half of India fall in the Tropical Zone while the northern half lies in the Sub-tropical / Warm Temperate Zone?",
+      "options": [
+        "Because the Tropic of Cancer (23°30'N) runs across central India, dividing the country roughly into tropical south and subtropical north",
+        "Because the Equator passes through Kerala",
+        "Because 82°30'E divides India north and south",
+        "Because the Himalayas lie south of the Tropic of Cancer"
+      ],
+      "answer": 0,
+      "explanation": "India's ~30° latitudinal span (8°4'N to 37°6'N) is bisected by the Tropic of Cancer, driving huge diversity in climate, soils, and vegetation.",
+      "hook": "Tropic of Cancer bisects India → South = Tropical · North = Subtropical/Warm Temperate."
+    },
+    {
+      "id": "ipe01_q15",
+      "cat": "neighbours",
+      "catLabel": "Subcontinent & Neighbours",
+      "page": "IPE p. 5",
+      "badge": "Core Fact",
+      "text": "What is \"School Bhuvan NCERT\" mentioned in the \"Do you Remember?\" box of NCERT IPE Ch. 1?",
+      "options": [
+        "A map-based geospatial learning portal developed by Bhuvan–NRSC/ISRO based on the NCERT syllabus",
+        "A Himalayan weather observatory run by IMD",
+        "A textbook series on Indian rivers",
+        "A coastal shipping authority"
+      ],
+      "answer": 0,
+      "explanation": "School Bhuvan NCERT is an initiative of Bhuvan–NRSC/ISRO providing map-based learning on India's natural resources and environment.",
+      "hook": "School Bhuvan NCERT = Map portal by Bhuvan–NRSC/ISRO."
+    },
+    {
+      "id": "ipe01_q16",
+      "cat": "extent",
+      "catLabel": "Latitudinal & Longitudinal Extent",
+      "page": "IPE p. 2",
+      "badge": "BPSC Trap",
+      "text": "While the Sun rises about 2 hours earlier in Dibrugarh/Imphal (East) than in Jaisalmer (West), why do watches across India show the exact same time—and how many time zones does NCERT cite for the USA?",
+      "options": [
+        "Because all of India follows one Standard Meridian (82°30'E IST) | USA has 7 time zones (NCERT p. 2)",
+        "Because India has two standard meridians | USA has 4 time zones",
+        "Because Earth rotates faster over Gujarat | USA has 3 time zones",
+        "Because IST is based on 90°E | USA has 5 time zones"
+      ],
+      "answer": 0,
+      "explanation": "NCERT IPE p. 2 notes that India uses a single standard meridian (82°30'E) so watches match from Imphal to Jaisalmer, while noting the USA has seven time zones.",
+      "hook": "Single IST (82°30'E) across India | NCERT p. 2 notes USA has 7 time zones."
     }
   ]
 });

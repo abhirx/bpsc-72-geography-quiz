@@ -122,6 +122,176 @@ window.BPSC_CHAPTERS.push({
       "answer": 0,
       "explanation": "Mixing of warm & cold currents replenishes oxygen and favours plankton growth—creating the world's richest fishing grounds (e.g., Gulf Stream + Labrador near Newfoundland; Kuroshio + Oyashio near Japan). In tropical/subtropical latitudes, COLD currents flow on WEST coasts (creating fog & coastal deserts) and WARM currents on EAST coasts (reversed in middle/high latitudes in NH!).",
       "hook": "Warm + Cold mixing = Best fishing grounds | Tropics: Cold = West coast, Warm = East coast."
+    },
+    {
+      "id": "fpg13_q7",
+      "cat": "waves",
+      "catLabel": "Ocean Waves",
+      "page": "FPG p. 109",
+      "badge": "Conceptual",
+      "text": "What does a wave's shape reveal about its origin, and how is Wave Amplitude related to Wave Height?",
+      "options": [
+        "Steep waves are young & locally wind-formed; slow steady waves come from far away (even another hemisphere) | Wave Amplitude = ONE-HALF of Wave Height",
+        "Steep waves come from another hemisphere | Amplitude = twice Wave Height",
+        "Slow waves are locally formed | Amplitude = Wavelength",
+        "Waves move deep ocean bottom water constantly"
+      ],
+      "answer": 0,
+      "explanation": "Steep = young/local wind; slow & steady = distant origin. Wave height = trough to crest; Wave amplitude = ½ wave height; Wavelength = crest to crest; Wave speed = knots.",
+      "hook": "Steep wave = Local/young | Slow steady = Distant | Amplitude = ½ Wave Height."
+    },
+    {
+      "id": "fpg13_q8",
+      "cat": "tides",
+      "catLabel": "Tides (Spring, Neap & Effects)",
+      "page": "FPG p. 110",
+      "badge": "Core Fact",
+      "text": "Distinguish between Semi-diurnal, Diurnal, and Mixed tides—and where do Mixed Tides generally occur?",
+      "options": [
+        "Semi-diurnal (most common): 2 equal highs & 2 lows/day | Diurnal: 1 high & 1 low/day | Mixed: varying heights (west coast of North America & Pacific islands)",
+        "Diurnal is the most common globally",
+        "Mixed tides occur only in the Bay of Fundy",
+        "Semi-diurnal has 1 high tide per week"
+      ],
+      "answer": 0,
+      "explanation": "Semi-diurnal (2 highs + 2 lows of similar height/day) is most common; Diurnal = 1 high + 1 low; Mixed (unequal heights) = west coast of North America & many Pacific islands.",
+      "hook": "Most common = Semi-diurnal (2+2) | Mixed tides = W. coast N. America & Pacific islands."
+    },
+    {
+      "id": "fpg13_q9",
+      "cat": "tides",
+      "catLabel": "Tides (Spring, Neap & Effects)",
+      "page": "FPG p. 110",
+      "badge": "BPSC Trap",
+      "text": "When is the distance between the Earth and the Moon MINIMUM (producing unusually high/low tidal ranges), and what are the rising vs falling tide intervals called (NCERT Exercise)?",
+      "options": [
+        "Perigee (farthest = Apogee, 2 weeks later) | Rising tide = Flow/Flood; Falling tide = Ebb",
+        "Perihelion | Rising = Ebb; Falling = Flow",
+        "Apogee | Rising = Surge; Falling = Drift",
+        "Aphelion | Rising = Gyre; Falling = Ebb"
+      ],
+      "answer": 0,
+      "explanation": "Moon–Earth closest = Perigee (greater tidal range), farthest = Apogee (lower range). Sun–Earth closest = Perihelion (3 Jan, greater range), farthest = Aphelion (4 July, lower range). Rising = Flow/Flood; Falling = Ebb.",
+      "hook": "Moon closest = Perigee (high range) · Sun closest = Perihelion (3 Jan) | Fall=Ebb · Rise=Flow."
+    },
+    {
+      "id": "fpg13_q10",
+      "cat": "tides",
+      "catLabel": "Tides (Spring, Neap & Effects)",
+      "page": "FPG p. 109",
+      "badge": "Conceptual",
+      "text": "How do coastline shape and shelf width affect tidal magnitude, and which two ecological/economic benefits do tides provide to harbours?",
+      "options": [
+        "Wide continental shelves & funnel-shaped bays magnify tides (mid-ocean islands have low tides) | Tides help ships cross shallow harbour bars AND desilt/flush polluted water from estuaries",
+        "Mid-ocean islands have the highest tides",
+        "Tides block navigation and cause silting",
+        "Vertical tide-generating forces are more important than horizontal ones"
+      ],
+      "answer": 0,
+      "explanation": "Horizontal tide-generating forces matter more than vertical ones; wide shelves & funnel bays amplify tides (e.g., Bay of Fundy). Tides aid navigation over shallow bars, desilt estuaries, and generate tidal power (Canada, France, Russia, China, Durgaduani in Sundarbans).",
+      "hook": "Wide shelves & funnel bays = High tides | Benefits = Navigation over bars + Desilting + Tidal power."
+    },
+    {
+      "id": "fpg13_q11",
+      "cat": "currents",
+      "catLabel": "Ocean Currents & Gyres",
+      "page": "FPG p. 111",
+      "badge": "Core Fact",
+      "text": "What term describes the speed/strength of an ocean current (measured in knots), and how does current speed change with depth?",
+      "options": [
+        "\"Drift\" — strongest near the surface (up to ~5 knots) and slows down with depth (<0.5 knots at depth)",
+        "\"Ebb\" — fastest on the ocean floor",
+        "\"Surge\" — constant at all depths",
+        "\"Fetch\" — measured in millibars"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 111 box: Current speed is called its \"drift\" (measured in knots); strongest near the surface (≤5 knots) and slow at depth (<0.5 knots).",
+      "hook": "Current speed = Drift (knots): Surface ≤5 knots → Deep <0.5 knots."
+    },
+    {
+      "id": "fpg13_q12",
+      "cat": "currents",
+      "catLabel": "Ocean Currents & Gyres",
+      "page": "FPG p. 111",
+      "badge": "BPSC Trap",
+      "text": "In MIDDLE AND HIGHER LATITUDES of the Northern Hemisphere, which coasts of continents are bordered by WARM currents vs COLD currents?",
+      "options": [
+        "WEST coasts are bordered by WARM currents (giving NW Europe a mild marine climate), while EAST coasts are bordered by COLD currents (e.g., Labrador, Oyashio)",
+        "West coasts are bordered by cold currents and East coasts by warm currents (same as tropics)",
+        "Both coasts have cold currents",
+        "Both coasts have warm currents"
+      ],
+      "answer": 0,
+      "explanation": "Huge UPSC/BPSC trap! In low/subtropical latitudes: West coast = COLD, East coast = WARM. In mid/high latitudes (NH): it REVERSES — West coast = WARM (North Atlantic Drift, Alaska Current → mild winters), East coast = COLD (Labrador, Oyashio)!",
+      "hook": "Current Coast Rule: Tropics (W=Cold, E=Warm) | High Lat NH REVERSES (W=Warm, E=Cold)!"
+    },
+    {
+      "id": "fpg13_q13",
+      "cat": "currents",
+      "catLabel": "Ocean Currents & Gyres",
+      "page": "FPG p. 112",
+      "badge": "Mapping",
+      "text": "From NCERT Fig. 13.3 (Major Ocean Currents), which set contains ONLY COLD ocean currents?",
+      "options": [
+        "Labrador, Canary, Benguela, Peru (Humboldt), California, Oyashio, West Australian, Falkland",
+        "Gulf Stream, Kuroshio, Agulhas, Brazil, East Australian",
+        "Kuroshio, Labrador, Canary, Agulhas",
+        "Gulf Stream, California, Peru, Brazil"
+      ],
+      "answer": 0,
+      "explanation": "Cold currents (Fig. 13.3): Atlantic = Labrador, Canary, Benguela, Falkland; Pacific = California, Peru/Humboldt, Oyashio; Indian = West Australian. Warm currents: Gulf Stream, North Atlantic Drift, Brazil, Kuroshio, Alaska, East Australian, Agulhas.",
+      "hook": "Cold Currents = Labrador, Canary, Benguela, Falkland, California, Peru, Oyashio, W. Australian."
+    },
+    {
+      "id": "fpg13_q14",
+      "cat": "currents",
+      "catLabel": "Ocean Currents & Gyres",
+      "page": "FPG p. 112",
+      "badge": "Mapping",
+      "text": "From NCERT Fig. 13.3, which set contains ONLY WARM ocean currents?",
+      "options": [
+        "Gulf Stream, North Atlantic Drift, Brazil, Kuroshio, Alaska, East Australian, Agulhas",
+        "Canary, Benguela, Peru, Oyashio",
+        "Gulf Stream, Canary, Kuroshio, Falkland",
+        "Agulhas, West Australian, Labrador, California"
+      ],
+      "answer": 0,
+      "explanation": "Warm currents carry equatorial heat poleward: Gulf Stream & NAD (N. Atlantic), Brazil (S. Atlantic), Kuroshio & Alaska (N. Pacific), East Australian (S. Pacific), Agulhas (S. Indian).",
+      "hook": "Warm Currents = Gulf Stream, NAD, Brazil, Kuroshio, Alaska, E. Australian, Agulhas."
+    },
+    {
+      "id": "fpg13_q15",
+      "cat": "currents",
+      "catLabel": "Ocean Currents & Gyres",
+      "page": "FPG p. 112",
+      "badge": "Conceptual",
+      "text": "What climate pattern do cold currents create along tropical/subtropical WEST coasts (e.g., Atacama/Namib) versus warm currents along tropical/subtropical EAST coasts?",
+      "options": [
+        "Cold west-coast currents → low avg temp, narrow range, FOG, and ARIDITY | Warm east-coast currents → warm and RAINY climates",
+        "Cold west-coast currents → heavy rainforests | Warm east-coast currents → deserts",
+        "Both create polar tundra",
+        "Ocean currents have no effect on coastal rainfall"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 112: Tropical/subtropical west coasts (cold currents) are cool, foggy, and arid (deserts); east coasts (warm currents, western margins of subtropical anticyclones) are warm and rainy.",
+      "hook": "Tropics: Cold W-coast = Fog + Arid Desert | Warm E-coast = Warm + Rainy."
+    },
+    {
+      "id": "fpg13_q16",
+      "cat": "currents",
+      "catLabel": "Ocean Currents & Gyres",
+      "page": "FPG p. 111",
+      "badge": "Conceptual",
+      "text": "What is the circulation direction of major mid-latitude ocean Gyres, and which ocean's currents reverse seasonally under monsoon winds?",
+      "options": [
+        "Anticyclonic in mid-latitudes (clockwise in NH, anticlockwise in SH — more pronounced in SH) | Northern Indian Ocean currents reverse with monsoon winds",
+        "Cyclonic in mid-latitudes | Pacific Ocean reverses seasonally",
+        "Strictly east-to-west everywhere | Arctic Ocean reverses",
+        "Anticlockwise in NH and clockwise in SH"
+      ],
+      "answer": 0,
+      "explanation": "Mid-latitude oceanic circulation mirrors atmospheric anticyclones (clockwise in NH, anticlockwise in SH); high latitudes are cyclonic; monsoon regions (N. Indian Ocean) follow seasonal monsoon wind reversal.",
+      "hook": "Mid-lat Gyres = Anticyclonic (CW in NH, ACW in SH) | N. Indian Ocean = Monsoon-reversed."
     }
   ]
 });

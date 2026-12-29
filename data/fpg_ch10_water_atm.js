@@ -156,6 +156,142 @@ window.BPSC_CHAPTERS.push({
       "answer": 0,
       "explanation": "Heated air rises in convection currents, expands, cools, and forms towering cumulus/cumulonimbus clouds yielding heavy afternoon thunderstorms—typical of equatorial regions and hot summer continental interiors.",
       "hook": "Equatorial afternoon thunder-rain = Convectional rainfall."
+    },
+    {
+      "id": "fpg10_q9",
+      "cat": "humidity",
+      "catLabel": "Humidity, Dew & Frost",
+      "page": "FPG p. 86",
+      "badge": "Conceptual",
+      "text": "Which combination of factors MAXIMISES the rate of evaporation from a water body?",
+      "options": [
+        "High temperature, low existing moisture content (dry air), and brisk air movement (replacing saturated air with unsaturated air)",
+        "Low temperature, 100% relative humidity, and calm air",
+        "Freezing temperature and high cloud cover",
+        "High pressure and zero wind"
+      ],
+      "answer": 0,
+      "explanation": "Evaporation accelerates with higher temperature (higher water-holding capacity), lower existing humidity, and stronger wind movement (sweeping away saturated air).",
+      "hook": "Max Evaporation = High Temp + Low Humidity + Strong Wind."
+    },
+    {
+      "id": "fpg10_q10",
+      "cat": "humidity",
+      "catLabel": "Humidity, Dew & Frost",
+      "page": "FPG p. 86",
+      "badge": "Conceptual",
+      "text": "What is the MOST favourable condition for condensation of water vapour in the atmosphere?",
+      "options": [
+        "Decrease in air temperature (cooling air to its dew point)",
+        "Increase in air temperature with constant moisture",
+        "Removal of all dust and salt particles",
+        "Increase in wind speed over a desert"
+      ],
+      "answer": 0,
+      "explanation": "Condensation occurs by heat loss—most favourably when air temperature drops to the dew point (or when volume & temp drop, or moisture is added via evaporation) around hygroscopic nuclei.",
+      "hook": "Best condition for Condensation = Drop in air temperature to Dew Point."
+    },
+    {
+      "id": "fpg10_q11",
+      "cat": "clouds",
+      "catLabel": "Fog, Mist & Cloud Types",
+      "page": "FPG p. 88",
+      "badge": "Core Fact",
+      "text": "In the combined cloud classification box (NCERT p. 88), which clouds are classified as (i) High clouds, (ii) Middle clouds, (iii) Low clouds, and (iv) Clouds with extensive vertical development?",
+      "options": [
+        "High: Cirrus, Cirrostratus, Cirrocumulus | Middle: Altostratus, Altocumulus | Low: Stratocumulus, Nimbostratus | Vertical: Cumulus, Cumulonimbus",
+        "High: Altostratus | Middle: Cirrus | Low: Cumulonimbus | Vertical: Stratus",
+        "High: Nimbostratus | Middle: Cumulus | Low: Cirrocumulus",
+        "All clouds with \"Alto\" are high clouds"
+      ],
+      "answer": 0,
+      "explanation": "Prefix memory trick: Cirro = High (cirrus, cirrostratus, cirrocumulus); Alto = Middle (altostratus, altocumulus); Strato/Nimbo = Low (stratocumulus, nimbostratus); Vertical = Cumulus & Cumulonimbus.",
+      "hook": "Clouds: Cirro=High · Alto=Middle · Nimbostratus/Stratocumulus=Low · Cumulonimbus=Vertical."
+    },
+    {
+      "id": "fpg10_q12",
+      "cat": "clouds",
+      "catLabel": "Fog, Mist & Cloud Types",
+      "page": "FPG p. 87",
+      "badge": "Core Fact",
+      "text": "What is \"Smog\", and why is Fog essentially a \"mini cloud\"?",
+      "options": [
+        "Smog = Fog mixed with urban/industrial smoke (which supplies abundant condensation nuclei); Fog is a cloud with its base at or very near the ground",
+        "Smog = Snow mixed with hail; Fog forms only above 4,000 m",
+        "Smog = Salt spray over oceans; Fog forms without nuclei",
+        "Smog = Dust storm in Sahara"
+      ],
+      "answer": 0,
+      "explanation": "When moist air cools suddenly near the ground, condensation on dust/smoke/salt nuclei creates fog (a ground-level cloud); in urban/industrial centres, fog + smoke = smog.",
+      "hook": "Fog = Ground-level cloud | Fog + Smoke = Smog."
+    },
+    {
+      "id": "fpg10_q13",
+      "cat": "precip",
+      "catLabel": "Precipitation & World Rainfall",
+      "page": "FPG p. 89",
+      "badge": "Mapping",
+      "text": "Which regions of the world receive the HEAVIEST annual rainfall (>200 cm/yr) according to NCERT Ch. 10?",
+      "options": [
+        "Equatorial belt, windward slopes of mountains along western coasts in cool temperate zones, and coastal monsoon lands",
+        "Interior of continents between 20°–30° N/S",
+        "Polar regions and subtropical high-pressure belts",
+        "Leeward rain-shadow plateaus"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 90: Heavy rainfall (>200 cm) occurs in equatorial belt, windward western coasts in cool temperate zones, and coastal monsoon lands; moderate (100–200 cm) in interior continents; low (<50 cm) in tropical western interiors, rain-shadow areas, and high latitudes.",
+      "hook": ">200 cm Rain = Equatorial + Windward cool-temperate W. coasts + Monsoon coasts."
+    },
+    {
+      "id": "fpg10_q14",
+      "cat": "precip",
+      "catLabel": "Precipitation & World Rainfall",
+      "page": "FPG p. 89",
+      "badge": "Conceptual",
+      "text": "Rainfall declines steadily from the Equator toward the Poles and from coastal areas toward continental interiors. Which regions receive MORE rainfall—oceans or landmasses?",
+      "options": [
+        "Oceans receive greater rainfall than landmasses (being huge continuous sources of water vapour)",
+        "Landmasses receive far more rainfall than oceans",
+        "Both receive identical rainfall",
+        "Only mountains receive rainfall"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 89 explicitly notes that rainfall is greater over the oceans than over the landmasses of the world because oceans are vast sources of moisture.",
+      "hook": "Global Rainfall: Oceans > Landmasses · Equator → Poles decreases · Coasts → Interiors decreases."
+    },
+    {
+      "id": "fpg10_q15",
+      "cat": "precip",
+      "catLabel": "Precipitation & World Rainfall",
+      "page": "FPG p. 88",
+      "badge": "Core Fact",
+      "text": "In what crystalline form is moisture released during Snowfall when temperature drops below 0°C?",
+      "options": [
+        "Hexagonal crystals forming flakes of snow",
+        "Concentric spherical ice shells",
+        "Cubic salt crystals",
+        "Liquid supercooled droplets"
+      ],
+      "answer": 0,
+      "explanation": "Below 0°C, moisture is released as hexagonal ice crystals that aggregate into snowflakes (unlike hailstones, which have concentric ice layers).",
+      "hook": "Snowfall = Hexagonal crystals (<0°C) | Hail = Concentric ice layers."
+    },
+    {
+      "id": "fpg10_q16",
+      "cat": "humidity",
+      "catLabel": "Humidity, Dew & Frost",
+      "page": "FPG p. 86",
+      "badge": "Core Fact",
+      "text": "What is the temperature at which water begins evaporating referred to as in NCERT p. 86, and what happens to Relative Humidity when air warms up without adding moisture?",
+      "options": [
+        "Latent heat of vapourisation | Relative Humidity DECREASES (because warmer air can hold more moisture, lowering the % filled)",
+        "Dew point | Relative Humidity increases to 100%",
+        "Specific heat | Relative Humidity stays constant",
+        "Normal lapse rate | Condensation begins immediately"
+      ],
+      "answer": 0,
+      "explanation": "Warming air expands its moisture-holding capacity—so if actual water vapour stays unchanged, Relative Humidity drops; cooling raises RH until saturation (100% at Dew Point).",
+      "hook": "Temp ↑ → Moisture capacity ↑ → Relative Humidity ↓ (inverse relation at constant vapour)."
     }
   ]
 });

@@ -156,6 +156,176 @@ window.BPSC_CHAPTERS.push({
       "answer": 0,
       "explanation": "Table 5.1 key traps: Nilgiri (1986, 1st BR: TN+KL+KA), Nanda Devi (Uttarakhand), Nokrek (Meghalaya), Similipal (Odisha), Dehang-Debang (Arunachal), Pachmarhi & Panna (MP), Cold Desert (Himachal Pradesh — Pin Valley, Chandratal, Sarchu, Kibber — NOT Ladakh!), Seshachalam (Andhra Pradesh).",
       "hook": "BR Traps: Nilgiri (1st, 1986, TN-KL-KA) · Nokrek (Meghalaya) · Cold Desert (HP!) · Seshachalam (AP)."
+    },
+    {
+      "id": "ipe05_q9",
+      "cat": "forest_types",
+      "catLabel": "5 Forest Types & Species",
+      "page": "IPE p. 44",
+      "badge": "Core Fact",
+      "text": "During British colonial rule in India, which native forests in Garhwal and Kumaon were replaced with which commercial tree to lay railway lines?",
+      "options": [
+        "Oak forests were replaced by Chir Pine (needed for railway sleepers)",
+        "Sal forests were replaced by Rosewood",
+        "Deodar forests were replaced by Babool",
+        "Mangroves were replaced by Sandalwood"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 44 notes the British converted protective forestry into commercial exploitation—replacing Garhwal & Kumaon Oak forests with Chir Pine for railway sleepers, and clearing forests for tea, rubber, and coffee plantations.",
+      "hook": "British forestry in Garhwal/Kumaon = Oak replaced by Chir Pine (railway lines)."
+    },
+    {
+      "id": "ipe05_q10",
+      "cat": "forest_types",
+      "catLabel": "5 Forest Types & Species",
+      "page": "IPE p. 44",
+      "badge": "BPSC Trap",
+      "text": "Sandalwood, Teak, Sal, Shisham, Hurra, Mahua, Amla, Semul, and Kusum belong to which Indian forest type (NCERT Exercise)?",
+      "options": [
+        "Tropical Evergreen Forest",
+        "Tropical Moist Deciduous Forest (100–200 cm rainfall)",
+        "Tropical Thorn Forest",
+        "Alpine Tundra"
+      ],
+      "answer": 1,
+      "explanation": "NCERT Ch. 5 Exercise specifically tests Sandalwood = Deciduous (Moist Deciduous, 100–200 cm, found in NE states along Himalayan foothills, eastern slopes of Western Ghats, and Odisha).",
+      "hook": "Sandalwood, Teak, Sal, Shisham, Mahua, Kusum = Tropical Moist Deciduous (100–200 cm)."
+    },
+    {
+      "id": "ipe05_q11",
+      "cat": "conservation",
+      "catLabel": "Wildlife & 18 Biosphere Reserves",
+      "page": "IPE p. 46",
+      "badge": "Core Fact",
+      "text": "Which body classified \"Social Forestry\" into THREE categories in 1976, and what are those three categories?",
+      "options": [
+        "National Commission on Agriculture (1976) | Urban forestry, Rural forestry (Agro-forestry + Community forestry), and Farm forestry",
+        "NITI Aayog (2015) | Reserved, Protected, and Unclassed forests",
+        "Forest Survey of India (1988) | Evergreen, Deciduous, and Thorn",
+        "UNESCO MAB (1972) | Core, Buffer, and Transition"
+      ],
+      "answer": 0,
+      "explanation": "National Commission on Agriculture (1976) classified Social Forestry into Urban forestry, Rural forestry (Agro-forestry = trees + crops on same land; Community forestry = public/village/canal/railway land benefiting landless too), and Farm forestry (farmers growing trees on farmlands with free seedlings).",
+      "hook": "Social Forestry (NCA 1976) = Urban · Rural (Agro + Community) · Farm Forestry."
+    },
+    {
+      "id": "ipe05_q12",
+      "cat": "conservation",
+      "catLabel": "Wildlife & 18 Biosphere Reserves",
+      "page": "IPE p. 47",
+      "badge": "Conceptual",
+      "text": "How does \"Community Forestry\" specifically benefit landless rural households compared to Agro-forestry or Farm forestry?",
+      "options": [
+        "By raising trees on public/community land (village pastures, temple land, roadsides, canal banks, railway strips, schools) so landless classes can share forest benefits normally restricted to landowners",
+        "By gifting private farmlands to the landless",
+        "By banning all tree planting in villages",
+        "By operating only inside urban parks"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 47 highlights that Community Forestry on public/common land gives landless rural people direct participation and benefits from tree-raising.",
+      "hook": "Community Forestry = Public/common lands → includes landless rural households."
+    },
+    {
+      "id": "ipe05_q13",
+      "cat": "conservation",
+      "catLabel": "Wildlife & 18 Biosphere Reserves",
+      "page": "IPE p. 47",
+      "badge": "Numerical",
+      "text": "What percentage of all known global plant and animal species are found in India, and how many National Parks & Wildlife Sanctuaries does NCERT p. 48 cite?",
+      "options": [
+        "4–5% of all known global species | 103 National Parks and 563 Wildlife Sanctuaries",
+        "20% of global species | 50 National Parks and 100 Sanctuaries",
+        "1% of global species | 18 National Parks and 50 Sanctuaries",
+        "15% of global species | 500 National Parks"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 47–48: India holds ~4–5% of all known plant & animal species on Earth, protected across 103 National Parks, 563 Wildlife Sanctuaries, and 18 Biosphere Reserves (12 in UNESCO World Network).",
+      "hook": "NCERT Wildlife stats: 4–5% global species · 103 NPs · 563 WLS · 18 BRs (12 UNESCO)."
+    },
+    {
+      "id": "ipe05_q14",
+      "cat": "conservation",
+      "catLabel": "Wildlife & 18 Biosphere Reserves",
+      "page": "IPE p. 48",
+      "badge": "Mapping",
+      "text": "Which Biosphere Reserve in NCERT Table 5.1 is the LARGEST by geographical area (12,454 sq km), and which is the SMALLEST (765 sq km)?",
+      "options": [
+        "Largest: Kachchh (Gujarat, 12,454 sq km) | Smallest: Dibru-Saikhowa (Assam, 765 sq km)",
+        "Largest: Nilgiri (5,520 sq km) | Smallest: Nokrek (820 sq km)",
+        "Largest: Gulf of Mannar (10,500 sq km) | Smallest: Great Nicobar (885 sq km)",
+        "Largest: Sunderban (9,630 sq km) | Smallest: Manas (2,837 sq km)"
+      ],
+      "answer": 0,
+      "explanation": "Table 5.1 areas: Largest = Kachchh (12,454 sq km, Gujarat) followed by Gulf of Mannar (10,500) & Sunderban (9,630); Smallest = Dibru-Saikhowa (765 sq km, Assam) followed by Nokrek (820) & Great Nicobar (885).",
+      "hook": "Biosphere Area: Largest = Kachchh (12,454 km²) | Smallest = Dibru-Saikhowa (765 km²)."
+    },
+    {
+      "id": "ipe05_q15",
+      "cat": "conservation",
+      "catLabel": "Wildlife & 18 Biosphere Reserves",
+      "page": "IPE p. 48",
+      "badge": "Mapping",
+      "text": "Match these four multi-state or eastern Biosphere Reserves from NCERT Table 5.1 with their exact states:\n1. Agasthyamalai\n2. Achanakmar–Amarkantak\n3. Dehang–Debang\n4. Similipal",
+      "options": [
+        "1: Tamil Nadu & Kerala | 2: Madhya Pradesh & Chhattisgarh | 3: Arunachal Pradesh | 4: Odisha (Mayurbhanj)",
+        "1: Karnataka & Goa | 2: Bihar & Jharkhand | 3: Assam | 4: West Bengal",
+        "1: Kerala only | 2: MP only | 3: Sikkim | 4: Andhra Pradesh",
+        "1: Tamil Nadu & AP | 2: Chhattisgarh & Odisha | 3: Meghalaya | 4: Assam"
+      ],
+      "answer": 0,
+      "explanation": "Table 5.1: Agasthyamalai (TN + Kerala), Achanakmar–Amarkantak (MP + Chhattisgarh), Dehang–Debang (Arunachal Pradesh), Similipal (Mayurbhanj, Odisha), Khangchendzonga (Sikkim), Pachmarhi & Panna (MP).",
+      "hook": "Agasthyamalai=TN+KL · Achanakmar=MP+CG · Dehang-Debang=Arunachal · Similipal=Odisha."
+    },
+    {
+      "id": "ipe05_q16",
+      "cat": "conservation",
+      "catLabel": "Wildlife & 18 Biosphere Reserves",
+      "page": "IPE p. 50",
+      "badge": "Core Fact",
+      "text": "Which are the THREE core objectives of a Biosphere Reserve shown in NCERT Fig. 5.9, and which international programme coordinates them?",
+      "options": [
+        "Conservation (biodiversity & ecosystems), Development (sustainable socio-economic), and Logistics (research, monitoring, education) | UNESCO's Man and Biosphere (MAB) Programme",
+        "Logging, Mining, and Tourism | World Trade Organization",
+        "Hunting, Grazing, and Farming | FAO",
+        "Only strict human exclusion | IUCN"
+      ],
+      "answer": 0,
+      "explanation": "Biosphere Reserves under UNESCO's MAB Programme balance three objectives: Conservation, Development, and Logistics (research/education).",
+      "hook": "Biosphere Reserve 3 Objectives (UNESCO MAB) = Conservation · Development · Logistics."
+    },
+    {
+      "id": "ipe05_q17",
+      "cat": "montane_wetlands",
+      "catLabel": "Montane, Sholas & Mangroves",
+      "page": "IPE p. 45",
+      "badge": "Conceptual",
+      "text": "Why do the SOUTHERN slopes of the Himalayas carry a thicker vegetation cover than the north-facing slopes?",
+      "options": [
+        "Because southern slopes receive relatively higher precipitation (and direct monsoon/sunlight) than the drier north-facing slopes",
+        "Because southern slopes are permanently frozen",
+        "Because north slopes have more rainfall",
+        "Because glaciers cover only southern slopes"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 45: Southern Himalayan slopes receive far higher monsoon precipitation than the drier, rain-shadow north-facing slopes, supporting much denser forests.",
+      "hook": "Himalaya Southern slopes = Thicker vegetation (higher precipitation than drier north slopes)."
+    },
+    {
+      "id": "ipe05_q18",
+      "cat": "conservation",
+      "catLabel": "Wildlife & 18 Biosphere Reserves",
+      "page": "IPE p. 50",
+      "badge": "Numerical",
+      "text": "According to NCERT p. 50, Project Tiger started with 9 reserves and grew to 50 tiger reserves across 18 states; India's tiger population rose from 1,411 (2006) to 2,967 (2020), representing what share of the global tiger population?",
+      "options": [
+        "70% of the global tiger population",
+        "30% of the global tiger population",
+        "50% of the global tiger population",
+        "90% of the global tiger population"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 50: India's 2,967 tigers (2020) account for 70% of the global tiger population. Other GoI projects named: Project Elephant (1992, 16 states), Crocodile Breeding Project, Project Hangul, and Himalayan Musk Deer conservation.",
+      "hook": "Project Tiger (1973): 1,411 (2006) → 2,967 (2020) = 70% of world's tigers!"
     }
   ]
 });

@@ -275,6 +275,210 @@ window.BPSC_CHAPTERS.push({
       "answer": 0,
       "explanation": "Luni originates near Pushkar as Saraswati & Sabarmati, joins at Govindgarh, exits the Aravalis as Luni, flows west to Telwara, then SW into the Rann of Kachchh.",
       "hook": "Luni = Pushkar (Saraswati + Sabarmati at Govindgarh) → Rann of Kachchh (ephemeral)."
+    },
+    {
+      "id": "ipe03_q16",
+      "cat": "patterns_divides",
+      "catLabel": "Patterns, Divides & Evolution",
+      "page": "IPE p. 19",
+      "badge": "Numerical",
+      "text": "On the basis of catchment area size, how are India's drainage basins classified into Major, Medium, and Minor river basins?",
+      "options": [
+        "Major: >20,000 sq km (14 basins) | Medium: 2,000–20,000 sq km (44 basins: Kalindi, Periyar, Meghna) | Minor: <2,000 sq km",
+        "Major: >1,00,000 sq km (5 basins) | Medium: 10,000–1,00,000 sq km | Minor: <10,000 sq km",
+        "Major: >5,000 sq km (50 basins) | Medium: 500–5,000 sq km",
+        "Major: >50,000 sq km (10 basins) | Minor: <50,000 sq km"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 19: Major (>20,000 sq km, 14 basins: Ganga, Brahmaputra, Krishna, Tapi, Narmada, Mahi, Pennar, Sabarmati, Barak etc.), Medium (2,000–20,000 sq km, 44 basins: Kalindi, Periyar, Meghna), Minor (<2,000 sq km).",
+      "hook": "Basins: 14 Major (>20k km²) · 44 Medium (2k–20k km²) · Minor (<2k km²)."
+    },
+    {
+      "id": "ipe03_q17",
+      "cat": "himalayan",
+      "catLabel": "Indus, Ganga & Brahmaputra",
+      "page": "IPE p. 20",
+      "badge": "Mapping",
+      "text": "Which set of rivers are ALL Himalayan tributaries of the Indus in Ladakh/Gilgit, versus right-bank tributaries originating in the Sulaiman Ranges?",
+      "options": [
+        "Himalayan (Ladakh): Shyok, Gilgit, Zaskar, Hunza, Nubra, Shigar, Gasting, Dras | Sulaiman right-bank: Khurram, Tochi, Gomal, Viboa, Sangar (plus Kabul at Attock)",
+        "Himalayan: Chambal, Betwa, Ken | Sulaiman: Gandak, Kosi",
+        "Himalayan: Subansiri, Manas | Sulaiman: Shyok, Nubra",
+        "Himalayan: Barakar, Damodar | Sulaiman: Jhelum, Ravi"
+      ],
+      "answer": 0,
+      "explanation": "Indus (total 2,880 km, 1,114 km in India) receives Shyok, Gilgit, Zaskar, Hunza, Nubra, Shigar, Gasting, Dras in the Himalayas, Kabul at Attock, and Khurram, Tochi, Gomal, Viboa, Sangar from the Sulaiman ranges.",
+      "hook": "Indus Ladakh tribs = Shyok, Gilgit, Zaskar, Hunza, Nubra, Shigar, Dras | Sulaiman = Khurram, Tochi, Gomal."
+    },
+    {
+      "id": "ipe03_q18",
+      "cat": "himalayan",
+      "catLabel": "Indus, Ganga & Brahmaputra",
+      "page": "IPE p. 22",
+      "badge": "Mapping",
+      "text": "Where does the Yamuna (westernmost & longest tributary of Ganga) originate, and which tributaries join its RIGHT bank (Peninsular) vs LEFT bank?",
+      "options": [
+        "Yamunotri glacier on western slopes of Banderpunch range (6,316 m) | Right bank: Chambal, Sind, Betwa, Ken | Left bank: Hindan, Rind, Sengar, Varuna",
+        "Gangotri glacier | Right bank: Hindan, Varuna | Left bank: Chambal, Betwa",
+        "Milam glacier | Right bank: Son, Damodar | Left bank: Kosi, Gandak",
+        "Satopanth glacier | Right bank: Ramganga, Gomati | Left bank: Ken, Sind"
+      ],
+      "answer": 0,
+      "explanation": "Yamuna (Banderpunch 6,316 m → meets Ganga at Prayag) has Peninsular right-bank tributaries (Chambal, Sind, Betwa, Ken) and left-bank tributaries (Hindan, Rind, Sengar, Varuna).",
+      "hook": "Yamuna (Banderpunch 6,316 m): Right = Chambal, Sind, Betwa, Ken | Left = Hindan, Rind, Sengar, Varuna."
+    },
+    {
+      "id": "ipe03_q19",
+      "cat": "himalayan",
+      "catLabel": "Indus, Ganga & Brahmaputra",
+      "page": "IPE p. 22",
+      "badge": "Mapping",
+      "text": "Where does the Chambal originate, which dam is built in its gorge above Kota (Rajasthan), and what famous erosional topography does it create?",
+      "options": [
+        "Rises near Mhow (Malwa Plateau, MP) | Gandhisagar Dam | Badland topography (Chambal ravines)",
+        "Rises at Amarkantak | Sardar Sarovar Dam | Deltas",
+        "Rises at Pushkar | Bhakra Dam | Oxbow lakes",
+        "Rises at Sihawa | Hirakud Dam | Karst caves"
+      ],
+      "answer": 0,
+      "explanation": "Chambal rises near Mhow (Malwa, MP), flows north through a gorge above Kota (Gandhisagar dam), crosses Bundi, Sawai Madhopur & Dholpur to join Yamuna—famous for Chambal ravines (badland topography).",
+      "hook": "Chambal = Mhow (Malwa) · Gandhisagar Dam (Kota) · Badland ravines."
+    },
+    {
+      "id": "ipe03_q20",
+      "cat": "himalayan",
+      "catLabel": "Indus, Ganga & Brahmaputra",
+      "page": "IPE p. 22",
+      "badge": "Mapping",
+      "text": "Which river occupies the eastern margins of the Chotanagpur Plateau flowing through a RIFT VALLEY, has the Barakar as its main tributary, and joins the Hugli?",
+      "options": [
+        "Damodar (once \"Sorrow of Bengal\", tamed by Damodar Valley Corporation)",
+        "Son",
+        "Mahananda",
+        "Ramganga"
+      ],
+      "answer": 0,
+      "explanation": "Damodar flows through a rift valley on the eastern Chotanagpur margin, receives Barakar, joins Hugli, and was tamed by DVC.",
+      "hook": "Damodar = Rift valley (E. Chotanagpur) · Main trib = Barakar · Joins Hugli · DVC."
+    },
+    {
+      "id": "ipe03_q21",
+      "cat": "himalayan",
+      "catLabel": "Indus, Ganga & Brahmaputra",
+      "page": "IPE p. 22",
+      "badge": "Mapping",
+      "text": "Where does the Sarda (Saryu) river rise, what is it called in Nepal Himalayas, and which river does it join along the Indo-Nepal border?",
+      "options": [
+        "Rises in Milam glacier (Nepal Himalayas) as Goriganga; called Kali or Chauk along Indo-Nepal border; joins the Ghaghara",
+        "Rises in Gangotri glacier; joins the Gandak at Sonpur",
+        "Rises in Darjiling hills; joins Ganga in West Bengal",
+        "Rises in Garhwal near Gairsain; joins Ganga at Kannauj"
+      ],
+      "answer": 0,
+      "explanation": "Sarda/Saryu = Milam glacier (Goriganga) → Kali/Chauk along Indo-Nepal border → joins Ghaghara (which cuts a gorge at Shishapani after collecting Tila, Seti, Beri and joins Ganga at Chhapra!).",
+      "hook": "Sarda/Saryu = Milam glacier (Goriganga) → Kali/Chauk → joins Ghaghara (→ Chhapra)."
+    },
+    {
+      "id": "ipe03_q22",
+      "cat": "himalayan",
+      "catLabel": "Indus, Ganga & Brahmaputra",
+      "page": "IPE p. 21",
+      "badge": "Core Fact",
+      "text": "When was the \"Namami Gange Programme\" approved as a Flagship Programme by the Union Government, and how many main pillars does NCERT list for it?",
+      "options": [
+        "June 2014 | 8 main pillars (Sewerage Treatment, River-Front Dev, Surface Cleaning, Biodiversity, Afforestation, Public Awareness, Industrial Effluent Monitoring, Ganga Gram)",
+        "January 2016 | 4 pillars",
+        "August 2019 | 5 pillars",
+        "June 2010 | 10 pillars"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 21 box: Namami Gange Programme approved in June 2014 as an Integrated Conservation Mission with 8 main pillars including Ganga Gram and Industrial Effluent Monitoring.",
+      "hook": "Namami Gange = Approved June 2014 · 8 Pillars (incl. Ganga Gram)."
+    },
+    {
+      "id": "ipe03_q23",
+      "cat": "peninsular",
+      "catLabel": "Peninsular & Rajasthan Rivers",
+      "page": "IPE p. 23",
+      "badge": "Conceptual",
+      "text": "Which THREE major geological events in the distant past shaped the present Peninsular Drainage System according to NCERT p. 23?",
+      "options": [
+        "(1) Early Tertiary subsidence of western flank below the sea; (2) Himalayan upheaval causing northern-flank trough faulting (Narmada & Tapi rifts); (3) Slight NW-to-SE tilting of Peninsular block orienting rivers to Bay of Bengal",
+        "(1) Glacial melting; (2) Wind deflation; (3) Coral reef growth",
+        "(1) Uplift of Arabian Sea; (2) Sinking of Eastern Ghats; (3) NE-to-SW tilt",
+        "(1) Formation of Thar desert; (2) Malda Gap uplift"
+      ],
+      "answer": 0,
+      "explanation": "The 3 Peninsular drainage events explain why Western Ghats lie close to the coast (western flank subsided), why Narmada/Tapi lack deltas (trough faults filled with detritus), and why most rivers flow SE to Bay of Bengal (NW→SE tilt).",
+      "hook": "Peninsular Drainage 3 Events: W-flank subsidence · Narmada–Tapi trough faults · NW→SE tilt."
+    },
+    {
+      "id": "ipe03_q24",
+      "cat": "peninsular",
+      "catLabel": "Peninsular & Rajasthan Rivers",
+      "page": "IPE p. 23",
+      "badge": "Mapping",
+      "text": "Which state holds the LARGEST share of the drainage basin of (i) Godavari, (ii) Krishna, (iii) Kaveri, and (iv) Tapi respectively?",
+      "options": [
+        "Godavari: Maharashtra (49%) | Krishna: Karnataka (44%) | Kaveri: Tamil Nadu (56%) | Tapi: Maharashtra (79%)",
+        "Godavari: Andhra (60%) | Krishna: Maharashtra (50%) | Kaveri: Karnataka (60%) | Tapi: Gujarat (70%)",
+        "All four have their largest share in Madhya Pradesh",
+        "Godavari: Odisha | Krishna: Telangana | Kaveri: Kerala | Tapi: MP"
+      ],
+      "answer": 0,
+      "explanation": "NCERT exact basin % shares: Godavari (49% MH, 20% MP/CG, rest AP); Krishna (44% KA, 29% AP/TS, 27% MH); Kaveri (56% TN, 41% KA, 3% KL); Tapi (79% MH, 15% MP, 6% GJ); Mahanadi (53% MP/CG, 47% Odisha).",
+      "hook": "Largest Basin Share: Godavari=MH(49%) · Krishna=KA(44%) · Kaveri=TN(56%) · Tapi=MH(79%)."
+    },
+    {
+      "id": "ipe03_q25",
+      "cat": "peninsular",
+      "catLabel": "Peninsular & Rajasthan Rivers",
+      "page": "IPE p. 24",
+      "badge": "Mapping",
+      "text": "At which town does the Godavari form a picturesque gorge prone to heavy lower-reach floods, and after which city does it split into branches forming a large delta?",
+      "options": [
+        "Gorge south of Polavaram | Splits into delta after Rajamundri (navigable only in deltaic stretch)",
+        "Gorge at Jabalpur | Delta after Bharuch",
+        "Gorge at Hogenekal | Delta after Thanjavur",
+        "Gorge at Kota | Delta after Prayag"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 24: Godavari suffers heavy floods south of Polavaram (gorge), is navigable only in its deltaic stretch, and splits into several branches after Rajamundri.",
+      "hook": "Godavari = Polavaram gorge → splits into delta after Rajamundri."
+    },
+    {
+      "id": "ipe03_q26",
+      "cat": "himalayan",
+      "catLabel": "Indus, Ganga & Brahmaputra",
+      "page": "IPE p. 21",
+      "badge": "Mapping",
+      "text": "Which Himalayan river of the Indus system flows ONLY through India (originating at Beas Kund near Rohtang Pass at 4,000 m, forming gorges at Kati & Largi in Dhauladhar, and meeting Satluj at Harike in Punjab)?",
+      "options": [
+        "Beas",
+        "Ravi",
+        "Chenab",
+        "Jhelum"
+      ],
+      "answer": 0,
+      "explanation": "Beas rises at Beas Kund (Rohtang Pass, 4,000 m), flows through Kullu valley, cuts Kati & Largi gorges in Dhauladhar, and joins Satluj at Harike in Punjab—never entering Pakistan on its own!",
+      "hook": "Beas = Beas Kund (4,000 m) → Kati/Largi gorges → joins Satluj at Harike (100% inside India)."
+    },
+    {
+      "id": "ipe03_q27",
+      "cat": "peninsular",
+      "catLabel": "Peninsular & Rajasthan Rivers",
+      "page": "IPE p. 24",
+      "badge": "Core Fact",
+      "text": "Which five inter-basin water transfer / canal linkage schemes are specifically cited in NCERT IPE p. 24?",
+      "options": [
+        "Periyar Diversion Scheme, Indira Gandhi Canal, Kurnool–Cuddapah Canal, Beas–Satluj Link Canal, and Ganga–Kaveri Link Canal",
+        "Ken–Betwa, Kosi–Mechi, Par–Tapi, Godavari–Krishna, and Damodar Canal",
+        "Suez, Panama, Buckingham, and Agra Canals",
+        "Narmada Main Canal and Yamuna Canal only"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 24 lists 5 inter-basin examples: Periyar Diversion, Indira Gandhi Canal, Kurnool–Cuddapah Canal, Beas–Satluj Link, and Ganga–Kaveri Link.",
+      "hook": "NCERT Inter-basin links = Periyar · Indira Gandhi · Kurnool–Cuddapah · Beas–Satluj · Ganga–Kaveri."
     }
   ]
 });

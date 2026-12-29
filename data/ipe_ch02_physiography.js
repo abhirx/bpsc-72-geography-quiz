@@ -231,16 +231,186 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Desert, Coasts & Islands",
       "page": "IPE p. 15",
       "badge": "Mapping",
-      "text": "Which channel divides the Lakshadweep and Minicoy coral islands (Arabian Sea, 8°N–12°N, 36 islands) into the Amini Island (north) and Canannore Island (south) groups?",
+      "text": "In NCERT Class XI (2025–26 Reprint, p. 15), which channel is stated as broadly dividing the Lakshadweep & Minicoy coral islands (36 islands, 11 inhabited) between Amini (north) and Canannore (south)?",
       "options": [
         "Ten Degree Channel",
-        "Eleven Degree Channel (NCERT p. 16)",
+        "Nine Degree Channel (updated in NCERT 2025–26 Reprint)",
         "Duncan Passage",
         "Palk Strait"
       ],
       "answer": 1,
-      "explanation": "NCERT p. 16 explicitly states: The entire Lakshadweep & Minicoy group (built of coral deposits, Minicoy being the largest at 453 sq km? Wait: NCERT states Minicoy is largest) is broadly divided by the Eleventh Degree Channel (Amini to the north, Canannore to the south).",
-      "hook": "Lakshadweep (coral) divided by 11° Channel: Amini (N) & Canannore (S) | Largest = Minicoy."
+      "explanation": "NCERT 2025–26 Reprint (p. 15) states: Lakshadweep & Minicoy (8°N–12°N, 71°E–74°E, 220–440 km off Kerala coast, 36 coral islands, 11 inhabited, Minicoy largest) are broadly divided by the Nine Degree Channel (earlier prints wrote 11° Channel). Eastern seaboard has storm beaches of pebbles/shingles/boulders.",
+      "hook": "Lakshadweep (coral, 36 islands, 11 inhabited) = 9° Channel (2025–26 Reprint) · Storm beaches on east."
+    },
+    {
+      "id": "ipe02_q14",
+      "cat": "geology_himalayas",
+      "catLabel": "Geology, Himalayas & Plains",
+      "page": "IPE p. 8",
+      "badge": "Mapping",
+      "text": "Which irregular line marks the NORTHERN boundary of India's ancient, rigid Peninsular Block (composed of gneisses and granites since the Cambrian period)?",
+      "options": [
+        "From Kachchh along the western flank of the Aravalli Range near Delhi, then roughly parallel to the Yamuna and Ganga up to the Rajmahal Hills and Ganga delta",
+        "Along the Narmada river only",
+        "Along the Tropic of Cancer strictly",
+        "From Mumbai to Chennai"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 8: Kachchh → W. flank of Aravallis near Delhi → parallel to Yamuna & Ganga → Rajmahal Hills & Ganga delta (plus NE extensions Karbi Anglong & Meghalaya, and Rajasthan in west).",
+      "hook": "Peninsular Block N-boundary = Kachchh → Aravalli (Delhi) → Yamuna/Ganga → Rajmahal → Ganga delta."
+    },
+    {
+      "id": "ipe02_q15",
+      "cat": "geology_himalayas",
+      "catLabel": "Geology, Himalayas & Plains",
+      "page": "IPE p. 8",
+      "badge": "Mapping",
+      "text": "Which THREE river rift valleys and which BLOCK mountain range in the Peninsular Block are specifically cited by NCERT as proof of vertical movements and block faulting?",
+      "options": [
+        "Rift valleys: Narmada, Tapi, and Mahanadi | Block mountain: Satpura",
+        "Rift valleys: Ganga, Yamuna, and Kosi | Block mountain: Himalayas",
+        "Rift valleys: Godavari, Krishna, and Kaveri | Block mountain: Aravalli",
+        "Rift valleys: Indus, Satluj, and Beas | Block mountain: Shiwalik"
+      ],
+      "answer": 0,
+      "explanation": "Watch the trap: NCERT p. 8 lists THREE rift valleys — Narmada, Tapi, AND Mahanadi — alongside the Satpura block mountains!",
+      "hook": "Peninsular Rift Valleys (NCERT p. 8) = Narmada · Tapi · MAHANADI | Block Mt = Satpura."
+    },
+    {
+      "id": "ipe02_q16",
+      "cat": "geology_himalayas",
+      "catLabel": "Geology, Himalayas & Plains",
+      "page": "IPE p. 9",
+      "badge": "Conceptual",
+      "text": "Contrast the geological structure and river valleys of the Himalayas versus the Peninsular Block:",
+      "options": [
+        "Himalayas = young, weak, flexible (faults, folds, thrusts; fast youthful rivers cutting gorges, V-valleys, rapids) | Peninsula = rigid, stable (relict/residual mountains; shallow low-gradient valleys; east-flowing deltas)",
+        "Himalayas = rigid & ancient | Peninsula = young & flexible",
+        "Both have identical river gradients",
+        "Peninsular rivers cut deeper V-shaped gorges than Himalayan rivers"
+      ],
+      "answer": 0,
+      "explanation": "Himalayas are young/tectonic/flexible with youthful erosional valleys; Peninsula is rigid/stable with relict mountains (Aravalli, Nallamala, Javadi, Veliconda, Palkonda, Mahendragiri) and mature shallow valleys.",
+      "hook": "Himalayas = Young/flexible (gorges, rapids) | Peninsula = Rigid/stable (relict hills, shallow valleys)."
+    },
+    {
+      "id": "ipe02_q17",
+      "cat": "geology_himalayas",
+      "catLabel": "Geology, Himalayas & Plains",
+      "page": "IPE p. 11",
+      "badge": "Numerical",
+      "text": "What is the approximate East–West length and North–South width of the Great Himalayan Range (Central Axial Range)?",
+      "options": [
+        "Length: ~2,500 km E–W | Width: 160–400 km N–S",
+        "Length: 3,200 km E–W | Width: 150–300 km N–S",
+        "Length: 1,500 km E–W | Width: 50–100 km N–S",
+        "Length: 5,000 km E–W | Width: 800 km N–S"
+      ],
+      "answer": 0,
+      "explanation": "Great Himalayan range (Central Axial Range) = ~2,500 km long (E–W) and 160–400 km wide (N–S), acting as a physical, climatic, drainage, and cultural divide.",
+      "hook": "Great Himalayas = 2,500 km long · 160–400 km wide (vs Northern Plains = 3,200 km · 150–300 km)."
+    },
+    {
+      "id": "ipe02_q18",
+      "cat": "plateau",
+      "catLabel": "Peninsular Plateau & Ranges",
+      "page": "IPE p. 12",
+      "badge": "Conceptual",
+      "text": "What proves the general slope (elevation tilt) of the Peninsular Plateau is from WEST to EAST, and which soil dominates its western and northwestern parts?",
+      "options": [
+        "Eastward flow of major Peninsular rivers (Mahanadi, Godavari, Krishna, Kaveri) into the Bay of Bengal | Black soil dominates W & NW Deccan",
+        "Westward flow of the Narmada | Alluvial soil dominates",
+        "Northward flow of the Kaveri | Laterite soil dominates",
+        "Southward flow of the Chambal | Desert soil dominates"
+      ],
+      "answer": 0,
+      "explanation": "Rising from 150 m to 600–900 m, the Peninsular Plateau tilts W→E (shown by east-flowing rivers); its W & NW parts have an emphatic presence of black soil, plus quartzite dykes serving as natural water-storage sites.",
+      "hook": "Peninsular tilt = W→E (east-flowing rivers) | W/NW Deccan = Black soil + quartzite dykes."
+    },
+    {
+      "id": "ipe02_q19",
+      "cat": "plateau",
+      "catLabel": "Peninsular Plateau & Ranges",
+      "page": "IPE p. 13",
+      "badge": "Mapping",
+      "text": "Which three ranges form the NORTHERN border of the Deccan Plateau, and which ranges bound the Central Highlands on the west and east?",
+      "options": [
+        "Deccan N-border: Satpura, Maikal range & Mahadeo hills | Central Highlands: Aravalli (West) to Rajmahal Hills (East, with Chotanagpur to its south)",
+        "Deccan N-border: Vindhyas only | Central Highlands: Nilgiris to Garo Hills",
+        "Deccan N-border: Aravalli | Central Highlands: Western Ghats to Eastern Ghats",
+        "Deccan N-border: Kaimur | Central Highlands: Shiwalik to Satpura"
+      ],
+      "answer": 0,
+      "explanation": "Deccan Plateau is bordered by Western Ghats (W), Eastern Ghats (E), and Satpura–Maikal–Mahadeo (N). Central Highlands (700–1,000 m, sloping N/NE) run from Aravallis (W) to Rajmahal Hills (E).",
+      "hook": "Deccan N-border = Satpura–Maikal–Mahadeo | Central Highlands = Aravalli (W) → Rajmahal (E)."
+    },
+    {
+      "id": "ipe02_q20",
+      "cat": "desert_coasts",
+      "catLabel": "Desert, Coasts & Islands",
+      "page": "IPE p. 14",
+      "badge": "Mapping",
+      "text": "Arrange the four regional subdivisions of India's Western Coastal Plain from NORTH to SOUTH:",
+      "options": [
+        "Kachchh & Kathiawar coast (Gujarat) → Konkan coast (Maharashtra) → Goan coast (Goa/Karnataka) → Malabar coast (Kerala)",
+        "Malabar → Konkan → Goan → Kathiawar",
+        "Konkan → Kathiawar → Malabar → Coromandel",
+        "Kachchh → Coromandel → Konkan → Malabar"
+      ],
+      "answer": 0,
+      "explanation": "Western coast N→S: Kachchh & Kathiawar (Gujarat) → Konkan (Maharashtra) → Goan coast → Malabar coast (Karnataka & Kerala, famous for Kayals/backwaters & Punnamada Kayal boat race).",
+      "hook": "West Coast N→S: Kachchh/Kathiawar → Konkan → Goan → Malabar (Kayals)."
+    },
+    {
+      "id": "ipe02_q21",
+      "cat": "desert_coasts",
+      "catLabel": "Desert, Coasts & Islands",
+      "page": "IPE p. 15",
+      "badge": "Mapping",
+      "text": "Which two principal groups of islets belong to the Andaman & Nicobar Islands (Bay of Bengal), and what type of rainfall and vegetation do these islands have?",
+      "options": [
+        "Ritchie's Archipelago and Labyrinth Island | Convectional rainfall and Equatorial vegetation",
+        "Amini and Canannore | Orographic snowfall and Tundra",
+        "Minicoy and Kavaratti | Winter cyclonic rain and Thorn forest",
+        "Sagar and Majuli | Monsoon deciduous"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 15: Bay of Bengal islands (~572 islets, 6°N–14°N, 92°E–94°E) include Ritchie's Archipelago and Labyrinth Island, receiving convectional rainfall with equatorial vegetation.",
+      "hook": "Andaman & Nicobar = Ritchie's Archipelago + Labyrinth Island · Convectional rain · Equatorial forest."
+    },
+    {
+      "id": "ipe02_q22",
+      "cat": "desert_coasts",
+      "catLabel": "Desert, Coasts & Islands",
+      "page": "IPE p. 15",
+      "badge": "BPSC Trap",
+      "text": "Arrange the four major peaks of Andaman & Nicobar Islands (NCERT p. 15) from HIGHEST to LOWEST:",
+      "options": [
+        "Saddle Peak (N. Andaman, 738 m) > Mt. Thuiller (Great Nicobar, 642 m) > Mt. Diavolo (Middle Andaman, 515 m) > Mt. Koyob (S. Andaman, 460 m)",
+        "Mt. Thuiller > Saddle Peak > Mt. Koyob > Mt. Diavolo",
+        "Saddle Peak > Mt. Diavolo > Mt. Thuiller > Mt. Koyob",
+        "Mt. Diavolo > Saddle Peak > Mt. Thuiller > Mt. Koyob"
+      ],
+      "answer": 0,
+      "explanation": "Height order: Saddle Peak (738 m, N. Andaman) > Mt. Thuiller (642 m, Great Nicobar) > Mt. Diavolo (515 m, Middle Andaman) > Mt. Koyob (460 m, S. Andaman).",
+      "hook": "A&N Peaks: Saddle (738) > Thuiller (642) > Diavolo (515) > Koyob (460)."
+    },
+    {
+      "id": "ipe02_q23",
+      "cat": "desert_coasts",
+      "catLabel": "Desert, Coasts & Islands",
+      "page": "IPE p. 14",
+      "badge": "Core Fact",
+      "text": "Which famous annual boat race is held in Punnamada Kayal (backwater) on the Malabar Coast of Kerala?",
+      "options": [
+        "Nehru Trophy Vallamkali",
+        "Brahmaputra Regatta",
+        "Chilika Boat Race",
+        "Konkan Yacht Derby"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 14 highlights Kayals (backwaters) as a distinguishing feature of the Malabar coast, with the famous Nehru Trophy Vallamkali boat race held annually in Punnamada Kayal, Kerala.",
+      "hook": "Malabar Kayals = Nehru Trophy Vallamkali in Punnamada Kayal (Kerala)."
     }
   ]
 });

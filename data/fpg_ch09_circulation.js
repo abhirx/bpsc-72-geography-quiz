@@ -275,6 +275,142 @@ window.BPSC_CHAPTERS.push({
       "answer": 1,
       "explanation": "Tornadoes descend from severe cumulonimbus thunderstorms with extremely low central pressure, generally in middle latitudes; over the sea they are called water spouts.",
       "hook": "Tornadoes = Middle latitudes | Tornado over sea = Water spout."
+    },
+    {
+      "id": "fpg09_q16",
+      "cat": "circulation",
+      "catLabel": "Planetary Winds, ENSO & Local Winds",
+      "page": "FPG p. 80",
+      "badge": "Conceptual",
+      "text": "In the Tricellular Model of General Atmospheric Circulation (Fig. 9.6), match the three meridional cells with their latitude belts:\n1. Hadley Cell\n2. Ferrel Cell\n3. Polar Cell",
+      "options": [
+        "1: Tropics (0°–30°, ITCZ rise → Subtropical High sink) | 2: Middle latitudes (30°–60°, surface Westerlies) | 3: Polar latitudes (60°–90°, Polar Easterlies)",
+        "1: 60°–90° | 2: 0°–30° | 3: 30°–60°",
+        "1: 30°–60° | 2: 60°–90° | 3: 0°–30°",
+        "All three occur only in the Northern Hemisphere"
+      ],
+      "answer": 0,
+      "explanation": "Tricellular circulation: Hadley Cell (0°–30°, Easterlies/Trades at surface), Ferrel Cell (30°–60°, Westerlies at surface), Polar Cell (60°–90°, Polar Easterlies at surface).",
+      "hook": "3 Cells (0°→90°): Hadley (0–30°, Trades) → Ferrel (30–60°, Westerlies) → Polar (60–90°, Polar Easterlies)."
+    },
+    {
+      "id": "fpg09_q17",
+      "cat": "circulation",
+      "catLabel": "Planetary Winds, ENSO & Local Winds",
+      "page": "FPG p. 81",
+      "badge": "Conceptual",
+      "text": "Compare Sea Breeze and Land Breeze in coastal regions:",
+      "options": [
+        "Sea Breeze blows during DAY from cooler high-pressure sea to warmer low-pressure land; Land Breeze blows at NIGHT from cooler high-pressure land to warmer low-pressure sea",
+        "Sea Breeze blows at night; Land Breeze blows during day",
+        "Both blow from land to sea",
+        "Both are upper-tropospheric geostrophic winds"
+      ],
+      "answer": 0,
+      "explanation": "Land heats faster by day (low pressure → Sea Breeze blows sea→land) and cools faster by night (high pressure → Land Breeze blows land→sea).",
+      "hook": "Day = Sea Breeze (sea→land) | Night = Land Breeze (land→sea)."
+    },
+    {
+      "id": "fpg09_q18",
+      "cat": "circulation",
+      "catLabel": "Planetary Winds, ENSO & Local Winds",
+      "page": "FPG p. 81",
+      "badge": "Conceptual",
+      "text": "How does a Valley Breeze (daytime) differ from a Mountain Breeze (nighttime) in mountainous terrain?",
+      "options": [
+        "By day, heated mountain slopes pull air UP the valley (Valley Breeze); by night, cooled slopes drain dense air DOWN into the valley (Mountain Breeze)",
+        "By day, air sinks into valleys; by night, air rises up peaks",
+        "Valley breeze is cold; Mountain breeze is hot",
+        "Both occur only over deserts"
+      ],
+      "answer": 0,
+      "explanation": "Daytime slope heating creates upslope Valley Breeze; nighttime radiative cooling on slopes sends cool air downslope as Mountain Breeze (and from high plateaus/ice fields as Katabatic wind).",
+      "hook": "Day = Valley Breeze (UP slope) | Night = Mountain/Katabatic Breeze (DOWN slope)."
+    },
+    {
+      "id": "fpg09_q19",
+      "cat": "pressure_winds",
+      "catLabel": "Pressure, Coriolis & Geostrophic",
+      "page": "FPG p. 78",
+      "badge": "Core Fact",
+      "text": "Which instrument measures atmospheric pressure, and up to what height does surface Frictional Force generally influence wind speed?",
+      "options": [
+        "Mercury or Aneroid Barometer | Frictional force extends up to 1–3 km elevation (minimal over sea surface)",
+        "Hygrometer | Up to 50 km",
+        "Seismograph | Up to 18 km",
+        "Anemometer | Up to 100 m only"
+      ],
+      "answer": 0,
+      "explanation": "Atmospheric pressure is measured by a mercury or aneroid barometer (in millibars). Surface friction slows winds up to 1–3 km elevation and is minimal over the sea.",
+      "hook": "Barometer = Pressure (mb) | Friction layer = 1–3 km (minimal over sea)."
+    },
+    {
+      "id": "fpg09_q20",
+      "cat": "cyclones",
+      "catLabel": "Air Masses, Fronts & Cyclones",
+      "page": "FPG p. 81",
+      "badge": "Core Fact",
+      "text": "How many major Air Mass types are recognised by NCERT based on five homogeneous source regions?",
+      "options": [
+        "5 types: Maritime Tropical (mT), Continental Tropical (cT), Maritime Polar (mP), Continental Polar (cP), and Continental Arctic (cA)",
+        "3 types: Warm, Cold, and Occluded",
+        "4 types: Equatorial, Monsoon, Desert, and Tundra",
+        "2 types: Cyclone and Anticyclone"
+      ],
+      "answer": 0,
+      "explanation": "Five air masses: mT (warm tropical/subtropical oceans), cT (subtropical hot deserts), mP (cold high-latitude oceans), cP (very cold snow-covered high-lat continents), cA (permanently ice-covered Arctic/Antarctic).",
+      "hook": "5 Air Masses = mT · cT · mP · cP · cA (no mA!)."
+    },
+    {
+      "id": "fpg09_q21",
+      "cat": "cyclones",
+      "catLabel": "Air Masses, Fronts & Cyclones",
+      "page": "FPG p. 82",
+      "badge": "Conceptual",
+      "text": "In an Extra-Tropical Cyclone, what cloud/weather contrast occurs along a Warm Front versus a Cold Front?",
+      "options": [
+        "Warm air glides gently over cold air ahead of a warm front (sequence of layered clouds & steady precipitation), whereas a cold front pushes warm air sharply upward producing towering cumulus clouds",
+        "Cold fronts produce no clouds at all",
+        "Warm fronts move faster than cold fronts",
+        "Fronts occur mainly at the Equator"
+      ],
+      "answer": 0,
+      "explanation": "Along a warm front, warm air glides over cold air giving a cloud sequence; along a faster-moving cold front, cold air wedges under warm air forcing rapid uplift and cumulus clouds until occlusion occurs.",
+      "hook": "Warm front = gentle glide (cloud sequence) | Cold front = faster, pushes warm air up (cumulus)."
+    },
+    {
+      "id": "fpg09_q22",
+      "cat": "cyclones",
+      "catLabel": "Air Masses, Fronts & Cyclones",
+      "page": "FPG p. 83",
+      "badge": "BPSC Trap",
+      "text": "Which of the following is NOT one of the five favourable conditions for Tropical Cyclone formation listed in NCERT p. 83?",
+      "options": [
+        "Large sea surface with temperature >27°C and presence of Coriolis force",
+        "Small variations in vertical wind speed and pre-existing weak low-pressure area",
+        "Upper-level divergence above the sea-level system",
+        "Presence of a sharp polar front over a cold continent"
+      ],
+      "answer": 3,
+      "explanation": "Polar fronts drive Extra-Tropical Cyclones—NOT Tropical Cyclones! Tropical cyclones need >27°C sea, Coriolis force, low vertical wind shear, pre-existing low pressure, and upper-level divergence.",
+      "hook": "Tropical Cyclone 5 conditions: >27°C sea · Coriolis · Low vertical shear · Weak low · Upper divergence."
+    },
+    {
+      "id": "fpg09_q23",
+      "cat": "cyclones",
+      "catLabel": "Air Masses, Fronts & Cyclones",
+      "page": "FPG p. 83",
+      "badge": "Numerical",
+      "text": "Over the Bay of Bengal, Arabian Sea, and Indian Ocean, what is the typical diameter of a tropical cyclonic storm, its daily speed, and the latitude beyond which it generally recurves?",
+      "options": [
+        "Diameter: 600–1,200 km | Speed: 300–500 km/day | Recurves after crossing 20°N (becoming more destructive)",
+        "Diameter: 50–100 km | Speed: 2,000 km/day | Recurves at 5°N",
+        "Diameter: 3,000 km | Speed: 50 km/day | Recurves at 45°N",
+        "Diameter: 150 km | Speed: 1,000 km/day | Never recurves"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 83: Eye/circulating core = 150–250 km; overall Indian Ocean storm diameter = 600–1,200 km; forward movement = 300–500 km/day; storms crossing 20°N generally recurve and turn more destructive.",
+      "hook": "Indian Ocean Cyclone = 600–1,200 km wide · 300–500 km/day · Recurves >20°N."
     }
   ]
 });

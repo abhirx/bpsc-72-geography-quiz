@@ -152,6 +152,108 @@ window.BPSC_CHAPTERS.push({
       "answer": 0,
       "explanation": "Stratosphere (tropopause to 50 km, contains Ozone layer); Mesosphere (50–80 km, temp drops again to −100°C at mesopause); Ionosphere (80–400 km, ions reflect radio waves back to Earth, temp rises with height); above it is rarefied Exosphere.",
       "hook": "Strato (50 km, Ozone) → Meso (80 km, −100°C coldest!) → Iono (80–400 km, Radio waves) → Exo."
+    },
+    {
+      "id": "fpg07_q9",
+      "cat": "composition",
+      "catLabel": "Composition (Gases, Vapour, Dust)",
+      "page": "FPG p. 64",
+      "badge": "Core Fact",
+      "text": "Which gas constitutes the largest portion of Earth's atmosphere, and why does water vapour act like a thermal blanket for the Earth?",
+      "options": [
+        "Nitrogen (~78%) | Water vapour absorbs part of incoming insolation and preserves Earth's radiated heat, preventing extreme heat or cold",
+        "Oxygen (~21%) | Water vapour reflects all UV rays",
+        "Carbon dioxide | Water vapour blocks only short-wave light",
+        "Argon | Water vapour cools the stratosphere"
+      ],
+      "answer": 0,
+      "explanation": "Nitrogen is the most abundant gas in the atmosphere. Water vapour (0–4% by volume, decreasing with altitude and poleward) absorbs part of insolation and preserves terrestrial heat, acting like a blanket and influencing air stability/instability.",
+      "hook": "Major gas = Nitrogen | Water vapour = thermal blanket + air stability/instability."
+    },
+    {
+      "id": "fpg07_q10",
+      "cat": "composition",
+      "catLabel": "Composition (Gases, Vapour, Dust)",
+      "page": "FPG p. 65",
+      "badge": "Core Fact",
+      "text": "Which of the following is NOT listed by NCERT among the sources of atmospheric dust particles?",
+      "options": [
+        "Sea salts, fine soil, and smoke-soot",
+        "Ash, pollen, and disintegrated particles of meteors",
+        "Ozone molecules from the stratosphere",
+        "Dust carried by convectional air currents to great heights"
+      ],
+      "answer": 2,
+      "explanation": "NCERT p. 65 lists sea salts, fine soil, smoke-soot, ash, pollen, dust, and disintegrated meteor particles as solid dust particles—not ozone (which is a gas).",
+      "hook": "Dust sources = Sea salt · Soil · Soot · Ash · Pollen · Disintegrated meteor particles."
+    },
+    {
+      "id": "fpg07_q11",
+      "cat": "structure",
+      "catLabel": "5 Atmospheric Layers & Heights",
+      "page": "FPG p. 65",
+      "badge": "Conceptual",
+      "text": "On what two primary physical properties is the atmospheric column divided into five distinct layers, and why is the Tropopause named a \"pause\"?",
+      "options": [
+        "Density and temperature | Because temperature remains nearly constant at the tropopause boundary separating troposphere and stratosphere",
+        "Humidity and wind speed | Because winds stop completely",
+        "Oxygen and nitrogen ratio | Because gravity ends there",
+        "Pressure and rainfall | Because clouds stop forming at 50 km"
+      ],
+      "answer": 0,
+      "explanation": "Atmospheric density is highest near the surface and falls with altitude; the five layers are demarcated by temperature conditions. At the tropopause, temperature stops falling and stays nearly constant.",
+      "hook": "5 layers based on Temperature | Tropopause = temperature becomes nearly constant."
+    },
+    {
+      "id": "fpg07_q12",
+      "cat": "structure",
+      "catLabel": "5 Atmospheric Layers & Heights",
+      "page": "FPG p. 65",
+      "badge": "BPSC Trap",
+      "text": "In which atmospheric layer does temperature drop to its LOWEST point (reaching −100°C at ~80 km altitude)?",
+      "options": [
+        "Troposphere",
+        "Stratosphere",
+        "Mesosphere (at the Mesopause)",
+        "Ionosphere / Thermosphere"
+      ],
+      "answer": 2,
+      "explanation": "In the Mesosphere (50–80 km), temperature decreases again with height and plunges to −100°C at 80 km (mesopause)—making it the coldest layer of the atmosphere!",
+      "hook": "Coldest layer = Mesosphere (−100°C at 80 km mesopause)."
+    },
+    {
+      "id": "fpg07_q13",
+      "cat": "structure",
+      "catLabel": "5 Atmospheric Layers & Heights",
+      "page": "FPG p. 66",
+      "badge": "Core Fact",
+      "text": "Which six variables are listed in NCERT Ch. 7 as the main \"Elements of Weather and Climate\" that influence human life?",
+      "options": [
+        "Temperature, pressure, winds, humidity, clouds, and precipitation",
+        "Latitude, longitude, altitude, relief, ocean currents, and vegetation",
+        "Crust, mantle, core, lithosphere, asthenosphere, and hydrosphere",
+        "Nitrogen, oxygen, argon, CO2, ozone, and dust"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 66 box: The six main elements of weather and climate are temperature, pressure, winds, humidity, clouds, and precipitation.",
+      "hook": "6 Elements of Weather & Climate = Temp · Pressure · Winds · Humidity · Clouds · Precipitation."
+    },
+    {
+      "id": "fpg07_q14",
+      "cat": "structure",
+      "catLabel": "5 Atmospheric Layers & Heights",
+      "page": "FPG p. 66",
+      "badge": "Core Fact",
+      "text": "Although Earth's atmosphere has five layers, which layers are geographers primarily concerned with according to NCERT p. 66?",
+      "options": [
+        "The first two layers (Troposphere and Stratosphere)",
+        "Mesosphere and Exosphere",
+        "Ionosphere and Exosphere",
+        "Only the Thermosphere"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 66 concludes that while all layers exercise influence, geographers are primarily concerned with the first two layers (Troposphere and Stratosphere), where weather, climate, biological activity, and the ozone shield operate.",
+      "hook": "Geographers focus mainly on first 2 layers: Troposphere & Stratosphere."
     }
   ]
 });

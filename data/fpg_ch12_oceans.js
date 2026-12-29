@@ -156,6 +156,176 @@ window.BPSC_CHAPTERS.push({
       "answer": 1,
       "explanation": "Halocline is the distinct zone where ocean salinity increases sharply with depth. Higher salinity increases seawater density, causing denser high-salinity water to sink below lower-salinity water.",
       "hook": "Rapid Temp drop = Thermocline | Rapid Salinity rise = Halocline."
+    },
+    {
+      "id": "fpg12_q9",
+      "cat": "relief",
+      "catLabel": "Ocean Floor Relief",
+      "page": "FPG p. 101",
+      "badge": "Numerical",
+      "text": "What percentage of planetary water is held in the oceans, and roughly what share of precipitation falling on land returns to the atmosphere via evaporation?",
+      "options": [
+        "~71% in oceans | ~59% returns via evaporation (remainder becomes surface runoff, groundwater infiltration, or glaciers)",
+        "~97% in rivers | ~10% evaporates",
+        "~50% in oceans | ~90% evaporates",
+        "~71% in glaciers | ~29% in oceans"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 101 states ~71% of planetary water is in the oceans, and nearly 59% of water falling on land returns to the atmosphere through evaporation (note: in Ch. 12 Exercise, \"Hydration\" is NOT part of the hydrological cycle!).",
+      "hook": "NCERT Ch. 12: 71% water in oceans · 59% returns via evaporation · Hydration ≠ water cycle."
+    },
+    {
+      "id": "fpg12_q10",
+      "cat": "relief",
+      "catLabel": "Ocean Floor Relief",
+      "page": "FPG p. 101",
+      "badge": "Numerical",
+      "text": "Match the four major divisions of the Ocean Floor with their exact NCERT depths and gradients:\n1. Continental Shelf\n2. Continental Slope\n3. Deep Sea Plain\n4. Oceanic Deeps (Trenches)",
+      "options": [
+        "1: ≤1° gradient, 30–600 m deep, avg 80 km wide | 2: 2°–5° gradient, 200–3,000 m deep (marks end of continents) | 3: 3,000–6,000 m, flattest & smoothest | 4: 3–5 km deeper than surrounding floor",
+        "1: 3,000–6,000 m | 2: 30–600 m | 3: 200–3,000 m | 4: 500 m",
+        "1: 10° gradient | 2: 1° gradient | 3: rugged ridges | 4: flat plains",
+        "All four lie above 200 m depth"
+      ],
+      "answer": 0,
+      "explanation": "Shelf (≤1°, 30–600 m, avg 80 km wide, ends at shelf break) → Slope (2°–5°, 200–3,000 m, canyons & trenches, end of continents) → Deep Sea Plain (3,000–6,000 m, flattest/smoothest, fine clay/silt) → Trenches (3–5 km deeper than floor).",
+      "hook": "Shelf (≤1°, 80 km) → Slope (2–5°, 200–3,000 m) → Deep Sea Plain (3–6 km, flattest) → Trenches."
+    },
+    {
+      "id": "fpg12_q11",
+      "cat": "relief",
+      "catLabel": "Ocean Floor Relief",
+      "page": "FPG p. 102",
+      "badge": "BPSC Trap",
+      "text": "Which of the following is NOT a \"minor relief feature\" of the ocean floor in NCERT Ch. 12 (Exercise), and which ocean is the SMALLEST?",
+      "options": [
+        "Oceanic Deep (it is one of the 4 MAJOR divisions, unlike Seamount, Guyot, Atoll, Mid-Oceanic Ridge, Submarine Canyon) | Smallest ocean: Arctic Ocean",
+        "Atoll | Smallest ocean: Indian Ocean",
+        "Guyot | Smallest ocean: Atlantic Ocean",
+        "Seamount | Smallest ocean: Southern Ocean"
+      ],
+      "answer": 0,
+      "explanation": "NCERT Ch. 12 Exercise: Oceanic Deep is a MAJOR division (not minor); Arctic Ocean is the smallest of the five oceans (Pacific, Atlantic, Indian, Southern, Arctic).",
+      "hook": "Major 4 = Shelf, Slope, Deep Sea Plain, Oceanic Deep | Smallest Ocean = Arctic."
+    },
+    {
+      "id": "fpg12_q12",
+      "cat": "relief",
+      "catLabel": "Ocean Floor Relief",
+      "page": "FPG p. 102",
+      "badge": "Mapping",
+      "text": "Which island nation is cited by NCERT p. 102 as a peak of the Mid-Atlantic Ridge rising above the ocean surface?",
+      "options": [
+        "Iceland",
+        "Madagascar",
+        "Sri Lanka",
+        "Greenland"
+      ],
+      "answer": 0,
+      "explanation": "Mid-oceanic ridge mountain chains reach ~2,500 m high, and some peaks emerge above sea level—Iceland (part of the Mid-Atlantic Ridge) is NCERT's classic example.",
+      "hook": "Exposed peak of Mid-Atlantic Ridge = Iceland."
+    },
+    {
+      "id": "fpg12_q13",
+      "cat": "temp",
+      "catLabel": "Ocean Temperature & Thermocline",
+      "page": "FPG p. 104",
+      "badge": "Numerical",
+      "text": "What is the average surface temperature of equatorial ocean waters, and at what approximate rate does ocean surface temperature decrease per degree of latitude poleward?",
+      "options": [
+        "~27°C at equator | Decreases ~0.5°C per latitude (~22°C at 20°, ~14°C at 40°, ~0°C near poles)",
+        "~35°C at equator | Decreases 2°C per latitude",
+        "~15°C at equator | Uniform to 60°",
+        "~27°C at equator | Increases toward poles"
+      ],
+      "answer": 0,
+      "explanation": "Average surface ocean temp = 27°C at equator, dropping ~0.5°C per degree of latitude (22°C at 20°, 14°C at 40°, 0°C at poles). Vertically, temperature falls very rapidly down to 200 m, then slows down.",
+      "hook": "Ocean Surface Temp: 27°C (0°) → 22°C (20°) → 14°C (40°) → 0°C (Poles) · −0.5°C/lat."
+    },
+    {
+      "id": "fpg12_q14",
+      "cat": "temp",
+      "catLabel": "Ocean Temperature & Thermocline",
+      "page": "FPG p. 103",
+      "badge": "Mapping",
+      "text": "How do the Gulf Stream and the Labrador Current affect coastal temperatures on opposite sides of the North Atlantic?",
+      "options": [
+        "Warm Gulf Stream raises temperatures along eastern North America & Western Europe, while cold Labrador Current lowers temperatures along NE North America",
+        "Gulf Stream cools Europe; Labrador warms Canada",
+        "Both are cold currents",
+        "Both are warm currents"
+      ],
+      "answer": 0,
+      "explanation": "Warm Gulf Stream + North Atlantic Drift warm E. North America & W. Europe; cold Labrador Current cools NE North America.",
+      "hook": "Gulf Stream (Warm) = warms E. US & W. Europe | Labrador (Cold) = cools NE North America."
+    },
+    {
+      "id": "fpg12_q15",
+      "cat": "salinity",
+      "catLabel": "Salinity & Halocline",
+      "page": "FPG p. 105",
+      "badge": "Mapping",
+      "text": "Despite its high-latitude location, why does the North Sea record HIGHER salinity than the nearby Baltic Sea?",
+      "options": [
+        "North Sea receives more saline water brought by the North Atlantic Drift, whereas the Baltic Sea receives huge freshwater influx from rivers",
+        "North Sea has higher temperatures than the Red Sea",
+        "Baltic Sea has zero rivers",
+        "North Sea is completely landlocked"
+      ],
+      "answer": 0,
+      "explanation": "North Sea = higher salinity (North Atlantic Drift); Baltic Sea = low salinity (large river influx). Similarly, Mediterranean = high salinity (high evaporation); Black Sea = very low salinity (enormous river influx).",
+      "hook": "High Salinity: North Sea (NAD), Mediterranean (evap) | Low: Baltic & Black Sea (river influx)."
+    },
+    {
+      "id": "fpg12_q16",
+      "cat": "salinity",
+      "catLabel": "Salinity & Halocline",
+      "page": "FPG p. 105",
+      "badge": "Numerical",
+      "text": "What is the average salinity of the Atlantic Ocean versus the Indian Ocean, and where in the Atlantic is maximum salinity (37 o/oo) observed?",
+      "options": [
+        "Atlantic avg: ~36 o/oo (max 37 o/oo between 20°N–30°N & 20°W–60°W) | Indian Ocean avg: 35 o/oo",
+        "Atlantic avg: 25 o/oo | Indian avg: 41 o/oo",
+        "Atlantic avg: 41 o/oo | Indian avg: 24.7 o/oo",
+        "Both average 30 o/oo"
+      ],
+      "answer": 0,
+      "explanation": "Open ocean = 33–37‰; Atlantic avg = 36‰ (max 37‰ in 20–30°N, 20–60°W); Indian Ocean avg = 35‰; landlocked Red Sea = 41‰; hot dry lagoons up to 70‰; Arctic/estuaries fluctuate 0–35‰.",
+      "hook": "Salinity: Open ocean 33–37‰ · Atlantic 36‰ (max 37‰) · Indian 35‰ · Red Sea 41‰."
+    },
+    {
+      "id": "fpg12_q17",
+      "cat": "salinity",
+      "catLabel": "Salinity & Halocline",
+      "page": "FPG p. 105",
+      "badge": "Conceptual",
+      "text": "Why is salinity at great ocean depths virtually FIXED compared to the variable surface layer?",
+      "options": [
+        "Because at depth there is no way for water to be lost (by evaporation/freezing) or salt to be added/diluted by rivers",
+        "Because deep water has zero salt",
+        "Because winds stir the ocean floor constantly",
+        "Because sunlight heats the abyssal plain"
+      ],
+      "answer": 0,
+      "explanation": "Surface salinity fluctuates with evaporation, precipitation, river inflow, and ice freezing/thawing; deep ocean salinity is nearly constant, with dense high-salinity water resting below lower-salinity surface water.",
+      "hook": "Deep ocean salinity = Fixed (no evaporation/river dilution) → stratified by density."
+    },
+    {
+      "id": "fpg12_q18",
+      "cat": "salinity",
+      "catLabel": "Salinity & Halocline",
+      "page": "FPG p. 105",
+      "badge": "Mapping",
+      "text": "In the Pacific Ocean, why does salinity drop from 35 o/oo to 31 o/oo on the western parts of the Northern Hemisphere?",
+      "options": [
+        "Due to the influx of melted freshwater from the Arctic region",
+        "Due to high evaporation near Japan",
+        "Due to volcanic eruptions",
+        "Due to the Gulf Stream"
+      ],
+      "answer": 0,
+      "explanation": "NCERT p. 105: Western North Pacific salinity falls from 35‰ to 31‰ due to Arctic meltwater influx (and drops to 33‰ south of 15°–20°S).",
+      "hook": "Western N. Pacific salinity drops (35→31‰) = Arctic meltwater influx."
     }
   ]
 });
