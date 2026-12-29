@@ -33,12 +33,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In geomorphology, what is the difference between Degradation, Aggradation, and Gradation?",
       "options": [
-        "Degradation = filling depressions; Aggradation = wearing down elevations",
         "Degradation = wearing down of relief/elevations; Aggradation = filling up of basins/depressions; Gradation = wearing down of relief variations through erosion",
+        "Endogenic forces cause degradation while exogenic forces build mountains",
         "Gradation is purely an endogenic process",
-        "Endogenic forces cause degradation while exogenic forces build mountains"
+        "Degradation = filling depressions; Aggradation = wearing down elevations"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Endogenic forces are mainly land-building; exogenic forces are mainly land-wearing, causing degradation (wearing down elevations) and aggradation (filling depressions).",
       "hook": "Endogenic = Land-building | Exogenic = Degradation (wear) + Aggradation (fill)."
     },
@@ -67,12 +67,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "What are the main sources of internal energy driving endogenic geomorphic processes?",
       "options": [
-        "Solar insolation and wind gradients",
         "Radioactivity, rotational and tidal friction, and primordial heat from Earth's origin",
         "Gravity and atmospheric pressure alone",
+        "Solar insolation and wind gradients",
         "Photosynthesis and chemical solution"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Endogenic energy comes mainly from radioactivity, rotational & tidal friction, and primordial heat—inducing diastrophism and volcanism via geothermal gradients.",
       "hook": "Endogenic energy trio = Radioactivity + Rotational/Tidal friction + Primordial heat."
     },
@@ -86,8 +86,8 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Diastrophism",
         "Denudation",
-        "Metamorphism",
-        "Differentiation"
+        "Differentiation",
+        "Metamorphism"
       ],
       "answer": 1,
       "explanation": "Denudation (from \"denude\" = to strip off or uncover) encompasses weathering, mass movements, erosion, and transportation. Shear stresses act along rock faces to break them.",
@@ -101,12 +101,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why is Weathering described as an \"in-situ\" (on-site) process?",
       "options": [
-        "Because it happens only in limestone caves",
-        "Because rocks undergo mechanical disintegration and chemical decomposition with very little or no motion/transportation of materials",
+        "Because it occurs only inside the mantle",
         "Because it requires glaciers to transport boulders",
-        "Because it occurs only inside the mantle"
+        "Because it happens only in limestone caves",
+        "Because rocks undergo mechanical disintegration and chemical decomposition with very little or no motion/transportation of materials"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Weathering breaks down rocks mechanically and chemically on-site with negligible movement—unlike erosion, which actively acquires and transports rock debris.",
       "hook": "Weathering = In-situ (on-site, no transport) | Erosion = Acquisition + Transport."
     },
@@ -118,12 +118,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which five processes constitute Chemical Weathering in NCERT?",
       "options": [
-        "Solution, carbonation, hydration, oxidation, and reduction",
-        "Abrasion, plucking, deflation, attrition, and saltation",
+        "Unloading, frost wedging, thermal expansion, and exfoliation",
         "Creep, slump, debris slide, rock fall, and solifluction",
-        "Unloading, frost wedging, thermal expansion, and exfoliation"
+        "Solution, carbonation, hydration, oxidation, and reduction",
+        "Abrasion, plucking, deflation, attrition, and saltation"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Chemical weathering acts via solution, carbonation, hydration, oxidation, and reduction—accelerated by water, oxygen, CO2, and heat.",
       "hook": "Chemical weathering 5: Solution · Carbonation · Hydration · Oxidation · Reduction."
     },
@@ -136,11 +136,11 @@ window.BPSC_CHAPTERS.push({
       "text": "Regarding \"Exfoliation\", which statement from NCERT p. 41 is strictly accurate?",
       "options": [
         "Exfoliation is a chemical weathering process",
-        "Exfoliation is a RESULT, not a process; exfoliation domes result from unloading while tors result from thermal expansion",
+        "Exfoliation occurs exclusively in tropical rainforests",
         "Exfoliation domes form only by frost wedging",
-        "Exfoliation occurs exclusively in tropical rainforests"
+        "Exfoliation is a RESULT, not a process; exfoliation domes result from unloading while tors result from thermal expansion"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "NCERT explicitly highlights: \"Exfoliation is a result but not a process.\" Flaking off of curved sheets yields smooth rounded surfaces—exfoliation domes (unloading) and tors (thermal expansion).",
       "hook": "Exfoliation = RESULT (not a process) · Domes = Unloading · Tors = Thermal expansion."
     },
@@ -153,11 +153,11 @@ window.BPSC_CHAPTERS.push({
       "text": "What is \"Enrichment\" in the context of the economic significance of weathering?",
       "options": [
         "Adding chemical fertilizers to farmland",
-        "Removal of unwanted materials via leaching by groundwater, concentrating valuable ores (iron, manganese, aluminium, copper) to economically viable levels",
-        "Volcanic injection of gold veins",
-        "Deposition of river silt on floodplains"
+        "Deposition of river silt on floodplains",
+        "Removal of unwanted materials via leaching by groundwater, concentrating valuable ores to economically viable levels",
+        "Volcanic injection of gold veins"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Weathering leaches away soluble/less valuable materials, enriching and concentrating residual ores like iron, manganese, aluminium (bauxite), and copper for economic mining.",
       "hook": "Weathering Enrichment = leaching concentrates Fe, Mn, Al, Cu ores."
     },
@@ -169,12 +169,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Which of the following statements about Mass Movements is INCORRECT?",
       "options": [
-        "Mass movements transfer rock debris downslope under the direct influence of gravity",
         "Weathering is NOT a pre-requisite for mass movement (though it aids it)",
         "Running water, glaciers, wind, and waves actively participate as geomorphic agents in mass movements",
+        "Mass movements transfer rock debris downslope under the direct influence of gravity",
         "Mass movements do not come under erosion"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "No geomorphic agent (running water, wind, glacier, waves) carries debris in mass movements—gravity alone acts directly (though debris may carry air/water/ice with it). Hence mass movements are NOT erosion.",
       "hook": "Mass Movements = Gravity ONLY (no geomorphic agent) · Weathering aids, NOT prerequisite!"
     },
@@ -186,12 +186,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "In landslide classification, how does a \"Slump\" differ from a \"Debris Slide\"?",
       "options": [
-        "Slump involves slipping of rock debris WITH backward rotation; Debris slide is rapid rolling/sliding WITHOUT backward rotation",
         "Slump has no rotation; Debris slide rotates backward",
-        "Slump occurs only underwater",
-        "Debris slide affects only hard bedrock"
+        "Slump involves slipping of rock debris WITH backward rotation; Debris slide is rapid rolling/sliding WITHOUT backward rotation",
+        "Debris slide affects only hard bedrock",
+        "Slump occurs only underwater"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Slump = slipping of one or more debris units with backward rotation; Debris slide = rapid rolling/sliding without backward rotation; Rockslide = sliding along bedding/joint/fault planes; Rock fall = free fall from superficial face.",
       "hook": "Slump = WITH backward rotation | Debris slide = WITHOUT backward rotation."
     },
@@ -203,12 +203,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Why do landslides and debris avalanches still occur in the tectonically stable, hard-rock Western Ghats and Nilgiris (bordering TN, Karnataka, Kerala)?",
       "options": [
-        "Because they are made of unconsolidated sedimentary rocks like the Himalayas",
         "Because they have steep vertical cliffs/escarpments, pronounced mechanical weathering, and heavy rainfall over short periods",
         "Because of active volcanic eruptions",
-        "Because of glacial melting"
+        "Because of glacial melting",
+        "Because they are made of unconsolidated sedimentary rocks like the Himalayas"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "While the Himalayas face frequent landslides due to tectonic activity and sedimentary/unconsolidated rocks, the stable Western Ghats & Nilgiris suffer rockfalls/landslides due to steep escarpments, mechanical weathering, and intense short-duration rainfall.",
       "hook": "Himalayas = Tectonic + soft sedimentary | Western Ghats/Nilgiris = Steep cliffs + intense short rains."
     },
@@ -220,12 +220,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Of the five geomorphic agents of erosion (wind, running water, glaciers, waves, groundwater), which TWO are NOT controlled by climatic conditions?",
       "options": [
-        "Wind and glaciers",
-        "Waves (controlled by coastal location) and Groundwater (controlled by lithological character/rock solubility)",
         "Running water and wind",
-        "Glaciers and waves"
+        "Glaciers and waves",
+        "Wind and glaciers",
+        "Waves and Groundwater"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Wind (gas), running water (liquid), and glaciers (solid) are climatically controlled. Waves depend on coastal location, while groundwater erosion depends on lithology (permeable, soluble limestone/dolomite).",
       "hook": "Climate-controlled = Wind, Water, Glacier | Non-climate = Waves (coast) & Groundwater (lithology)."
     },
@@ -237,12 +237,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Among the five basic factors of soil formation (Parent material, Topography, Climate, Biological activity, Time), which two are explicitly classified as PASSIVE control factors?",
       "options": [
+        "Climate and Time",
         "Climate and Biological activity",
         "Parent material and Topography",
-        "Climate and Time",
         "Topography and Biological activity"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Parent material and Topography are passive control factors, while Climate and Biological activity are active factors in pedogenesis (soil formation).",
       "hook": "Soil Passive Factors = Parent material + Topography | Active = Climate + Biology."
     },
@@ -254,12 +254,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Match these three soil-forming processes from NCERT p. 45:\n1. Eluviation\n2. Illuviation\n3. Desilication",
       "options": [
-        "1: Downward transport of soil components by water | 2: Deposition of those components down below | 3: Removal of silica in wet equatorial climates",
         "1: Upward capillary rise of salts | 2: Humus decay | 3: Nitrogen fixation",
+        "1: Downward transport of soil components by water | 2: Deposition of those components down below | 3: Removal of silica in wet equatorial climates",
         "1: Removal of silica | 2: Downward transport | 3: Deposition below",
         "1: Mechanical breaking | 2: Chemical oxidation | 3: Wind deflation"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Excess water drives eluviation (downward washing/transport) and illuviation (deposition in lower horizons). In wet equatorial climates, heavy rainfall removes silica too—called desilication.",
       "hook": "E-luviation = Exit downward · I-lluviation = In (deposited below) · Desilication = Silica washed out (wet tropics)."
     },
@@ -271,12 +271,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In dry climates where evaporation exceeds precipitation, groundwater rises by capillary action leaving hardpans of salts on the surface. What are these calcium carbonate nodules in tropical/dry soils called in India?",
       "options": [
-        "Tillite",
-        "Kankar",
         "Humus",
-        "Regolith"
+        "Tillite",
+        "Regolith",
+        "Kankar"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "In dry climates, capillary action brings salts upward, forming hardpans or calcium carbonate deposits/nodules (kankar) in intermediate climates.",
       "hook": "Dry climate capillary salt crust + intermediate climate CaCO3 nodules = Kankar."
     },
@@ -288,12 +288,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why is humus accumulation higher in sub-arctic and tundra climates than in humid tropical/equatorial climates?",
       "options": [
-        "Because tundra has denser rainforests",
         "Because intense bacterial activity in warm humid tropics rapidly consumes dead organic matter, leaving low humus, whereas cold climates slow bacterial decay so peat/humus accumulates",
-        "Because equatorial soils lack moisture",
-        "Because Rhizobium destroys humus in the tropics"
+        "Because tundra has denser rainforests",
+        "Because Rhizobium destroys humus in the tropics",
+        "Because equatorial soils lack moisture"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "High temperature and moisture in humid tropics drive intense bacterial decomposition that consumes organic matter rapidly (low humus); cold climates suppress bacterial action, allowing humus/peat accumulation.",
       "hook": "Humid Tropics = Low humus (fast bacterial decay) | Cold Tundra = High humus/peat (slow decay)."
     }

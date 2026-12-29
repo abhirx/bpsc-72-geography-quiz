@@ -30,11 +30,11 @@ window.BPSC_CHAPTERS.push({
       "text": "Who first coined the term \"Geography\" (from Greek roots geo = earth, graphos = description)?",
       "options": [
         "Alexander von Humboldt",
-        "Eratosthenes",
+        "Herodotus",
         "Karl Ritter",
-        "Herodotus"
+        "Eratosthenes"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Eratosthenes, a Greek scholar (276–194 BC), first coined the term \"geography\" from Greek roots geo (earth) and graphos (description).",
       "hook": "Term \"Geography\" = Eratosthenes (Greek, 276–194 BC)."
     },
@@ -46,12 +46,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Geography is concerned with three sets of questions: \"What?\", \"Where?\", and \"Why?\". Which question elevated Geography into a scientific discipline?",
       "options": [
-        "\"What?\" (identification of patterns)",
         "\"Where?\" (distributional location)",
-        "\"Why?\" (explanation and causal relationships)",
-        "\"When?\" (chronological dating)"
+        "\"When?\" (chronological dating)",
+        "\"What?\" (identification of patterns)",
+        "\"Why?\" (explanation and causal relationships)"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "\"What?\" and \"Where?\" only gave inventorised information (popular in the colonial period). Adding \"Why?\"—explaining causal relationships between features and processes—made Geography a scientific discipline.",
       "hook": "What + Where = Colonial inventory; WHY = Scientific Geography."
     },
@@ -63,12 +63,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "How does NCERT contrast the core synthesis attempted by Geography versus History?",
       "options": [
-        "Geography attempts temporal synthesis; History attempts spatial synthesis",
-        "Geography attempts spatial synthesis; History attempts temporal synthesis",
+        "Geography studies only physical space; History studies only human culture",
         "Both attempt only temporal synthesis",
-        "Geography studies only physical space; History studies only human culture"
+        "Geography attempts spatial synthesis; History attempts temporal synthesis",
+        "Geography attempts temporal synthesis; History attempts spatial synthesis"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Geography is a discipline of spatial synthesis (integrating phenomena over space), whereas History attempts temporal synthesis (integrating events over time).",
       "hook": "Geography = Spatial synthesis | History = Temporal synthesis."
     },
@@ -80,12 +80,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In geographical studies, why is \"time\" treated as the fourth dimension?",
       "options": [
+        "Because Earth rotates once every 24 hours",
         "Because latitude, longitude, and altitude are fixed forever",
-        "Because space can be converted in terms of time (travel duration) and vice versa",
-        "Because only historical geography uses maps",
-        "Because Earth rotates once every 24 hours"
+        "Because space can be converted in terms of time and vice versa",
+        "Because only historical geography uses maps"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Distance (e.g., 1,500 km) can be expressed as 2 hours by plane or 17 hours by fast train; every geographical phenomenon also evolves temporally, making time the fourth dimension.",
       "hook": "4th dimension in Geography = Time (space ↔ travel time)."
     },
@@ -97,12 +97,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Which phrase best captures the study of variations in physical and cultural phenomena across the Earth's surface?",
       "options": [
-        "Environmental determinism",
         "Areal differentiation",
         "Temporal stratification",
-        "Spatial isolation"
+        "Spatial isolation",
+        "Environmental determinism"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Because physical and cultural phenomena vary over space, Geography was logically perceived as the study of areal differentiation—and the causal associations behind those variations.",
       "hook": "Areal differentiation = variations in phenomena over space (Hartshorne)."
     },
@@ -114,10 +114,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "With the help of technology, human societies moved from a stage of necessity to a stage of freedom, creating:",
       "options": [
-        "Only naturalised humans",
-        "Humanised nature and naturalised human beings",
         "Complete independence from physical relief",
-        "Static ecosystems"
+        "Humanised nature and naturalised human beings",
+        "Static ecosystems",
+        "Only naturalised humans"
       ],
       "answer": 1,
       "explanation": "Human beings adapt to and modify nature using technology, producing both \"humanised nature\" and \"naturalised human beings\"—an interactive relationship studied by Geography.",
@@ -132,11 +132,11 @@ window.BPSC_CHAPTERS.push({
       "text": "In spatial organisation through transport and communication networks, what do \"links\" and \"nodes\" refer to?",
       "options": [
         "Links = settlements; Nodes = rivers",
-        "Links = routes; Nodes = settlements of all types and hierarchies",
         "Links = latitudes; Nodes = longitudes",
+        "Links = routes; Nodes = settlements of all types and hierarchies",
         "Links = markets; Nodes = mountain passes"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Space gets organised via transport and communication networks where links represent routes and nodes represent settlements of all types and hierarchies.",
       "hook": "Spatial organisation: Links = Routes | Nodes = Settlements."
     },
@@ -148,12 +148,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Who introduced the Systematic Geography approach, and who developed the Regional Geography approach?",
       "options": [
-        "Systematic: Karl Ritter | Regional: Alexander von Humboldt",
         "Systematic: Alexander von Humboldt | Regional: Karl Ritter",
-        "Systematic: Richard Hartshorne | Regional: Alfred Hettner",
-        "Systematic: Eratosthenes | Regional: Ptolemy"
+        "Systematic: Eratosthenes | Regional: Ptolemy",
+        "Systematic: Karl Ritter | Regional: Alexander von Humboldt",
+        "Systematic: Richard Hartshorne | Regional: Alfred Hettner"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Alexander von Humboldt (German, 1769–1859) introduced the Systematic (general) geography approach, while his contemporary Karl Ritter (German, 1779–1859) developed the Regional geography approach.",
       "hook": "Systematic = Humboldt | Regional = Ritter (both German contemporaries)."
     },
@@ -165,12 +165,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "How does the Systematic approach differ from the Regional approach in studying a phenomenon like natural vegetation?",
       "options": [
-        "Systematic studies one region holistically; Regional studies one phenomenon worldwide",
         "Systematic studies one phenomenon worldwide first to identify typologies; Regional divides the world into regions and studies all phenomena in each region",
         "Systematic ignores physical geography; Regional ignores human geography",
-        "Systematic is qualitative; Regional is purely mathematical"
+        "Systematic is qualitative; Regional is purely mathematical",
+        "Systematic studies one region holistically; Regional studies one phenomenon worldwide"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "In the Systematic approach, a phenomenon (e.g., natural vegetation) is studied worldwide to delimit typologies (equatorial, monsoon, etc.). In the Regional approach, all phenomena within a region are studied holistically.",
       "hook": "Systematic = 1 phenomenon worldwide | Regional = all phenomena in 1 region."
     },
@@ -183,11 +183,11 @@ window.BPSC_CHAPTERS.push({
       "text": "Who defined Geography as being \"concerned with the description and explanation of the areal differentiation of the earth's surface\"?",
       "options": [
         "Alfred Hettner",
-        "Richard Hartshorne",
+        "Eratosthenes",
         "Karl Ritter",
-        "Eratosthenes"
+        "Richard Hartshorne"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Richard Hartshorne defined Geography as the description and explanation of areal differentiation of the Earth's surface. Hettner defined it as studying \"the differences of phenomena usually related in different parts of the earth's surface.\"",
       "hook": "Areal differentiation definition = Richard Hartshorne (p. 9 box)."
     },
@@ -201,8 +201,8 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Geomorphology",
         "Biogeography",
-        "Political Geography",
-        "Climatology"
+        "Climatology",
+        "Political Geography"
       ],
       "answer": 1,
       "explanation": "Biogeography lies at the interface of Physical and Human Geography and comprises Plant Geography, Zoo Geography, Ecology/Ecosystem, and Environmental Geography.",
@@ -216,12 +216,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Under the Systematic approach, which four sub-branches make up Physical Geography?",
       "options": [
+        "Plant Geography, Zoo Geography, Ecology, Environmental Geography",
         "Geomorphology, Climatology, Hydrology, Soil Geography",
         "Geology, Meteorology, Pedology, Sociology",
-        "Cartography, GIS, Remote Sensing, GPS",
-        "Plant Geography, Zoo Geography, Ecology, Environmental Geography"
+        "Cartography, GIS, Remote Sensing, GPS"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Physical Geography under the systematic approach consists of Geomorphology (landforms), Climatology (atmosphere/climate), Hydrology (water realm), and Soil Geography (soil formation/types).",
       "hook": "Physical Geography 4 pillars: Geomorphology · Climatology · Hydrology · Soil."
     },
@@ -233,9 +233,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which of the following is NOT one of the four branches under the Regional Approach (Fig. 1.3)?",
       "options": [
+        "Regional Development & Regional Analysis",
         "Regional Studies / Area Studies (Macro, Meso, Micro)",
         "Regional Planning (Rural & Urban)",
-        "Regional Development & Regional Analysis",
         "Geomorphology and Climatology"
       ],
       "answer": 3,
@@ -250,12 +250,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Geo-informatics—listed under Methods and Techniques common to all branches of Geography—comprises which technologies?",
       "options": [
-        "Remote Sensing, GIS, and GPS",
         "Seismology, Pedology, and Botany",
+        "Hydrology, Glaciology, and Meteorology",
         "Cartography, Demography, and Ethnography",
-        "Hydrology, Glaciology, and Meteorology"
+        "Remote Sensing, GIS, and GPS"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Under Methods & Techniques (Cartography, Quantitative Techniques, Field Survey, Geo-informatics), Geo-informatics includes Remote Sensing, GIS (Geographic Information System), and GPS.",
       "hook": "Geo-informatics = Remote Sensing + GIS + GPS."
     },
@@ -267,12 +267,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which natural science discipline is the direct sister science of Soil Geography?",
       "options": [
-        "Geology",
-        "Pedology",
         "Meteorology",
-        "Botany"
+        "Botany",
+        "Pedology",
+        "Geology"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Pedology is soil science (and a soil scientist is a pedologist), serving as the natural-science sister discipline to Soil Geography.",
       "hook": "Soil Science = Pedology (NOT Geology)."
     },
@@ -284,12 +284,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "According to NCERT Ch. 1, how did India's physical geography shape its historical contacts with the outside world?",
       "options": [
-        "The Himalayas blocked all human movement completely",
         "The Himalayas acted as a barrier while mountain passes gave routes to migrants/invaders from Central Asia, and the sea coast fostered contact with East/SE Asia, Europe, and Africa",
+        "The Himalayas blocked all human movement completely",
         "Only overland deserts connected India to Europe",
         "Oceanic expanse isolated India from European colonisation"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The Himalayas provided protection while passes enabled Central Asian contacts; the long coastline enabled maritime trade with East/SE Asia, Europe, and Africa, and later European navigation enabled colonisation.",
       "hook": "India's Historical Geography = Himalayan passes (Central Asia) + Coastline (maritime)."
     }
