@@ -267,18 +267,6 @@
       padding: 10px 16px; border-radius: 999px; box-shadow: 0 4px 12px rgba(0,0,0,0.3); z-index: 99;
       white-space: nowrap;
     }
-    .sprint-banner {
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
-      padding: 12px 14px; border-radius: 14px; margin-bottom: 12px;
-      background: linear-gradient(135deg, var(--indigo-soft), var(--card));
-      border: 1.5px solid var(--indigo); cursor: pointer;
-    }
-    .day-card {
-      border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
-      background: var(--card-sub); margin-bottom: 8px;
-    }
-    .day-card.today { border: 2px solid var(--indigo); background: var(--card); }
-    .day-card.done { border-color: var(--green-border); background: var(--green-soft); }
     .hm-row {
       display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center;
       padding: 10px 12px; border: 1px solid var(--border); border-radius: 11px;
@@ -318,17 +306,6 @@
 
     <!-- VIEW 1: HOME DASHBOARD -->
     <section id="view-home">
-      <div id="home-sprint-banner" class="sprint-banner" role="button" tabindex="0">
-        <div style="flex:1;min-width:200px;">
-          <div class="row" style="gap:6px;margin-bottom:3px;">
-            <span class="badge b-indigo">🚀 6-Day 1st-Attempt Sprint</span>
-            <span id="hsb-day-badge" class="badge b-amber">Day 1 / 6</span>
-          </div>
-          <div id="hsb-headline" style="font-size:13.5px;font-weight:800;">0 / 785 done · Pace needed: 131 Qs/day</div>
-          <div class="hm-bar-wrap" style="margin-top:6px;"><div id="hsb-bar" class="hm-bar" style="width:0%;background:var(--indigo);"></div></div>
-        </div>
-        <button type="button" class="btn btn-primary">Tracker &amp; Analytics →</button>
-      </div>
       <div class="card">
         <div class="stats-grid">
           <div class="stat-box indigo"><div class="stat-label">Total Bank</div><div id="home-total" class="stat-val">0</div></div>
@@ -515,47 +492,13 @@
       </div>
     </section>
 
-    <!-- VIEW 5: ANALYTICS & 6-DAY SPRINT TRACKER -->
+    <!-- VIEW 5: ANALYTICS -->
     <section id="view-analytics" class="hidden">
-      <!-- Card 1: 6-Day 1st-Attempt Sprint Tracker -->
+      <!-- Card 1: Chapter-by-Chapter Heatmap -->
       <div class="card">
         <div class="between" style="margin-bottom:10px;">
           <div>
-            <h2 style="font-size:17px;font-weight:800;">🚀 6-Day First-Attempt Sprint Tracker</h2>
-            <p id="sprint-sub" style="font-size:12px;color:var(--muted);">Finish all 785 questions once in 6 days (~131 Qs/day)</p>
-          </div>
-          <div class="row" style="gap:6px;">
-            <label style="font-size:11.5px;font-weight:700;color:var(--muted);">Start:
-              <input id="sprint-start-input" type="date" class="date-input" />
-            </label>
-          </div>
-        </div>
-
-        <div class="stats-grid" style="margin-bottom:12px;">
-          <div class="stat-box indigo"><div class="stat-label">1st Attempt Done</div><div id="sp-done" class="stat-val">0 / 785</div></div>
-          <div class="stat-box amber"><div class="stat-label">Sprint Day</div><div id="sp-day" class="stat-val">Day 1 / 6</div></div>
-          <div class="stat-box green"><div class="stat-label">Done Today</div><div id="sp-today" class="stat-val">0 Qs</div></div>
-          <div class="stat-box red"><div class="stat-label">Required Pace</div><div id="sp-pace" class="stat-val">131 / day</div></div>
-        </div>
-
-        <div class="between" style="font-size:12px;font-weight:700;margin-bottom:4px;">
-          <span id="sp-pct-label">0% completed</span>
-          <span id="sp-status-label" style="color:var(--muted);"></span>
-        </div>
-        <div class="cutoff-wrap" style="margin-bottom:14px;">
-          <div id="sp-overall-fill" class="cutoff-fill" style="width:0%;background:var(--indigo);"></div>
-          <div id="sp-target-marker" class="cutoff-marker" style="left:16.7%;" title="Expected pace by end of today"></div>
-        </div>
-
-        <div style="font-size:13px;font-weight:800;margin-bottom:8px;color:var(--text-2);">6-Day Balanced Chapter Roadmap (Ch. 1A → Ch. 51)</div>
-        <div id="sprint-days-list"></div>
-      </div>
-
-      <!-- Card 2: Chapter-by-Chapter Heatmap -->
-      <div class="card">
-        <div class="between" style="margin-bottom:10px;">
-          <div>
-            <h2 style="font-size:16.5px;font-weight:800;">🔥 Chapter-by-Chapter Heatmap (30 Modules)</h2>
+            <h2 style="font-size:16.5px;font-weight:800;">🔥 Chapter-by-Chapter Heatmap (23 Modules)</h2>
             <p style="font-size:12px;color:var(--muted);">Green ≥70% · Amber 50–69% · Red &lt;50% · Tap any module to drill pending/weak Qs</p>
           </div>
           <button id="btn-drill-weak3" type="button" class="btn btn-red">🎯 Drill Weakest 3</button>
@@ -567,7 +510,7 @@
             <button type="button" class="seg-btn" data-sort="order">Ch. Order</button>
           </div>
           <div class="row" id="hm-filter-group" style="gap:5px;">
-            <button type="button" class="cat-pill active" data-flt="all">All (30)</button>
+            <button type="button" class="cat-pill active" data-flt="all">All (23)</button>
             <button type="button" class="cat-pill" data-flt="unfinished">Unfinished</button>
             <button type="button" class="cat-pill" data-flt="weak">Weak &lt;70%</button>
           </div>
@@ -697,20 +640,10 @@
       srs: {},           // { [qId]: { box: 0..4, nextDue: timestampMs } }
       flagged: [],       // [qId]
       firstAttempted: {}, // { [qId]: 'YYYY-MM-DD' }
-      sprintStart: '2026-12-29',
-      sprintDays: 6,
       negativeMarking: true,
       darkMode: false
     };
 
-    const SPRINT_PLAN = [
-      { day: 1, title: 'Discipline, Earth Origin, Interior & Plate Tectonics', range: 'FPG Ch. 1–4', ids: ['fpg_ch01_discipline','fpg_ch02_earth_origin','fpg_ch03_interior','fpg_ch04_oceans_continents'] },
-      { day: 2, title: 'Geomorphic Processes, Landforms & Atmosphere', range: 'FPG Ch. 5–7', ids: ['fpg_ch05_geomorphic','fpg_ch06_landforms','fpg_ch07_atmosphere'] },
-      { day: 3, title: 'Heat Balance, Winds, Pressure Belts & Precipitation', range: 'FPG Ch. 8–10', ids: ['fpg_ch08_solar_heat','fpg_ch09_circulation','fpg_ch10_water_atm'] },
-      { day: 4, title: 'World Climate, Oceans, Currents & Biodiversity', range: 'FPG Ch. 11–14', ids: ['fpg_ch11_world_climate','fpg_ch12_oceans','fpg_ch13_ocean_movements','fpg_ch14_biodiversity'] },
-      { day: 5, title: 'India: Location, Physiography & Drainage System', range: 'IPE Ch. 1–3', ids: ['ipe_ch01_location','ipe_ch02_physiography','ipe_ch03_drainage'] },
-      { day: 6, title: 'India: Climate, Vegetation, Hazards & PYQ Boosters', range: 'IPE Ch. 4–6 + PYQ Ch. 21–23', ids: ['ipe_ch04_climate','ipe_ch05_vegetation','ipe_ch06_hazards','pyq_ch21_upsc_statement_traps','pyq_ch22_india_mapping_lakes_soils','pyq_ch23_bihar_special_geo'] }
-    ];
     let analyticsState = { hmSort: 'weak', hmFilter: 'all' };
 
     let session = {
@@ -745,8 +678,6 @@
         if (p.srs && typeof p.srs === 'object') store.srs = p.srs;
         if (Array.isArray(p.flagged)) store.flagged = p.flagged;
         if (p.firstAttempted && typeof p.firstAttempted === 'object') store.firstAttempted = p.firstAttempted;
-        if (typeof p.sprintStart === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(p.sprintStart)) store.sprintStart = p.sprintStart;
-        if (typeof p.sprintDays === 'number' && p.sprintDays >= 1) store.sprintDays = p.sprintDays;
         if (typeof p.negativeMarking === 'boolean') store.negativeMarking = p.negativeMarking;
         if (typeof p.darkMode === 'boolean') store.darkMode = p.darkMode;
       } catch (e) {}
@@ -912,7 +843,6 @@
     }
 
     function renderHome() {
-      renderHomeSprintBanner();
       const s = calcStats(ALL_QUESTIONS);
       const due = getDueSRSIds();
       const mistakes = getMistakeAndFlaggedIds();
@@ -1243,117 +1173,8 @@
       else if (session.view === 'analytics') renderAnalytics();
     }
 
-    function parseLocalYMD(ymd) {
-      const parts = (ymd || todayKey()).split('-').map(Number);
-      return new Date(parts[0], (parts[1] || 1) - 1, parts[2] || 1);
-    }
-
-    function formatShortDate(baseDate, offsetDays) {
-      const d = new Date(baseDate.getFullYear(), baseDate.getMonth(), baseDate.getDate() + offsetDays);
-      return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
-    }
-
-    function getSprintMeta() {
-      const total = ALL_QUESTIONS.length;
-      const doneCount = ALL_QUESTIONS.filter(q => store.firstAttempted[q.id] || store.answers[q.id] !== undefined).length;
-      const tKey = todayKey();
-      const todayCount = ALL_QUESTIONS.filter(q => store.firstAttempted[q.id] === tKey).length;
-      const startDate = parseLocalYMD(store.sprintStart || '2026-12-29');
-      const nowDate = parseLocalYMD(tKey);
-      const diffDays = Math.floor((nowDate - startDate) / (24 * 60 * 60 * 1000));
-      const totalDays = store.sprintDays || 6;
-      const currentDay = Math.max(1, Math.min(totalDays, diffDays + 1));
-      const daysRemaining = Math.max(1, totalDays - Math.max(0, diffDays));
-      const remainingQs = Math.max(0, total - doneCount);
-      const paceNeeded = Math.ceil(remainingQs / daysRemaining);
-      const pctDone = total ? Math.round((doneCount / total) * 100) : 0;
-      const expectedPct = Math.min(100, Math.round((currentDay / totalDays) * 100));
-      return { total, doneCount, todayCount, startDate, currentDay, totalDays, daysRemaining, remainingQs, paceNeeded, pctDone, expectedPct, diffDays };
-    }
-
-    function renderHomeSprintBanner() {
-      const m = getSprintMeta();
-      document.getElementById('hsb-day-badge').textContent = `Day ${m.currentDay} / ${m.totalDays}`;
-      document.getElementById('hsb-headline').textContent = m.remainingQs === 0
-        ? `🎉 1st Attempt Complete! (${m.doneCount}/${m.total})`
-        : `${m.doneCount} / ${m.total} done (${m.pctDone}%) · Today: ${m.todayCount} Qs · Pace: ${m.paceNeeded} Qs/day`;
-      const bar = document.getElementById('hsb-bar');
-      bar.style.width = `${m.pctDone}%`;
-      bar.style.background = m.pctDone >= m.expectedPct ? 'var(--green)' : 'var(--indigo)';
-    }
-
     function renderAnalytics() {
-      const m = getSprintMeta();
-      const startInput = document.getElementById('sprint-start-input');
-      startInput.value = store.sprintStart || '2026-12-29';
-
-      document.getElementById('sprint-sub').textContent =
-        `${formatShortDate(m.startDate, 0)} → ${formatShortDate(m.startDate, m.totalDays - 1)} · ${m.total} total Qs across ${CHAPTERS.length} modules`;
-      document.getElementById('sp-done').textContent = `${m.doneCount} / ${m.total}`;
-      document.getElementById('sp-day').textContent = `Day ${m.currentDay} / ${m.totalDays}`;
-      document.getElementById('sp-today').textContent = `${m.todayCount} Qs`;
-      document.getElementById('sp-pace').textContent = m.remainingQs === 0 ? 'Done ✓' : `${m.paceNeeded} / day`;
-
-      document.getElementById('sp-pct-label').textContent = `${m.pctDone}% 1st-attempt complete (${m.remainingQs} left)`;
-      const deltaPct = m.pctDone - m.expectedPct;
-      document.getElementById('sp-status-label').textContent = m.remainingQs === 0
-        ? '✓ Sprint finished!'
-        : (deltaPct >= 0 ? `✓ Ahead of Day ${m.currentDay} pace (${m.expectedPct}%)` : `Target by end of Day ${m.currentDay}: ${m.expectedPct}%`);
-      const fill = document.getElementById('sp-overall-fill');
-      fill.style.width = `${m.pctDone}%`;
-      fill.style.background = m.pctDone >= m.expectedPct ? 'var(--green)' : 'var(--indigo)';
-      document.getElementById('sp-target-marker').style.left = `${m.expectedPct}%`;
-
-      // 6-Day Balanced Chapter Roadmap
-      const daysList = document.getElementById('sprint-days-list');
-      daysList.innerHTML = '';
-      SPRINT_PLAN.forEach(dp => {
-        const dayQs = ALL_QUESTIONS.filter(q => dp.ids.includes(q.chapterId));
-        const doneQs = dayQs.filter(q => store.firstAttempted[q.id] || store.answers[q.id] !== undefined);
-        const pendingQs = dayQs.filter(q => !store.firstAttempted[q.id] && store.answers[q.id] === undefined);
-        const pct = dayQs.length ? Math.round((doneQs.length / dayQs.length) * 100) : 0;
-        const isToday = dp.day === m.currentDay && m.diffDays >= 0 && m.diffDays < m.totalDays;
-        const isDone = pendingQs.length === 0 && dayQs.length > 0;
-
-        const card = document.createElement('div');
-        card.className = 'day-card' + (isDone ? ' done' : (isToday ? ' today' : ''));
-        card.innerHTML = `
-          <div class="between" style="margin-bottom:4px;">
-            <div class="badges">
-              <span class="badge ${isToday ? 'b-indigo' : 'b-slate'}">Day ${dp.day} · ${formatShortDate(m.startDate, dp.day - 1)}</span>
-              <span class="badge b-slate">${dp.range}</span>
-              ${isToday ? '<span class="badge b-amber">TODAY</span>' : ''}
-              ${isDone ? '<span class="badge b-green">DONE ✓</span>' : ''}
-            </div>
-            <span style="font-size:12px;font-weight:800;">${doneQs.length}/${dayQs.length} (${pct}%)</span>
-          </div>
-          <div class="between" style="gap:8px;margin-top:4px;">
-            <div style="font-size:12.5px;font-weight:700;color:var(--text-2);flex:1;">${dp.title}</div>
-            <button type="button" class="btn ${isDone ? '' : 'btn-primary'} js-day-drill" style="padding:5px 10px;font-size:11.5px;">
-              ${isDone ? 'Re-drill' : `Drill Pending (${pendingQs.length})`}
-            </button>
-          </div>
-          <div class="hm-bar-wrap"><div class="hm-bar" style="width:${pct}%;background:${isDone ? 'var(--green)' : 'var(--indigo)'};"></div></div>
-        `;
-        card.querySelector('.js-day-drill').addEventListener('click', () => {
-          const targetIds = pendingQs.length ? pendingQs.map(q => q.id) : dayQs.map(q => q.id);
-          if (!pendingQs.length) {
-            targetIds.forEach(id => { delete store.answers[id]; delete store.qTime[id]; });
-            saveStore();
-          }
-          session.blindMode = false;
-          launchQuiz({
-            title: `Day ${dp.day} Sprint (${dp.range})`,
-            sourceLabel: `${targetIds.length} Qs · ${formatShortDate(m.startDate, dp.day - 1)}`,
-            mode: 'practice',
-            chapterObj: null,
-            qIds: targetIds
-          });
-        });
-        daysList.appendChild(card);
-      });
-
-      // Card 2: Chapter-by-Chapter Heatmap
+      // Card 1: Chapter-by-Chapter Heatmap
       const modRows = CHAPTERS.map((ch, idx) => {
         const qs = ch.questions;
         const st = calcStats(qs);
@@ -1512,10 +1333,6 @@
     document.getElementById('btn-home-brand').addEventListener('click', () => setView('home'));
     document.getElementById('btn-nav-home').addEventListener('click', () => setView('home'));
     document.getElementById('btn-nav-analytics').addEventListener('click', () => setView('analytics'));
-    document.getElementById('home-sprint-banner').addEventListener('click', () => setView('analytics'));
-    document.getElementById('sprint-start-input').addEventListener('change', (e) => {
-      if (e.target.value) { store.sprintStart = e.target.value; saveStore(); renderAnalytics(); showToast('Sprint start date updated'); }
-    });
     document.querySelectorAll('#hm-sort-group .seg-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('#hm-sort-group .seg-btn').forEach(b => b.classList.remove('active'));
@@ -1715,8 +1532,6 @@
       if (p.srs && typeof p.srs === 'object') store.srs = p.srs;
       if (Array.isArray(p.flagged)) store.flagged = p.flagged;
       if (p.firstAttempted && typeof p.firstAttempted === 'object') store.firstAttempted = p.firstAttempted;
-      if (typeof p.sprintStart === 'string') store.sprintStart = p.sprintStart;
-      if (typeof p.sprintDays === 'number') store.sprintDays = p.sprintDays;
       if (typeof p.negativeMarking === 'boolean') store.negativeMarking = p.negativeMarking;
       saveStore();
       render();
