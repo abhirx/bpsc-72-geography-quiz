@@ -21,19 +21,36 @@ window.BPSC_CHAPTERS.push({
   ],
   "questions": [
     {
-      "id": "fpg02_q1",
+      "id": "fpg02_q1_a",
       "cat": "theories",
       "catLabel": "Early & Modern Theories",
       "page": "FPG p. 13",
       "badge": "Core Fact",
-      "text": "Who originally proposed the Nebular Hypothesis, and who revised it in 1796?",
+      "text": "Who originally proposed the Nebular Hypothesis of Earth's origin?",
       "options": [
-        "Proposed by Immanuel Kant; revised by Laplace",
-        "Proposed by Otto Schmidt; revised by Edwin Hubble",
-        "Proposed by Laplace; revised by Immanuel Kant",
-        "Proposed by Fred Hoyle; revised by Carl Weizascar"
+        "Fred Hoyle",
+        "Pierre-Simon Laplace",
+        "Otto Schmidt",
+        "Immanuel Kant"
       ],
-      "answer": 0,
+      "answer": 3,
+      "explanation": "German philosopher Immanuel Kant put forward the early Nebular Hypothesis, and mathematician Pierre-Simon Laplace revised it in 1796.",
+      "hook": "Nebular Hypothesis: Kant (original) → Laplace (1796 revision)."
+    },
+    {
+      "id": "fpg02_q1_b",
+      "cat": "theories",
+      "catLabel": "Early & Modern Theories",
+      "page": "FPG p. 13",
+      "badge": "Core Fact",
+      "text": "Who revised the Nebular Hypothesis in 1796?",
+      "options": [
+        "Immanuel Kant",
+        "Pierre-Simon Laplace",
+        "Carl Weizascar",
+        "Edwin Hubble"
+      ],
+      "answer": 1,
       "explanation": "German philosopher Immanuel Kant put forward the early Nebular Hypothesis, and mathematician Pierre-Simon Laplace revised it in 1796.",
       "hook": "Nebular Hypothesis: Kant (original) → Laplace (1796 revision)."
     },
@@ -45,12 +62,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "In 1950, who revised the Nebular Hypothesis proposing a solar nebula of hydrogen, helium, and dust forming a disk-shaped cloud via friction and collision?",
       "options": [
-        "McKenzie and Parker",
         "Otto Schmidt and Carl Weizascar",
-        "James Jeans and Harold Jeffrey",
-        "Chamberlain and Moulton"
+        "Chamberlain and Moulton",
+        "McKenzie and Parker",
+        "James Jeans and Harold Jeffrey"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "In 1950, Otto Schmidt (Russia) and Carl Weizascar (Germany) revised the nebular hypothesis, explaining planet formation by accretion from a disk-shaped cloud of H, He, and dust.",
       "hook": "1950 Revised Nebular = Otto Schmidt (Russia) + Carl Weizascar (Germany)."
     },
@@ -94,14 +111,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Early & Modern Theories",
       "page": "FPG p. 14",
       "badge": "Numerical",
-      "text": "According to the Big Bang Theory in NCERT, approximately how long ago did the Big Bang occur, and when did the first atom begin to form?",
+      "text": "According to the Big Bang Theory in NCERT, approximately how long ago did the Big Bang occur?",
       "options": [
-        "4.6 billion years ago | within 3 minutes",
-        "4.6 billion years ago | within 300,000 years",
-        "13.7 billion years ago | within 3 minutes",
-        "13.7 billion years ago | after 5 billion years"
+        "8.5 billion years ago",
+        "20.4 billion years ago",
+        "4.6 billion years ago",
+        "13.7 billion years ago"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "The Big Bang occurred ~13.7 billion years ago. Within the first 3 minutes, the first atom began to form; within 300,000 years, temperature dropped to 4,500 K and the universe became transparent.",
       "hook": "Big Bang = 13.7 Ba · 1st atom = 3 min · Transparent = 300,000 yrs (4,500 K)."
     },
@@ -114,11 +131,11 @@ window.BPSC_CHAPTERS.push({
       "text": "What was Fred Hoyle's alternative to the Expanding Universe (Big Bang) theory?",
       "options": [
         "Planetesimal Hypothesis",
-        "Steady State Concept",
         "Convectional Current Theory",
-        "Tidal Hypothesis"
+        "Tidal Hypothesis",
+        "Steady State Concept"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Hoyle's Steady State concept proposed that the universe remains roughly the same at any point in time, though evidence now strongly favours the expanding universe.",
       "hook": "Steady State Concept = Fred Hoyle."
     },
@@ -128,14 +145,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Stars, Galaxies & Planets",
       "page": "FPG p. 14",
       "badge": "BPSC Trap",
-      "text": "A \"Light Year\" is a measure of what, and what is its value in kilometres?",
+      "text": "A 'Light Year' is a unit of distance equal to approximately:",
       "options": [
-        "Speed | 300,000 km/s",
-        "Distance | 149.6 million km",
-        "Time | 300,000 seconds",
-        "Distance | 9.461 × 10^12 km"
+        "3.844 × 10^5 km",
+        "9.461 × 10^12 km",
+        "3.00 × 10^8 km",
+        "1.496 × 10^8 km"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "A light year is a measure of DISTANCE (not time): the distance light travels in one year at 300,000 km/s = 9.461 × 10^12 km.",
       "hook": "Light Year = DISTANCE = 9.461 × 10^12 km (Trap: NOT time!)."
     },
@@ -145,14 +162,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Stars, Galaxies & Planets",
       "page": "FPG p. 14",
       "badge": "Numerical",
-      "text": "What is the mean distance between the Sun and the Earth, and how long does sunlight take to reach Earth?",
+      "text": "What is the approximate mean distance between the Sun and the Earth (taking sunlight ~8.311 minutes to travel)?",
       "options": [
-        "149,598,000 km | 8.311 minutes",
-        "384,400 km | 1.3 seconds",
-        "150,000,000 km | 4.5 minutes",
-        "9.461 × 10^12 km | 8.311 minutes"
+        "94,610,000 km",
+        "227,900,000 km",
+        "384,400 km",
+        "149,598,000 km"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "NCERT p. 14 states the mean Sun–Earth distance is 149,598,000 km, which in light-time is 8.311 minutes.",
       "hook": "Sun–Earth mean distance = 149,598,000 km = 8.311 light-minutes."
     },
@@ -162,12 +179,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Stars, Galaxies & Planets",
       "page": "FPG p. 14",
       "badge": "Numerical",
-      "text": "According to NCERT, what is the typical diameter range of individual galaxies, and when did star formation begin?",
+      "text": "According to NCERT, approximately when did star formation begin in the universe?",
       "options": [
-        "10,000–50,000 light years | 13.7 billion years ago",
-        "80,000–150,000 light years | 5–6 billion years ago",
-        "80,000–150,000 light years | 3.8 billion years ago",
-        "1–2 million light years | 4.6 billion years ago"
+        "13.7 billion years ago",
+        "5–6 billion years ago",
+        "3.8 billion years ago",
+        "4.6 billion years ago"
       ],
       "answer": 1,
       "explanation": "Individual galaxy diameters range from 80,000 to 150,000 light years. Star formation from hydrogen nebulae began ~5–6 billion years ago.",
@@ -181,12 +198,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In the formation of planets, what are \"planetesimals\"?",
       "options": [
-        "Small rounded bodies accreting into planets",
-        "Icy comets orbiting outside the Kuiper belt",
+        "Dense gaseous nebulae of pure helium gas",
         "Rocky fragments of shattered natural moons",
-        "Dense gaseous nebulae of pure helium gas"
+        "Small rounded bodies accreting into planets",
+        "Icy comets orbiting outside the Kuiper belt"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Condensed matter around a rotating gas core develops via cohesion into small rounded bodies called planetesimals, which collide and accrete under gravity to form planets.",
       "hook": "Planetesimals = small rounded bodies → accrete into planets."
     },
@@ -198,12 +215,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Through which process did Earth's primordial material separate by density into layered zones (crust, mantle, outer core, inner core)?",
       "options": [
-        "Degassing",
-        "Differentiation",
+        "Subduction",
         "Photosynthesis",
-        "Subduction"
+        "Differentiation",
+        "Degassing"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "During Earth's volatile primordial stage, rising temperature allowed heavier materials (like iron) to sink toward the centre and lighter ones to rise toward the surface—a process called differentiation.",
       "hook": "Layered Earth (heavy iron sinks, light rises) = Differentiation."
     },
@@ -215,12 +232,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "What stripped off the primordial atmosphere of Hydrogen and Helium from Earth and all other terrestrial planets?",
       "options": [
-        "Meteorite impacts",
-        "Volcanic eruptions",
         "Solar winds",
-        "Photosynthesis"
+        "Photosynthesis",
+        "Meteorite impacts",
+        "Volcanic eruptions"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Stage 1 of atmospheric evolution was the loss of the primordial H/He atmosphere stripped away by intense solar winds across all terrestrial planets.",
       "hook": "Loss of primordial H & He atmosphere = Solar winds."
     },
@@ -230,14 +247,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Evolution of Earth & Life",
       "page": "FPG p. 15",
       "badge": "Core Fact",
-      "text": "What is \"degassing\" in the evolution of Earth's atmosphere, and which gas was almost absent during this stage?",
+      "text": "In the evolution of Earth's atmosphere, what does 'degassing' refer to?",
       "options": [
-        "Escape of light gases; water vapour was absent",
-        "Outpouring of interior gases; free O2 was minimal",
-        "Absorption of CO2 by oceans; nitrogen was absent",
-        "Release of O2 by algae; methane was absent"
+        "Release of free oxygen by early cyanobacteria",
+        "Absorption of carbon dioxide by primordial oceans",
+        "Outpouring of gases and vapour from Earth's interior",
+        "Escape of hydrogen and helium into space"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Degassing is the outpouring of water vapour, N2, CO2, methane, and ammonia from Earth's cooling interior via volcanism—with very little free oxygen.",
       "hook": "Degassing = volcanic outpouring (H2O, N2, CO2, CH4, NH3) · almost NO free O2."
     },
@@ -250,11 +267,11 @@ window.BPSC_CHAPTERS.push({
       "text": "Arrange these milestones in Earth's history from NCERT p. 16 in correct chronological order (oldest to newest):\n1. Oceans formed (~4,000 Ma)\n2. Life began to evolve (~3,800 Ma)\n3. Photosynthesis evolved (~2,500–3,000 Ma)\n4. Oxygen began to flood the atmosphere (~2,000 Ma)",
       "options": [
         "2 → 1 → 3 → 4",
-        "1 → 2 → 4 → 3",
+        "1 → 2 → 3 → 4",
         "1 → 3 → 2 → 4",
-        "1 → 2 → 3 → 4"
+        "1 → 2 → 4 → 3"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Earth formed ~4,600 Ma → Oceans within 500 Myr (~4,000 Ma) → Life ~3,800 Ma → Photosynthesis ~2,500–3,000 Ma (confined to oceans initially) → O2 flooded the atmosphere ~2,000 Ma.",
       "hook": "Timeline (Ma): Earth 4600 → Oceans 4000 → Life 3800 → Photosynthesis 2500–3000 → O2 flood 2000."
     },
@@ -266,12 +283,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Which of the following is the accepted age of the Earth (NCERT Ch. 2 Exercise)?",
       "options": [
-        "4.6 million years",
-        "13.7 billion years",
         "4.6 billion years",
-        "3.8 billion years"
+        "13.7 billion years",
+        "3.8 billion years",
+        "4.6 million years"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Earth is ~4.6 billion years (4,600 million years) old. 13.7 billion years is the age of the Universe; 3.8 billion years is when life began.",
       "hook": "Universe = 13.7 Ba | Earth = 4.6 Ba | Life = 3.8 Ba (Watch million vs billion!)."
     },

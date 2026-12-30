@@ -43,14 +43,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Geology, Himalayas & Plains",
       "page": "IPE p. 9",
       "badge": "Numerical",
-      "text": "The Indo-Ganga-Brahmaputra Plain originated as a geo-synclinal depression ~64 million years ago. What is its length, width, and average alluvial deposit depth?",
+      "text": "What is the average depth of alluvial deposits in the Indo-Ganga-Brahmaputra Plain (NCERT IPE Ch. 2)?",
       "options": [
-        "Length: 2,500 km | Width: 500 km | Alluvium depth: 200 m",
-        "Length: ~3,200 km | Width: 150–300 km | Alluvium depth: 1,000–2,000 m",
-        "Length: 3,200 km | Width: 10–20 km | Alluvium depth: 100–200 m",
-        "Length: 1,500 km | Width: 100 km | Alluvium depth: 5,000 m"
+        "1,000–2,000 m",
+        "200–400 m",
+        "5,000–6,000 m",
+        "100–200 m"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Indo-Ganga-Brahmaputra Plains: ~3,200 km E–W, 150–300 km wide, 1,000–2,000 m alluvium depth, general elevation 50–150 m MSL. Great Himalayan central axial range: ~2,500 km E–W, 160–400 km N–S.",
       "hook": "Northern Plains = 3,200 km long · 150–300 km wide · 1,000–2,000 m alluvium."
     },
@@ -60,14 +60,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Geology, Himalayas & Plains",
       "page": "IPE p. 11",
       "badge": "Mapping",
-      "text": "How does the directional orientation of the Himalayan ranges change from NW India to Nagaland–Manipur–Mizoram?",
+      "text": "What is the directional orientation of the Himalayan ranges in Nagaland, Manipur, and Mizoram?",
       "options": [
-        "SW–NE in NW India; NW–SE in Nagaland–Mizoram",
-        "Strictly East–West from Kashmir to Arunachal",
-        "N–S in Kashmir; East–West in Nagaland–Mizoram",
-        "NW–SE in NW → E–W in Sikkim → SW–NE in AR → N–S in NE"
+        "Southwest–Northeast",
+        "North–South",
+        "East–West",
+        "Northwest–Southeast"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "NCERT p. 11: NW–SE (NW India) → E–W (Darjiling & Sikkim) → SW–NE/NW curve (Arunachal Pradesh) → N–S (Nagaland, Manipur, Mizoram).",
       "hook": "Himalaya orientation: NW–SE → E–W (Sikkim) → N–S (Nagaland/Manipur/Mizoram)."
     },
@@ -80,28 +80,45 @@ window.BPSC_CHAPTERS.push({
       "text": "Arrange the four physiographic belts of the Northern Plains from NORTH (Shiwalik foothills) to SOUTH, and identify where mountain streams disappear vs re-emerge:",
       "options": [
         "Tarai → Bhabar → Khadar → Bhangar",
+        "Khadar → Bhangar → Tarai → Bhabar",
         "Bhabar → Tarai → Bhangar → Khadar",
-        "Bhabar → Bhangar → Tarai → Khadar",
-        "Khadar → Bhangar → Tarai → Bhabar"
+        "Bhabar → Bhangar → Tarai → Khadar"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "North→South: Bhabar (8–10 km coarse pebbles/boulders, streams sink underground) → Tarai (10–20 km swampy/marshy, streams re-emerge, rich wildlife) → Bhangar (older alluvium) & Khadar (newer flood alluvium).",
       "hook": "N→S: Bhabar (8–10 km, rivers vanish) → Tarai (10–20 km, marshy re-emergence) → Bhangar/Khadar."
     },
     {
-      "id": "ipe02_q5",
+      "id": "ipe02_q5_a",
       "cat": "geology_himalayas",
       "catLabel": "Geology, Himalayas & Plains",
       "page": "IPE p. 12",
       "badge": "Mapping",
-      "text": "Which states/UT form the water divide between the Indus and Ganga river systems, and at which town does the Brahmaputra take an almost 90° southward turn into Bangladesh?",
+      "text": "Which state and UT form the water divide between the Indus and Ganga river systems?",
       "options": [
-        "Haryana & Delhi | Dhubri",
-        "Rajasthan & Gujarat | Dibrugarh",
-        "Bihar & UP | Guwahati",
-        "Punjab & Himachal | Sadiya"
+        "Haryana and Delhi",
+        "Rajasthan and Gujarat",
+        "Bihar and Uttar Pradesh",
+        "Punjab and Himachal"
       ],
       "answer": 0,
+      "explanation": "Haryana and Delhi form the water divide between the Indus and Ganga basins. The Brahmaputra flows NE→SW through Assam and takes a sharp ~90° southward turn at Dhubri before entering Bangladesh.",
+      "hook": "Indus–Ganga divide = Haryana & Delhi | Brahmaputra 90° south turn = Dhubri."
+    },
+    {
+      "id": "ipe02_q5_b",
+      "cat": "geology_himalayas",
+      "catLabel": "Geology, Himalayas & Plains",
+      "page": "IPE p. 12",
+      "badge": "Mapping",
+      "text": "Near which town in Assam does the Brahmaputra take an almost 90° southward turn into Bangladesh?",
+      "options": [
+        "Guwahati",
+        "Sadiya",
+        "Dibrugarh",
+        "Dhubri"
+      ],
+      "answer": 3,
       "explanation": "Haryana and Delhi form the water divide between the Indus and Ganga basins. The Brahmaputra flows NE→SW through Assam and takes a sharp ~90° southward turn at Dhubri before entering Bangladesh.",
       "hook": "Indus–Ganga divide = Haryana & Delhi | Brahmaputra 90° south turn = Dhubri."
     },
@@ -111,14 +128,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Peninsular Plateau & Ranges",
       "page": "IPE p. 13",
       "badge": "Mapping",
-      "text": "Which is the HIGHEST peak of the Peninsular Plateau, and which is the second highest—along with their exact hill ranges?",
+      "text": "Which is the HIGHEST peak of the Peninsular Plateau of India (2,695 m)?",
       "options": [
-        "Anaimudi (Anaimalai) | Dodabetta (Nilgiris)",
-        "Guru Shikhar (Aravalli) | Anaimudi (Nilgiris)",
-        "Dodabetta (Nilgiris) | Mahendragiri (E. Ghats)",
-        "Anaimudi (Cardamom) | Kalsubai (Sahyadri)"
+        "Guru Shikhar",
+        "Anaimudi",
+        "Mahendragiri",
+        "Dodabetta"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Anaimudi (2,695 m) on the Anaimalai Hills is the highest peak of Peninsular India, followed by Dodabetta (2,637 m) on the Nilgiri Hills (where Western & Eastern Ghats meet!). Western Ghats increase in height from north to south.",
       "hook": "Peninsula Peaks: #1 Anaimudi (2,695 m, Anaimalai) · #2 Dodabetta (2,637 m, Nilgiris)."
     },
@@ -128,14 +145,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Peninsular Plateau & Ranges",
       "page": "IPE p. 13",
       "badge": "Mapping",
-      "text": "Match the local names of the Western Ghats and major ranges of the Eastern Ghats from NCERT p. 12–13:",
+      "text": "By what local name are the Western Ghats known in Maharashtra?",
       "options": [
-        "WG: Javadi & Nallamala | EG: Sahyadri & Cardamom",
-        "WG: Satpura & Maikal | EG: Anaimalai & Nilgiris",
-        "WG: Sahyadri & Nilgiris | EG: Javadi & Nallamala",
-        "Eastern Ghats are higher & continuous than W. Ghats"
+        "Nilgiris",
+        "Cardamom Hills",
+        "Anaimalai",
+        "Sahyadri"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Western Ghats (avg ~1,500 m, continuous, higher N→S) = Sahyadri, Nilgiris, Anaimalai, Cardamom. Eastern Ghats (discontinuous, eroded by east-flowing rivers) = Javadi, Palconda, Nallamala, Veliconda, Mahendragiri. Both meet at Nilgiris.",
       "hook": "W. Ghats + E. Ghats meet at Nilgiris | E. Ghats = Javadi, Palconda, Nallamala, Veliconda, Mahendragiri."
     },
@@ -145,12 +162,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Peninsular Plateau & Ranges",
       "page": "IPE p. 13",
       "badge": "BPSC Trap",
-      "text": "Which is the ONLY significant tributary of the Chambal River that originates from the Aravalli Range in the west, and which fault in the Peninsular Plateau is cited for recurrent seismic activity?",
+      "text": "Which is the ONLY significant tributary of the Chambal River that originates from the Aravalli Range in the west?",
       "options": [
-        "Tributary: Betwa | Seismic fault: Malda Fault",
-        "Tributary: Son | Seismic fault: Satpura Fault",
-        "Tributary: Ken | Seismic fault: Narmada Fault",
-        "Tributary: Banas | Seismic fault: Bhima Fault"
+        "Betwa",
+        "Son",
+        "Ken",
+        "Banas"
       ],
       "answer": 3,
       "explanation": "NCERT p. 12–13: Banas is the only significant tributary of the Chambal originating from the Aravalli in the west; the Bhima fault is specially noted for recurrent seismic activity; Chambal, Bhind, and Morena are famous for ravines.",
@@ -196,31 +213,48 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Desert, Coasts & Islands",
       "page": "IPE p. 14",
       "badge": "Mapping",
-      "text": "Why does India's Western Coastal Plain have more natural ports/harbours (Kandla, Mazagaon, Nhava Sheva, Marmagao, Mangalore, Cochin) than the Eastern Coastal Plain?",
+      "text": "Why does India's Western Coastal Plain have more natural ports and harbours than the Eastern Coastal Plain?",
       "options": [
-        "East Coast is submerged while West Coast is emergent",
-        "West Coast rivers build large deltas for deep ports",
-        "East Coast completely lacks perennial river estuaries",
-        "West Coast is submerged; East Coast is broad & emergent"
+        "West Coast forms wide river deltas",
+        "East Coast lacks perennial rivers",
+        "West Coast is a submerged coast",
+        "East Coast is deeply submerged"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "West coast = submerged, narrow (narrowest in middle), natural harbours, NO deltas, Kayals (backwaters) on Malabar coast (Nehru Trophy Vallamkali boat race in Punnamada Kayal, Kerala). East coast = emergent, broader, major deltas, 500 km shelf → fewer natural harbours.",
       "hook": "West Coast = Submerged (Ports, No deltas, Punnamada Kayal) | East Coast = Emergent (Deltas, 500 km shelf)."
     },
     {
-      "id": "ipe02_q12",
+      "id": "ipe02_q12_a",
       "cat": "desert_coasts",
       "catLabel": "Desert, Coasts & Islands",
       "page": "IPE p. 15",
       "badge": "Mapping",
-      "text": "Which channel separates the Andaman Islands from the Nicobar Islands (572 islets, 6°N–14°N), and which is the highest peak of the Andaman & Nicobar group?",
+      "text": "Which water channel separates the Andaman Islands from the Nicobar Islands?",
       "options": [
-        "Nine Degree Channel | Mount Thuiller (Great Nicobar, 642 m)",
-        "Eight Degree Channel | Mount Diavolo (Middle Andaman, 515 m)",
-        "Ten Degree Channel | Saddle Peak (North Andaman, 738 m)",
-        "Palk Strait | Mount Koyob (South Andaman, 460 m)"
+        "Nine Degree Channel",
+        "Eight Degree Channel",
+        "Ten Degree Channel",
+        "Duncan Passage"
       ],
       "answer": 2,
+      "explanation": "Andaman (north) & Nicobar (south) are separated by the Ten Degree Channel. Peaks: Saddle Peak (N. Andaman, 738 m) > Mt. Thuiller (Great Nicobar, 642 m) > Mt. Diavolo (Middle Andaman, 515 m) > Mt. Koyob (S. Andaman, 460 m). Barren Island = India's only active volcano.",
+      "hook": "Andaman–Nicobar = 10° Channel | Highest = Saddle Peak (738 m, N. Andaman) | Active volcano = Barren Island."
+    },
+    {
+      "id": "ipe02_q12_b",
+      "cat": "desert_coasts",
+      "catLabel": "Desert, Coasts & Islands",
+      "page": "IPE p. 15",
+      "badge": "Mapping",
+      "text": "Which is the highest peak of the Andaman and Nicobar Islands (738 m, North Andaman)?",
+      "options": [
+        "Mount Koyob",
+        "Mount Thuiller",
+        "Mount Diavolo",
+        "Saddle Peak"
+      ],
+      "answer": 3,
       "explanation": "Andaman (north) & Nicobar (south) are separated by the Ten Degree Channel. Peaks: Saddle Peak (N. Andaman, 738 m) > Mt. Thuiller (Great Nicobar, 642 m) > Mt. Diavolo (Middle Andaman, 515 m) > Mt. Koyob (S. Andaman, 460 m). Barren Island = India's only active volcano.",
       "hook": "Andaman–Nicobar = 10° Channel | Highest = Saddle Peak (738 m, N. Andaman) | Active volcano = Barren Island."
     },
@@ -249,12 +283,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which irregular line marks the NORTHERN boundary of India's ancient, rigid Peninsular Block (composed of gneisses and granites since the Cambrian period)?",
       "options": [
-        "Along the Narmada–Son rift valley line",
         "Kachchh → Aravalli → Delhi → Yamuna–Ganga → Rajmahal",
-        "Strictly along the Tropic of Cancer line",
-        "From Mumbai coast east to Chennai coast"
+        "From Mumbai coast east to Chennai coast",
+        "Along the Narmada–Son rift valley line",
+        "Strictly along the Tropic of Cancer line"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "NCERT p. 8: Kachchh → W. flank of Aravallis near Delhi → parallel to Yamuna & Ganga → Rajmahal Hills & Ganga delta (plus NE extensions Karbi Anglong & Meghalaya, and Rajasthan in west).",
       "hook": "Peninsular Block N-boundary = Kachchh → Aravalli (Delhi) → Yamuna/Ganga → Rajmahal → Ganga delta."
     },
@@ -264,14 +298,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Geology, Himalayas & Plains",
       "page": "IPE p. 8",
       "badge": "Mapping",
-      "text": "Which THREE river rift valleys and which BLOCK mountain range in the Peninsular Block are specifically cited by NCERT as proof of vertical movements and block faulting?",
+      "text": "Which block mountain range in the Peninsular Block is cited by NCERT alongside the Narmada–Tapi rift valleys as proof of block faulting?",
       "options": [
-        "Rift valleys: Narmada, Tapi, and Mahanadi | Block mountain: Satpura",
-        "Rift valleys: Ganga, Yamuna, and Kosi | Block mountain: Himalayas",
-        "Rift valleys: Indus, Satluj, and Beas | Block mountain: Shiwalik",
-        "Rift valleys: Godavari, Krishna, and Kaveri | Block mountain: Aravalli"
+        "Nilgiri",
+        "Rajmahal",
+        "Aravalli",
+        "Satpura"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Watch the trap: NCERT p. 8 lists THREE rift valleys — Narmada, Tapi, AND Mahanadi — alongside the Satpura block mountains!",
       "hook": "Peninsular Rift Valleys (NCERT p. 8) = Narmada · Tapi · MAHANADI | Block Mt = Satpura."
     },
@@ -281,12 +315,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Geology, Himalayas & Plains",
       "page": "IPE p. 9",
       "badge": "Conceptual",
-      "text": "Contrast the geological structure and river valleys of the Himalayas versus the Peninsular Block:",
+      "text": "How does NCERT contrast the geological nature of the Himalayas with that of the Peninsular Block?",
       "options": [
-        "Himalayas = rigid & ancient | Peninsula = young & flexible",
-        "Both have identical river gradients",
-        "Peninsular rivers cut deeper V-shaped gorges than Himalayan rivers",
-        "Himalayas = young, weak, flexible | Peninsula = rigid, stable"
+        "Himalayas are rigid and ancient",
+        "Both share identical river gradients",
+        "Peninsular rivers cut deeper V-gorges",
+        "Himalayas are young, weak, and flexible"
       ],
       "answer": 3,
       "explanation": "Himalayas are young/tectonic/flexible with youthful erosional valleys; Peninsula is rigid/stable with relict mountains (Aravalli, Nallamala, Javadi, Veliconda, Palkonda, Mahendragiri) and mature shallow valleys.",
@@ -298,14 +332,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Geology, Himalayas & Plains",
       "page": "IPE p. 11",
       "badge": "Numerical",
-      "text": "What is the approximate East–West length and North–South width of the Great Himalayan Range (Central Axial Range)?",
+      "text": "What is the approximate East–West length of the Great Himalayan Range (Central Axial Range)?",
       "options": [
-        "Length: 1,500 km E–W | Width: 50–100 km N–S",
-        "Length: 5,000 km E–W | Width: 800 km N–S",
-        "Length: ~2,500 km E–W | Width: 160–400 km N–S",
-        "Length: 3,200 km E–W | Width: 150–300 km N–S"
+        "3,200 km",
+        "2,500 km",
+        "1,500 km",
+        "5,000 km"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Great Himalayan range (Central Axial Range) = ~2,500 km long (E–W) and 160–400 km wide (N–S), acting as a physical, climatic, drainage, and cultural divide.",
       "hook": "Great Himalayas = 2,500 km long · 160–400 km wide (vs Northern Plains = 3,200 km · 150–300 km)."
     },
@@ -315,14 +349,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Peninsular Plateau & Ranges",
       "page": "IPE p. 12",
       "badge": "Conceptual",
-      "text": "What proves the general slope (elevation tilt) of the Peninsular Plateau is from WEST to EAST, and which soil dominates its western and northwestern parts?",
+      "text": "Which soil type dominates the western and northwestern parts of the Peninsular Plateau?",
       "options": [
-        "Southward Chambal flow | Desert soil dominates",
-        "Eastward Peninsular rivers | Black soil in W/NW",
-        "Westward Narmada flow | Alluvial soil dominates",
-        "Northward Kaveri flow | Laterite soil dominates"
+        "Laterite soil",
+        "Desert soil",
+        "Black soil",
+        "Alluvial soil"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Rising from 150 m to 600–900 m, the Peninsular Plateau tilts W→E (shown by east-flowing rivers); its W & NW parts have an emphatic presence of black soil, plus quartzite dykes serving as natural water-storage sites.",
       "hook": "Peninsular tilt = W→E (east-flowing rivers) | W/NW Deccan = Black soil + quartzite dykes."
     },
@@ -332,14 +366,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Peninsular Plateau & Ranges",
       "page": "IPE p. 13",
       "badge": "Mapping",
-      "text": "Which three ranges form the NORTHERN border of the Deccan Plateau, and which ranges bound the Central Highlands on the west and east?",
+      "text": "Which group of ranges forms the NORTHERN border of the Deccan Plateau?",
       "options": [
-        "Deccan N: Satpura–Maikal–Mahadeo | Central: Aravalli–Rajmahal",
-        "Deccan N: Vindhyas only | Central: Nilgiris–Garo Hills",
-        "Deccan N: Aravalli Range | Central: W. Ghats–E. Ghats",
-        "Deccan N: Kaimur Hills | Central: Shiwalik–Satpura"
+        "Kaimur and Rajmahal hills only",
+        "Satpura, Maikal, and Mahadeo hills",
+        "Nilgiri and Garo hill ranges",
+        "Aravalli and Vindhya ranges only"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Deccan Plateau is bordered by Western Ghats (W), Eastern Ghats (E), and Satpura–Maikal–Mahadeo (N). Central Highlands (700–1,000 m, sloping N/NE) run from Aravallis (W) to Rajmahal Hills (E).",
       "hook": "Deccan N-border = Satpura–Maikal–Mahadeo | Central Highlands = Aravalli (W) → Rajmahal (E)."
     },
@@ -351,12 +385,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Arrange the four regional subdivisions of India's Western Coastal Plain from NORTH to SOUTH:",
       "options": [
-        "Konkan → Kathiawar → Malabar → Coromandel",
-        "Kachchh → Coromandel → Konkan → Malabar",
+        "Kachchh–Kathiawar → Konkan → Goan → Malabar",
         "Malabar → Konkan → Goan → Kathiawar",
-        "Kachchh–Kathiawar → Konkan → Goan → Malabar"
+        "Kachchh → Coromandel → Konkan → Malabar",
+        "Konkan → Kathiawar → Malabar → Coromandel"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Western coast N→S: Kachchh & Kathiawar (Gujarat) → Konkan (Maharashtra) → Goan coast → Malabar coast (Karnataka & Kerala, famous for Kayals/backwaters & Punnamada Kayal boat race).",
       "hook": "West Coast N→S: Kachchh/Kathiawar → Konkan → Goan → Malabar (Kayals)."
     },
@@ -366,14 +400,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Desert, Coasts & Islands",
       "page": "IPE p. 15",
       "badge": "Mapping",
-      "text": "Which two principal groups of islets belong to the Andaman & Nicobar Islands (Bay of Bengal), and what type of rainfall and vegetation do these islands have?",
+      "text": "Which two principal groups of islets belong to the Andaman and Nicobar Islands in the Bay of Bengal?",
       "options": [
-        "Ritchie's & Labyrinth | Convectional rain, Equatorial",
-        "Minicoy & Kavaratti | Winter cyclonic rain, Thorn",
-        "Amini & Canannore | Orographic snow, Alpine Tundra",
-        "Sagar & Majuli | Monsoon rain, Tropical Deciduous"
+        "Amini Island and Canannore Island",
+        "Ritchie's Archipelago and Labyrinth Island",
+        "Sagar Island and Majuli Island",
+        "Minicoy Island and Kavaratti Island"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "NCERT p. 15: Bay of Bengal islands (~572 islets, 6°N–14°N, 92°E–94°E) include Ritchie's Archipelago and Labyrinth Island, receiving convectional rainfall with equatorial vegetation.",
       "hook": "Andaman & Nicobar = Ritchie's Archipelago + Labyrinth Island · Convectional rain · Equatorial forest."
     },
@@ -385,12 +419,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Arrange the four major peaks of Andaman & Nicobar Islands (NCERT p. 15) from HIGHEST to LOWEST:",
       "options": [
-        "Mt. Thuiller > Saddle Peak > Mt. Koyob > Mt. Diavolo",
         "Saddle Peak > Mt. Thuiller > Mt. Diavolo > Mt. Koyob",
-        "Mt. Diavolo > Saddle Peak > Mt. Thuiller > Mt. Koyob",
-        "Saddle Peak > Mt. Diavolo > Mt. Thuiller > Mt. Koyob"
+        "Mt. Thuiller > Saddle Peak > Mt. Koyob > Mt. Diavolo",
+        "Saddle Peak > Mt. Diavolo > Mt. Thuiller > Mt. Koyob",
+        "Mt. Diavolo > Saddle Peak > Mt. Thuiller > Mt. Koyob"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Height order: Saddle Peak (738 m, N. Andaman) > Mt. Thuiller (642 m, Great Nicobar) > Mt. Diavolo (515 m, Middle Andaman) > Mt. Koyob (460 m, S. Andaman).",
       "hook": "A&N Peaks: Saddle (738) > Thuiller (642) > Diavolo (515) > Koyob (460)."
     },
@@ -402,12 +436,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which famous annual boat race is held in Punnamada Kayal (backwater) on the Malabar Coast of Kerala?",
       "options": [
-        "Brahmaputra Regatta",
         "Konkan Yacht Derby",
         "Nehru Trophy Vallamkali",
-        "Chilika Boat Race"
+        "Chilika Boat Race",
+        "Brahmaputra Regatta"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "NCERT p. 14 highlights Kayals (backwaters) as a distinguishing feature of the Malabar coast, with the famous Nehru Trophy Vallamkali boat race held annually in Punnamada Kayal, Kerala.",
       "hook": "Malabar Kayals = Nehru Trophy Vallamkali in Punnamada Kayal (Kerala)."
     },
@@ -419,12 +453,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which TWO volcanic islands lie in Indian territory in the Andaman & Nicobar region (one active, one dormant)?",
       "options": [
-        "Barren and Narcondam Islands",
         "Minicoy and Kavaratti Islands",
         "Sagar and Majuli Islands",
-        "Pamban and Rameshwaram Islands"
+        "Pamban and Rameshwaram Islands",
+        "Barren and Narcondam Islands"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "BPSC 71st (2025) PYQ! Barren Island is India's only active volcano, while Narcondam Island (also in Andaman Sea) is an extinct/dormant volcanic island.",
       "hook": "India's 2 volcanic islands = Barren (Active) + Narcondam (Dormant/Extinct)."
     }

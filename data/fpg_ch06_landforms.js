@@ -30,14 +30,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Running Water (Fluvial)",
       "page": "FPG p. 48",
       "badge": "Core Fact",
-      "text": "In the fluvial cycle of erosion, what is the nearly featureless lowland plain formed in old age called, and what are its isolated resistant rock remnants called?",
+      "text": "In the fluvial cycle of erosion, what are the isolated resistant rock remnants standing above a peneplain called?",
       "options": [
-        "Playa | Yardangs",
-        "Outwash plain | Drumlins",
-        "Pediplain | Inselbergs",
-        "Peneplain | Monadnocks"
+        "Monadnocks",
+        "Inselbergs",
+        "Yardangs",
+        "Drumlins"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Stream erosion reduces a landmass to an \"almost plain\" called a peneplain, dotted with low resistant rock remnants called monadnocks. (Desert equivalent: pediplain & inselberg!)",
       "hook": "River old age = Peneplain + Monadnocks | Desert old age = Pediplain + Inselbergs."
     },
@@ -47,14 +47,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Running Water (Fluvial)",
       "page": "FPG p. 48",
       "badge": "BPSC Trap",
-      "text": "In which stage of fluvial landform development does downward cutting (vertical erosion) dominate, and where do waterfalls/rapids disappear?",
+      "text": "In which stage of fluvial landform development do waterfalls and rapids generally disappear?",
       "options": [
-        "Downward cutting in Old stage; waterfalls form in Mature stage",
-        "Lateral erosion in Youth stage; downward cutting in Old stage",
-        "Downward cutting in Youth stage; waterfalls end in Mature stage",
-        "Oxbow lakes dominate Youth stage; V-valleys in Old stage"
+        "Mature stage",
+        "Old stage",
+        "Rejuvenated stage",
+        "Youth stage"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Youth = downward cutting dominates, V-shaped valleys, broad flat divides, waterfalls/rapids present. Mature = good stream integration, sharp divides, waterfalls disappear. Old = gentle gradients, free meanders, levees, oxbow lakes.",
       "hook": "Youth = Down-cutting + Waterfalls | Mature = Sharp divides, waterfalls gone | Old = Oxbow lakes + Levees."
     },
@@ -64,14 +64,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Running Water (Fluvial)",
       "page": "FPG p. 48",
       "badge": "Conceptual",
-      "text": "How does a Gorge differ from a Canyon in shape and rock structure (NCERT Exercise + Mapping)?",
+      "text": "Which erosional landform has steep step-like side slopes and is wider at its top than at its bottom?",
       "options": [
-        "Gorge: wider at top (sedimentary); Canyon: equal width (hard rock)",
-        "Gorge: deep glacial trough; Canyon: shallow alluvial channel",
-        "Gorge: formed in limestone; Canyon: formed in volcanic basalt",
-        "Gorge: equal width top & bottom; Canyon: step-like, wider at top"
+        "Pothole",
+        "Canyon",
+        "Plunge pool",
+        "Gorge"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Gorge = steep/straight sides, equal width top & bottom, in hard rocks (Fig 6.1: Kaveri gorge near Hogenekal, Dharmapuri, TN). Canyon = steep step-like sides, wider at top, in horizontal sedimentary rocks (Fig 6.2: Colorado River, USA).",
       "hook": "Gorge = Equal width, hard rock (Kaveri Hogenekal) | Canyon = Step-like, wider top, sedimentary (Colorado)."
     },
@@ -83,12 +83,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "River Terraces (including paired terraces) are fundamentally products of which process?",
       "options": [
-        "Vertical river erosion into floodplain",
-        "Wind deflation across dry plains",
         "Glacial plucking along valley walls",
-        "Floodplain silt deposition alone"
+        "Floodplain silt deposition alone",
+        "Wind deflation across dry plains",
+        "Vertical river erosion into floodplain"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "NCERT p. 49 explicitly notes: \"River terraces are basically products of erosion as they result due to vertical erosion by the stream into its own depositional floodplain.\" Same elevation on both sides = paired terraces.",
       "hook": "River Terraces = EROSIONAL landform (stream cuts into its own floodplain)."
     },
@@ -98,14 +98,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Running Water (Fluvial)",
       "page": "FPG p. 50",
       "badge": "Conceptual",
-      "text": "How do deposits in a Delta differ from deposits in an Alluvial Fan?",
+      "text": "How do sediments deposited in a river Delta differ from those in an Alluvial Fan?",
       "options": [
-        "Deltas form at mountain footslopes; fans form at sea",
-        "Alluvial fans are better sorted and finer than deltas",
-        "Deltas are well-sorted & stratified; fans are coarse cones",
-        "Alluvial fans form only in hyper-arid interior deserts"
+        "Delta deposits are well-sorted and stratified",
+        "Alluvial fans form only in interior deserts",
+        "Alluvial fans are finer and better sorted",
+        "Deltas form at mountain footslopes"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Alluvial fans form where steep mountain streams hit low-gradient footslopes (dumping coarse load). Deltas form at river mouths entering the sea with well-sorted, clearly stratified sediments.",
       "hook": "Alluvial Fan = Footslope, coarse cone | Delta = Sea mouth, well-sorted & stratified."
     },
@@ -134,12 +134,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "What do \"Incised or Entrenched Meanders\" cut deeply into hard rocks indicate compared to meanders on alluvial floodplains?",
       "options": [
-        "Karst cavern roof collapse",
-        "Land uplift & vertical incision",
         "Gentle alluvial silt deposition",
-        "Rapid valley glacier retreat"
+        "Rapid valley glacier retreat",
+        "Land uplift & vertical incision",
+        "Karst cavern roof collapse"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Normal meanders form by lateral erosion on gentle floodplains, whereas incised/entrenched meanders (e.g., Colorado River) are cut deeply into hard rock due to vertical incision following uplift.",
       "hook": "Incised/Entrenched Meanders = Deep meanders cut into hard rock (uplift/rejuvenation)."
     },
@@ -152,11 +152,11 @@ window.BPSC_CHAPTERS.push({
       "text": "Karst topography—formed by groundwater solution and deposition in limestone/dolomite—is named after the Karst region located in:",
       "options": [
         "The Deccan Plateau of India",
-        "The Balkans near the Adriatic Sea",
+        "The Appalachian Mountains of USA",
         "The Alps adjacent to Switzerland",
-        "The Appalachian Mountains of USA"
+        "The Balkans near the Adriatic Sea"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Karst topography is named after the limestone Karst region in the Balkans adjacent to the Adriatic Sea, where chemical solution (CaCO3 in carbonated water) dominates over mechanical erosion.",
       "hook": "Karst Region = Balkans adjacent to Adriatic Sea (Limestone/Dolomite)."
     },
@@ -166,14 +166,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Groundwater (Karst)",
       "page": "FPG p. 53",
       "badge": "Core Fact",
-      "text": "Match these Karst erosional landforms from NCERT p. 53:\n1. Doline\n2. Uvala (Valley sink)\n3. Lapies\n4. Tunnel",
+      "text": "In Karst topography, what is the irregular maze of sharp points, grooves, and ridges etched on limestone surfaces called?",
       "options": [
-        "1: Collapse sink | 2: Joined doline trench | 3: Ridged maze | 4: Open-ended cave",
-        "1: Valley sink | 2: Collapse sink | 3: Ceiling icicle | 4: Deep river gorge",
-        "1: Swallow hole | 2: Floor cone | 3: Flat pavement | 4: Blind sinkhole",
-        "1: Cave pillar | 2: Hanging icicle | 3: Shallow pool | 4: Underground stream"
+        "Polje",
+        "Doline",
+        "Lapies",
+        "Uvala"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Swallow holes (shallow solution depressions) → Sinkholes (solution sinks are more common than collapse sinks/dolines) → Uvalas (joined sinkholes) → Lapies (sharp pinnacles, grooves, ridges) → Caves (open at both ends = Tunnels).",
       "hook": "Karst Erosional: Swallow hole → Sinkhole/Doline → Uvala → Lapies → Cave/Tunnel."
     },
@@ -183,14 +183,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Groundwater (Karst)",
       "page": "FPG p. 53",
       "badge": "BPSC Trap",
-      "text": "Inside limestone caves, how do Stalactites, Stalagmites, and Pillars form?",
+      "text": "Inside limestone caves, which depositional features rise upward from the cave floor due to dripping water?",
       "options": [
-        "Stalactites rise from floor; Stalagmites hang from ceiling",
-        "Stalactites hang from ceiling; Stalagmites rise; both fuse into Pillars",
-        "Both are erosional landforms carved by desert wind abrasion",
-        "Stalagmites form exclusively inside cooled volcanic lava tubes"
+        "Stalactites",
+        "Swallow holes",
+        "Stalagmites",
+        "Sinkholes"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Stalactites (C for Ceiling) hang down from cave roofs; Stalagmites (G for Ground) rise up from cave floors; when they fuse, they form columns/pillars of CaCO3.",
       "hook": "StalacTite = Ceiling (Top) | StalagMite = Ground (Mound) | Fuse = Pillar."
     },
@@ -200,14 +200,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Glacial Landforms",
       "page": "FPG p. 54",
       "badge": "Mapping",
-      "text": "According to NCERT p. 54, which two Himalayan glaciers feed the Bhagirathi and Alaknanda rivers respectively, before they meet at Devprayag to form the Ganga?",
+      "text": "According to NCERT Class XI Physical Geography (p. 54), which glacier feeds the Alaknanda river?",
       "options": [
-        "Bhagirathi: Gangotri glacier | Alaknanda: Alkapuri glacier",
-        "Bhagirathi: Yamunotri glacier | Alaknanda: Milam glacier",
-        "Bhagirathi: Pindari glacier | Alaknanda: Gangotri glacier",
-        "Bhagirathi: Siachen glacier | Alaknanda: Zemu glacier"
+        "Milam glacier",
+        "Pindari glacier",
+        "Gangotri glacier",
+        "Alkapuri glacier"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "NCERT p. 54 explicitly states: Bhagirathi is fed by meltwaters from under the snout (Gaumukh) of Gangotri glacier, while Alkapuri glacier feeds Alaknanda; they join at Devprayag.",
       "hook": "Bhagirathi = Gangotri (Gaumukh) | Alaknanda = Alkapuri glacier → join at Devprayag."
     },
@@ -219,12 +219,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Deep concave amphitheatre-like basins cut at the heads of glacial valleys are called Cirques (holding Tarn lakes). Which two famous peaks are cited by NCERT as \"Horns\" formed by headward erosion of 3+ radiating cirques?",
       "options": [
+        "Mount K2 and Mont Blanc",
         "Aconcagua and Mount Denali",
         "Mount Kilimanjaro and Mount Fuji",
-        "Matterhorn and Mount Everest",
-        "Mount K2 and Mont Blanc"
+        "Matterhorn and Mount Everest"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Headward erosion of 3+ radiating cirques produces sharp pyramidal peaks called horns—NCERT cites Matterhorn (highest in Alps? NCERT text says \"highest peak in the Alps, Matterhorn\" and Everest in Himalayas). Narrow saw-toothed divides between cirques are Arêtes.",
       "hook": "Cirque lake = Tarn | Sharp ridge = Arête | Horns (NCERT) = Matterhorn & Mt. Everest."
     },
@@ -237,11 +237,11 @@ window.BPSC_CHAPTERS.push({
       "text": "Very deep glacial troughs filled with sea water along high-latitude coastlines are called:",
       "options": [
         "Rias",
+        "Fjords",
         "Estuaries",
-        "Lagoons",
-        "Fjords"
+        "Lagoons"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Glacial valleys are U-shaped troughs (often with hanging valleys and truncated triangular facets); when very deep glacial troughs are flooded by seawater in high latitudes, they form Fjords.",
       "hook": "Glacial valley = U-shaped | Seawater-flooded glacial trough = Fjord."
     },
@@ -251,14 +251,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Glacial Landforms",
       "page": "FPG p. 56",
       "badge": "BPSC Trap",
-      "text": "Distinguish between Glacial Till, Eskers, and Drumlins in glacial deposition:",
+      "text": "Which glacial depositional landform is a smooth, oval, ridge-like feature of till that indicates the direction of ice movement?",
       "options": [
-        "Till: sorted sand | Esker: U-valley | Drumlin: cirque lake",
-        "Till: wind loess | Esker: erosional cliff | Drumlin: coastal spit",
-        "Till: river gravel | Esker: moraine wall | Drumlin: transverse ridge",
-        "Till: unassorted debris | Esker: meltwater ridge | Drumlin: oval till ridge"
+        "Esker",
+        "Drumlin",
+        "Outwash plain",
+        "Moraine"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Till = unassorted angular glacial debris (unlike stratified outwash deposits); Esker = sinuous ridge from sub-glacial stream; Drumlin = oval till ridge (up to 1 km long, ~30 m high) parallel to ice movement with blunt stoss end facing the glacier.",
       "hook": "Till=Unassorted | Outwash=Stratified | Esker=Sub-glacial sinuous ridge | Drumlin=Oval (stoss→tail shows ice direction)."
     },
@@ -268,14 +268,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Coastal & Desert (Wind)",
       "page": "FPG p. 58",
       "badge": "Mapping",
-      "text": "How does NCERT Ch. 6 classify India's West Coast versus East Coast in terms of coastal landforms?",
+      "text": "How does NCERT Ch. 6 classify India's West Coast in terms of coastal landform evolution?",
       "options": [
-        "Both coasts are low emergent plains lacking lagoons",
-        "Both coasts are high rocky submerged erosional coasts",
-        "West coast: low emergent depositional; East coast: high rocky erosional",
-        "West coast: high rocky submerged; East coast: low emergent depositional"
+        "High rocky submerged coast",
+        "Coral atoll barrier coast",
+        "Broad deltaic depositional coast",
+        "Low sedimentary emerged coast"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "NCERT p. 58: India's West coast is a high rocky retreating coast (erosional forms dominate), while the East coast is a low sedimentary coast (depositional forms dominate—e.g., Godavari delta spit in Fig. 6.13).",
       "hook": "India West Coast = High rocky (Erosional) | East Coast = Low sedimentary (Depositional)."
     },
@@ -304,12 +304,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In deserts, gently inclined rocky floors at mountain footslopes (Pediments) extend backward via parallel retreat of slopes, reducing mountains into isolated remnants and featureless plains called:",
       "options": [
-        "Tarn lakes and Outwash plains",
-        "Monadnocks and Peneplains",
+        "Sea stacks and Wave-cut terraces",
         "Inselbergs and Pediplains",
-        "Sea stacks and Wave-cut terraces"
+        "Tarn lakes and Outwash plains",
+        "Monadnocks and Peneplains"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Through parallel retreat (backwasting) by sheet floods and lateral erosion, pediments expand until mountains shrink to isolated inselbergs standing on featureless pediplains. Shallow temporary salt lakes in desert basins are Playas (alkali flats).",
       "hook": "Desert retreat: Pediment → Pediplain + Inselberg | Temp desert salt lake = Playa (Alkali flat)."
     },
@@ -319,14 +319,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Coastal & Desert (Wind)",
       "page": "FPG p. 61",
       "badge": "BPSC Trap",
-      "text": "Match the five desert sand dune types in NCERT p. 61 with their exact diagnostic features:\n1. Barchan\n2. Parabolic dune\n3. Seif\n4. Transverse dune",
+      "text": "Which desert sand dune resembles a barchan but has ONLY ONE wing or point due to a shift in wind direction?",
       "options": [
-        "1: Reversed barchan | 2: Crescent downwind | 3: Transverse | 4: Longitudinal",
-        "1: Poor-sand ridge | 2: One-wing dune | 3: Vegetated crescent | 4: Dome",
-        "1: One-wing dune | 2: Parallel ridge | 3: Reversed barchan | 4: Upwind crescent",
-        "1: Downwind crescent | 2: Reversed barchan | 3: One-wing dune | 4: Transverse"
+        "Transverse dune",
+        "Seif",
+        "Longitudinal dune",
+        "Parabolic dune"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Barchan = crescent with wings pointing downwind; Parabolic = reversed barchan (anchored by partial vegetation); Seif = single-winged barchan due to shifting wind; Longitudinal = long low ridge when sand supply is poor & wind constant; Transverse = perpendicular to constant wind.",
       "hook": "Barchan=2 wings downwind | Parabolic=Reversed (vegetation) | Seif=1 wing | Transverse=⊥ wind."
     }

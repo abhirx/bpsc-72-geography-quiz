@@ -26,12 +26,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Levels & Patterns of Biodiversity",
       "page": "FPG p. 115",
       "badge": "Numerical",
-      "text": "According to NCERT Ch. 14, what is the best estimate of total global species, what % of species that ever lived are now extinct, and where is biodiversity richest?",
+      "text": "According to NCERT Class XI (Ch. 14), approximately what percentage of all species that have ever lived on Earth are now extinct?",
       "options": [
-        "~5 million | 75% extinct | Temperate deserts",
-        "~1 million | 50% extinct | Polar tundra",
-        "~100 million | 10% extinct | Uniform globally",
-        "~10 million | 99% extinct | Richest in tropics"
+        "50%",
+        "75%",
+        "10%",
+        "99%"
       ],
       "answer": 3,
       "explanation": "Best global species estimate = 10 million (average species half-life 1–4 million years; 99% of all species ever lived are extinct). Tropical rainforests hold ~50% of Earth's species while tropical regions cover ~1/4 of land yet hold ~3/4 of human population.",
@@ -43,14 +43,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Levels & Patterns of Biodiversity",
       "page": "FPG p. 116",
       "badge": "Mapping",
-      "text": "Which three levels of biodiversity are recognised in NCERT, and what Indian example is pictured in Fig. 14.1 for Ecosystem Diversity?",
+      "text": "Which three levels of biodiversity are recognised in NCERT Class XI?",
       "options": [
-        "Flora, Fauna & Microbes | Sundarbans Mangroves",
-        "Genetic, Species & Ecosystem | Annamalai Sholas",
-        "Tropical, Temperate & Polar | Corbett Park",
-        "Terrestrial, Marine & Aerial | Kaziranga Park"
+        "Flora, Fauna, and Microbes",
+        "Tropical, Temperate, and Polar",
+        "Genetic, Species, and Ecosystem",
+        "Terrestrial, Marine, and Aerial"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Three levels = Genetic (within species), Species (richness/abundance; rich areas = Hotspots), Ecosystem (habitats/processes—Fig 14.1 shows Grasslands & Sholas in Indira Gandhi National Park, Annamalai, Western Ghats).",
       "hook": "3 Levels = Genetic · Species · Ecosystem | Fig 14.1 = Sholas & grasslands, Annamalai (W. Ghats)."
     },
@@ -62,12 +62,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Species that are NOT natural inhabitants of a local habitat but are introduced into the ecosystem—often causing extensive damage to native biotic communities—are called:",
       "options": [
-        "Keystone species",
         "Exotic species",
+        "Endemic species",
         "Rare species",
-        "Endemic species"
+        "Keystone species"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Introduced non-native species are called Exotic species; they frequently disrupt native communities.",
       "hook": "Introduced non-native species = Exotic species."
     },
@@ -77,31 +77,48 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Loss, Exotic Species & IUCN",
       "page": "FPG p. 117",
       "badge": "Core Fact",
-      "text": "Which organisation publishes the \"Red List of Threatened Species\", and what are its three threatened categories listed in NCERT p. 117 (with Red Panda pictured as Endangered)?",
+      "text": "Which international organisation publishes the 'Red List of Threatened Species'?",
       "options": [
-        "UNEP | Extinct, Exotic & Endemic",
-        "IUCN | Endangered, Vulnerable & Rare",
-        "WWF | Critical, Safe & Extinct",
-        "UNESCO | Biosphere, Park & Sanctuary"
+        "UNEP",
+        "IUCN",
+        "WWF",
+        "UNESCO"
       ],
       "answer": 1,
       "explanation": "IUCN publishes the Red List and classifies threatened species in NCERT into Endangered (in danger of extinction, e.g., Red Panda), Vulnerable (likely to become endangered soon), and Rare (very small population in limited/scattered areas).",
       "hook": "IUCN Red List (NCERT) = Endangered (Red Panda) · Vulnerable · Rare."
     },
     {
-      "id": "fpg14_q5",
+      "id": "fpg14_q5_a",
       "cat": "conservation",
       "catLabel": "Conservation & Hotspots",
       "page": "FPG p. 119",
       "badge": "Core Fact",
-      "text": "In which year and city was the Convention on Biodiversity signed at the Earth Summit, and which Indian Act was passed in 1972 to establish National Parks, Sanctuaries, and Biosphere Reserves?",
+      "text": "At which 1992 Earth Summit city was the Convention on Biological Diversity signed?",
       "options": [
-        "1972, Stockholm | Environment Protection Act, 1986",
-        "1997, Kyoto | Forest Conservation Act, 1980",
-        "2002, Johannesburg | Biological Diversity Act, 2002",
-        "1992, Rio de Janeiro | Wild Life Protection Act, 1972"
+        "Johannesburg",
+        "Rio de Janeiro",
+        "Stockholm",
+        "Kyoto"
       ],
-      "answer": 3,
+      "answer": 1,
+      "explanation": "155 nations signed the Convention on Biodiversity at the Earth Summit in Rio de Janeiro, Brazil (June 1992). India passed the Wild Life (Protection) Act, 1972, and is one of the 12 mega-diversity centres in the world.",
+      "hook": "Earth Summit CBD = Rio de Janeiro (June 1992) | India = Wildlife Protection Act 1972 & 12 Mega-diversity centres."
+    },
+    {
+      "id": "fpg14_q5_b",
+      "cat": "conservation",
+      "catLabel": "Conservation & Hotspots",
+      "page": "FPG p. 119",
+      "badge": "Core Fact",
+      "text": "Which Indian Act was enacted in 1972 to establish National Parks, Wildlife Sanctuaries, and Biosphere Reserves?",
+      "options": [
+        "Environment Protection Act",
+        "Forest Conservation Act",
+        "Wild Life Protection Act",
+        "Biological Diversity Act"
+      ],
+      "answer": 2,
       "explanation": "155 nations signed the Convention on Biodiversity at the Earth Summit in Rio de Janeiro, Brazil (June 1992). India passed the Wild Life (Protection) Act, 1972, and is one of the 12 mega-diversity centres in the world.",
       "hook": "Earth Summit CBD = Rio de Janeiro (June 1992) | India = Wildlife Protection Act 1972 & 12 Mega-diversity centres."
     },
@@ -114,11 +131,11 @@ window.BPSC_CHAPTERS.push({
       "text": "According to NCERT Ch. 14, Biodiversity Hotspots are defined primarily according to which criterion?",
       "options": [
         "Proximity to polar ice caps",
+        "Primary vegetation cover",
         "Total geographical land area",
-        "Human population density",
-        "Primary vegetation cover"
+        "Human population density"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "NCERT notes hotspots are defined according to their vegetation because plants determine primary productivity; examples include Madagascar (85% endemic flora/fauna), Hawaii, Eastern Himalayas, and Western Ghats.",
       "hook": "Hotspots defined by VEGETATION (primary productivity) · e.g., E. Himalayas, W. Ghats, Madagascar."
     },
@@ -128,14 +145,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Levels & Patterns of Biodiversity",
       "page": "FPG p. 115",
       "badge": "Conceptual",
-      "text": "What are the two fundamental physical inputs driving weathering mantle depth and resultant global biodiversity richness, and how long has today's biodiversity been evolving?",
+      "text": "Which two fundamental physical inputs primarily drive weathering mantle depth and global biodiversity richness?",
       "options": [
-        "Tectonic folding & volcanism | 13.7 billion yrs",
-        "Altitude & winter frost | 10,000 yrs",
-        "Solar energy & water | 2.5–3.5 billion yrs",
-        "Wind speed & salinity | 100 million yrs"
+        "Altitude and winter frost",
+        "Tectonic folding and volcanism",
+        "Wind velocity and salinity",
+        "Solar energy and water"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Solar energy and water govern weathering mantle depth, vegetation, and biodiversity—the product of 2.5–3.5 billion years of evolution. (~40% of South American freshwater fishes are still unclassified!)",
       "hook": "Biodiversity drivers = Solar energy + Water · 2.5–3.5 billion yrs of evolution."
     },
@@ -147,12 +164,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why is an ecosystem with higher species diversity more stable and resilient to environmental change?",
       "options": [
-        "Greater species variety improves survival & productivity",
+        "High-diversity ecosystems occur only in hot deserts",
         "Species never compete inside biodiverse ecosystems",
-        "Diverse ecosystems completely lack top predators",
-        "High-diversity ecosystems occur only in hot deserts"
+        "Greater species variety improves survival & productivity",
+        "Diverse ecosystems completely lack top predators"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Higher genetic diversity helps a species breed healthily and adapt; higher species diversity makes an ecosystem more productive and stable against shocks.",
       "hook": "Higher biodiversity = Higher ecosystem productivity + stability."
     },
@@ -164,12 +181,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Under the Economic Role of Biodiversity (NCERT p. 116), what is \"crop diversity\" also called?",
       "options": [
-        "Agro-biodiversity",
+        "Pedogenesis",
         "Monoculture",
         "Geo-informatics",
-        "Pedogenesis"
+        "Agro-biodiversity"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Crop diversity is called agro-biodiversity—vital alongside livestock, forests, fish, food, pharmaceutical, and cosmetic biological resources.",
       "hook": "Crop diversity = Agro-biodiversity."
     },
@@ -179,14 +196,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Loss, Exotic Species & IUCN",
       "page": "FPG p. 117",
       "badge": "BPSC Trap",
-      "text": "Which of the following correctly distinguishes IUCN's Vulnerable vs Rare species categories in NCERT p. 117?",
+      "text": "In the IUCN classification cited in NCERT (p. 117), how are 'Rare' species defined?",
       "options": [
-        "Rare: abundant globally | Vulnerable: invasive species",
-        "Vulnerable: already extinct | Rare: exotic species",
-        "Vulnerable: nearing endangered | Rare: tiny scattered stock",
-        "Both categories denote completely extinct global species"
+        "Very small population in limited areas",
+        "Already extinct in the wild",
+        "Abundant across multiple biomes",
+        "Invasive exotic species spreading fast"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Endangered = in danger of extinction; Vulnerable = likely to enter endangered soon if threats persist; Rare = very small global population in restricted/scattered habitats.",
       "hook": "Endangered (imminent) · Vulnerable (likely soon) · Rare (tiny/restricted population)."
     },
@@ -198,12 +215,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which of the following sets of countries are ALL among the 12 Mega-Diversity Centres of the world listed in NCERT Ch. 14?",
       "options": [
+        "India, China, Brazil, Mexico, Indonesia, Australia",
         "India, USA, Russia, Canada, UK, France",
         "Japan, Egypt, Saudi Arabia, Norway, Chile",
-        "Pakistan, Nepal, Sri Lanka, Bangladesh, Bhutan",
-        "India, China, Brazil, Mexico, Indonesia, Australia"
+        "Pakistan, Nepal, Sri Lanka, Bangladesh, Bhutan"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "The 12 mega-diversity countries (located largely in the tropics) listed in NCERT p. 119: Mexico, Colombia, Ecuador, Peru, Brazil, Democratic Republic of Congo, Madagascar, China, India, Malaysia, Indonesia, and Australia.",
       "hook": "12 Mega-diversity centres = India, China, Brazil, Mexico, Colombia, Ecuador, Peru, DRC, Madagascar, Malaysia, Indonesia, Australia."
     },
@@ -213,12 +230,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Conservation & Hotspots",
       "page": "FPG p. 119",
       "badge": "Mapping",
-      "text": "Which island hotspot in NCERT Ch. 14 has about 85% of its plants and animals found NOWHERE else in the world (endemic), and which two Indian hotspots appear on the map?",
+      "text": "Which island biodiversity hotspot cited in NCERT Ch. 14 has about 85% of its plants and animals found NOWHERE else on Earth?",
       "options": [
-        "Iceland | Thar Desert & Gangetic Plain",
-        "Greenland | Ladakh & Punjab Plains",
-        "Sri Lanka | Deccan Plateau & Malwa",
-        "Madagascar | E. Himalayas & Western Ghats"
+        "Iceland",
+        "Greenland",
+        "Sri Lanka",
+        "Madagascar"
       ],
       "answer": 3,
       "explanation": "NCERT p. 119 highlights Madagascar (~85% endemic species) and Hawaii among severe hotspots, with Eastern Himalayas and Western Ghats in India.",

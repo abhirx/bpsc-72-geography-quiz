@@ -24,29 +24,46 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "99% of the total mass of Earth's atmosphere is confined within what height from the Earth's surface?",
       "options": [
-        "32 km",
         "50 km",
+        "80 km",
         "13 km",
-        "80 km"
+        "32 km"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Air density is highest near the surface; 99% of the total mass of the atmosphere is confined within 32 km of the Earth's surface.",
       "hook": "99% of atmospheric mass = within 32 km height."
     },
     {
-      "id": "fpg07_q2",
+      "id": "fpg07_q2_a",
       "cat": "composition",
       "catLabel": "Composition (Gases, Vapour, Dust)",
       "page": "FPG p. 64",
       "badge": "BPSC Trap",
-      "text": "At what heights do (i) Carbon dioxide & Water vapour disappear, and (ii) Oxygen become almost negligible in the atmosphere (NCERT Exercise)?",
+      "text": "Up to what altitude from Earth's surface are Carbon Dioxide and Water Vapour found in the atmosphere (NCERT Exercise)?",
       "options": [
-        "CO2 & H2O: up to 90 km | Oxygen negligible: 120 km",
-        "CO2 & H2O: up to 120 km | Oxygen negligible: 90 km",
-        "CO2 & H2O: up to 32 km | Oxygen negligible: 32 km",
-        "CO2 & H2O: up to 50 km | Oxygen negligible: 90 km"
+        "90 km",
+        "120 km",
+        "32 km",
+        "50 km"
       ],
       "answer": 0,
+      "explanation": "NCERT p. 64: Carbon dioxide and water vapour are found only up to 90 km, while Oxygen becomes almost negligible at a height of 120 km.",
+      "hook": "CO2 & H2O vapour = up to 90 km | Oxygen negligible = 120 km."
+    },
+    {
+      "id": "fpg07_q2_b",
+      "cat": "composition",
+      "catLabel": "Composition (Gases, Vapour, Dust)",
+      "page": "FPG p. 64",
+      "badge": "BPSC Trap",
+      "text": "At approximately what altitude does Oxygen become almost negligible in Earth's atmosphere?",
+      "options": [
+        "50 km",
+        "90 km",
+        "120 km",
+        "180 km"
+      ],
+      "answer": 2,
       "explanation": "NCERT p. 64: Carbon dioxide and water vapour are found only up to 90 km, while Oxygen becomes almost negligible at a height of 120 km.",
       "hook": "CO2 & H2O vapour = up to 90 km | Oxygen negligible = 120 km."
     },
@@ -56,14 +73,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Composition (Gases, Vapour, Dust)",
       "page": "FPG p. 64",
       "badge": "Conceptual",
-      "text": "Why is Carbon Dioxide (CO2) meteorologically crucial and largely responsible for the greenhouse effect?",
+      "text": "Why is Carbon Dioxide (CO2) largely responsible for the greenhouse effect in Earth's atmosphere?",
       "options": [
-        "Absorbs ultraviolet rays between 10 and 50 km",
-        "Transparent to solar rays; opaque to terrestrial rays",
-        "Opaque to solar rays; transparent to terrestrial rays",
-        "Accounts for nearly 78% of the dry atmosphere"
+        "Transparent to solar radiation but traps terrestrial radiation",
+        "Absorbs ultraviolet rays in the stratosphere",
+        "Opaque to solar radiation but transparent to terrestrial radiation",
+        "Makes up nearly 78% of dry atmospheric volume"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "CO2 lets incoming short-wave solar radiation pass through, but absorbs and reflects back outgoing long-wave terrestrial radiation—warming the lower atmosphere (greenhouse effect).",
       "hook": "CO2 = Transparent to incoming solar | OPAQUE to outgoing terrestrial."
     },
@@ -73,14 +90,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Composition (Gases, Vapour, Dust)",
       "page": "FPG p. 64",
       "badge": "Numerical",
-      "text": "Between which altitudes is Ozone primarily found, and what is the maximum volume percentage of Water Vapour in warm wet tropics vs cold dry deserts/poles?",
+      "text": "Between which altitudes is the Ozone layer primarily concentrated in Earth's atmosphere?",
       "options": [
-        "Ozone: 10–50 km | H2O: up to 4% (tropics), <1% (poles)",
-        "Ozone: 0–10 km | H2O: uniform 4% across all latitudes",
-        "Ozone: 50–80 km | H2O: up to 21% (tropics), 4% (poles)",
-        "Ozone: 80–400 km | H2O: up to 10% (tropics), 2% (poles)"
+        "0 to 10 km",
+        "50 to 80 km",
+        "80 to 400 km",
+        "10 to 50 km"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Ozone is found between 10 and 50 km (absorbing UV rays). Water vapour decreases with altitude and from equator to poles: up to 4% by volume in warm wet tropics, <1% in dry deserts/poles.",
       "hook": "Ozone = 10–50 km (UV filter) | Water vapour = 4% (tropics) to <1% (deserts/poles)."
     },
@@ -90,12 +107,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Composition (Gases, Vapour, Dust)",
       "page": "FPG p. 65",
       "badge": "BPSC Trap",
-      "text": "Where is the HIGHER concentration of dust particles found in the atmosphere, and what crucial meteorological role do dust & salt particles play?",
+      "text": "In which latitude belts is the HIGHEST concentration of atmospheric dust particles found due to dry winds?",
       "options": [
-        "Stratosphere | Reflect high-frequency radio waves",
-        "Subtropics & temperate | Hygroscopic nuclei for clouds",
-        "Uniform globally | Trap outgoing terrestrial radiation",
-        "Equator & poles | Absorb incoming ultraviolet radiation"
+        "Equatorial forest belt",
+        "Subtropical and temperate belts",
+        "Polar ice-cap belt",
+        "Stratospheric belt"
       ],
       "answer": 1,
       "explanation": "Dust particles (sea salts, fine soil, ash, pollen, soot, meteor dust) are concentrated in the lower atmosphere—highest in subtropical & temperate regions (dry winds) vs equatorial/polar regions—and act as hygroscopic nuclei for cloud formation.",
@@ -107,12 +124,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "5 Atmospheric Layers & Heights",
       "page": "FPG p. 65",
       "badge": "Numerical",
-      "text": "What is the height of the Troposphere at the poles, on average, and at the equator—and why is it thickest at the equator?",
+      "text": "What is the approximate thickness of the Troposphere over the Equator (where strong convection transports heat to great heights)?",
       "options": [
-        "Uniform 50 km everywhere",
-        "Poles: 18 km | Avg: 13 km | Equator: 8 km — due to stronger gravity at poles",
-        "Poles: 8 km | Avg: 13 km | Equator: 18 km",
-        "Poles: 5 km | Avg: 20 km | Equator: 32 km"
+        "8 km",
+        "13 km",
+        "18 km",
+        "32 km"
       ],
       "answer": 2,
       "explanation": "Troposphere height = 8 km (poles), 13 km (average), 18 km (equator) because strong equatorial convection lifts heat higher. All weather and biological activity occur here.",
@@ -124,14 +141,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "5 Atmospheric Layers & Heights",
       "page": "FPG p. 65",
       "badge": "BPSC Trap",
-      "text": "What is the normal lapse rate in the Troposphere, and where is the Tropopause COLDER—over the Equator or over the Poles?",
+      "text": "Where is the air temperature at the Tropopause COLDER?",
       "options": [
-        "1°C/165 m | Colder over Equator (−80°C) than Poles (−45°C)",
-        "1°C/1,000 m | Warmer over Equator (+10°C) than Poles (−20°C)",
-        "6.5°C/100 m | Uniform −50°C over both Equator and Poles",
-        "1°C/165 m | Colder over Poles (−80°C) than Equator (−45°C)"
+        "Over the Poles (−45°C)",
+        "Over mid-latitudes (−30°C)",
+        "Over the Equator (−80°C)",
+        "Uniform −50°C everywhere"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Classic UPSC/BPSC trap! Temperature falls 1°C every 165 m (6.5°C/km). Because the troposphere is much taller over the equator (18 km vs 8 km at poles), air cools longer—reaching −80°C at the equatorial tropopause vs −45°C at the polar tropopause!",
       "hook": "Tropopause Trap: Equator = −80°C (COLDER!) vs Poles = −45°C | Lapse rate = 1°C / 165 m."
     },
@@ -141,14 +158,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "5 Atmospheric Layers & Heights",
       "page": "FPG p. 65",
       "badge": "Core Fact",
-      "text": "Match these three upper atmospheric layers with their exact upper boundaries and defining traits:\n1. Stratosphere\n2. Mesosphere\n3. Ionosphere (Thermosphere)",
+      "text": "Between which altitudes does the Ionosphere (which reflects radio waves back to Earth) lie?",
       "options": [
-        "1: up to 80 km (radio waves) | 2: up to 50 km (Ozone) | 3: 400–800 km (temp drops)",
-        "1: up to 32 km (clouds) | 2: up to 120 km (oxygen stops) | 3: above 400 km",
-        "1: up to 50 km (Ozone layer) | 2: up to 80 km | 3: 80–400 km",
-        "1: up to 50 km (temp drops to −100°C) | 2: up to 80 km (Ozone) | 3: 80–400 km (weather)"
+        "10 to 50 km",
+        "80 to 400 km",
+        "50 to 80 km",
+        "400 to 800 km"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Stratosphere (tropopause to 50 km, contains Ozone layer); Mesosphere (50–80 km, temp drops again to −100°C at mesopause); Ionosphere (80–400 km, ions reflect radio waves back to Earth, temp rises with height); above it is rarefied Exosphere.",
       "hook": "Strato (50 km, Ozone) → Meso (80 km, −100°C coldest!) → Iono (80–400 km, Radio waves) → Exo."
     },
@@ -158,12 +175,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Composition (Gases, Vapour, Dust)",
       "page": "FPG p. 64",
       "badge": "Core Fact",
-      "text": "Which gas constitutes the largest portion of Earth's atmosphere, and why does water vapour act like a thermal blanket for the Earth?",
+      "text": "Which gas constitutes the largest proportion (~78%) of Earth's dry atmosphere?",
       "options": [
-        "Argon (~1%) | Water vapour cools the upper stratosphere",
-        "Nitrogen (~78%) | Water vapour absorbs & preserves Earth's heat",
-        "Carbon dioxide | Water vapour blocks incoming short-wave light",
-        "Oxygen (~21%) | Water vapour reflects all solar UV rays"
+        "Argon",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Oxygen"
       ],
       "answer": 1,
       "explanation": "Nitrogen is the most abundant gas in the atmosphere. Water vapour (0–4% by volume, decreasing with altitude and poleward) absorbs part of insolation and preserves terrestrial heat, acting like a blanket and influencing air stability/instability.",
@@ -177,12 +194,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which of the following is NOT listed by NCERT among the sources of atmospheric dust particles?",
       "options": [
-        "Dust carried by convectional air currents to great heights",
-        "Sea salts, fine soil, and smoke-soot",
         "Ash, pollen, and disintegrated particles of meteors",
-        "Ozone molecules from the stratosphere"
+        "Dust carried by convectional air currents to great heights",
+        "Ozone molecules from the stratosphere",
+        "Sea salts, fine soil, and smoke-soot"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "NCERT p. 65 lists sea salts, fine soil, smoke-soot, ash, pollen, dust, and disintegrated meteor particles as solid dust particles—not ozone (which is a gas).",
       "hook": "Dust sources = Sea salt · Soil · Soot · Ash · Pollen · Disintegrated meteor particles."
     },
@@ -192,14 +209,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "5 Atmospheric Layers & Heights",
       "page": "FPG p. 65",
       "badge": "Conceptual",
-      "text": "On what two primary physical properties is the atmospheric column divided into five distinct layers, and why is the Tropopause named a \"pause\"?",
+      "text": "Why is the boundary separating the Troposphere and the Stratosphere named the 'Tropopause'?",
       "options": [
-        "Humidity & wind speed | Winds cease at the boundary",
-        "Density & temperature | Temperature stays nearly constant",
-        "Pressure & rainfall | Cloud formation ends at 50 km",
-        "Oxygen & nitrogen ratio | Earth's gravity ends there"
+        "Air temperature remains nearly constant there",
+        "Horizontal winds cease completely there",
+        "Atmospheric dust disappears completely there",
+        "Earth's gravitational pull ends there"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Atmospheric density is highest near the surface and falls with altitude; the five layers are demarcated by temperature conditions. At the tropopause, temperature stops falling and stays nearly constant.",
       "hook": "5 layers based on Temperature | Tropopause = temperature becomes nearly constant."
     },
@@ -228,12 +245,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which six variables are listed in NCERT Ch. 7 as the main \"Elements of Weather and Climate\" that influence human life?",
       "options": [
-        "Crust, mantle, core, lithosphere, asthenosphere, and hydrosphere",
         "Nitrogen, oxygen, argon, CO2, ozone, and dust",
         "Temperature, pressure, winds, humidity, clouds, and precipitation",
+        "Crust, mantle, core, lithosphere, asthenosphere, and hydrosphere",
         "Latitude, longitude, altitude, relief, ocean currents, and vegetation"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "NCERT p. 66 box: The six main elements of weather and climate are temperature, pressure, winds, humidity, clouds, and precipitation.",
       "hook": "6 Elements of Weather & Climate = Temp · Pressure · Winds · Humidity · Clouds · Precipitation."
     },
@@ -245,12 +262,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Although Earth's atmosphere has five layers, which layers are geographers primarily concerned with according to NCERT p. 66?",
       "options": [
+        "Mesosphere and Exosphere",
         "Ionosphere and Exosphere",
         "Thermosphere and Exosphere",
-        "Troposphere and Stratosphere",
-        "Mesosphere and Exosphere"
+        "Troposphere and Stratosphere"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "NCERT p. 66 concludes that while all layers exercise influence, geographers are primarily concerned with the first two layers (Troposphere and Stratosphere), where weather, climate, biological activity, and the ozone shield operate.",
       "hook": "Geographers focus mainly on first 2 layers: Troposphere & Stratosphere."
     }

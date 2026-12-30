@@ -21,19 +21,36 @@ window.BPSC_CHAPTERS.push({
   ],
   "questions": [
     {
-      "id": "fpg08_q1",
+      "id": "fpg08_q1_a",
       "cat": "insolation",
       "catLabel": "Insolation & Heating Processes",
       "page": "FPG p. 67",
       "badge": "Numerical",
-      "text": "On average, how much solar energy (solar constant) does Earth receive at the top of its atmosphere, and on which dates do Perihelion and Aphelion occur?",
+      "text": "On which date is Earth closest to the Sun (Perihelion, ~147 million km)?",
       "options": [
-        "1.94 cal/cm²/min | Perihelion: 3 Jan (147M km) | Aphelion: 4 July (152M km)",
-        "1.94 cal/cm²/min | Perihelion: 4 July (147M km) | Aphelion: 3 Jan (152M km)",
-        "0.94 cal/cm²/min | Perihelion: 21 March | Aphelion: 23 Sept",
-        "3.20 cal/cm²/min | Perihelion: 21 June | Aphelion: 22 Dec"
+        "21st March",
+        "4th July",
+        "3rd January",
+        "22nd December"
       ],
-      "answer": 0,
+      "answer": 2,
+      "explanation": "Solar constant = 1.94 cal/sq cm/min. Earth is nearest to the Sun on 3 January (Perihelion, 147 million km) and farthest on 4 July (Aphelion, 152 million km).",
+      "hook": "Perihelion = 3 Jan (147M km, nearer) | Aphelion = 4 July (152M km, Away) | 1.94 cal/cm²/min."
+    },
+    {
+      "id": "fpg08_q1_b",
+      "cat": "insolation",
+      "catLabel": "Insolation & Heating Processes",
+      "page": "FPG p. 67",
+      "badge": "Numerical",
+      "text": "What is Earth's average solar constant received at the top of the atmosphere?",
+      "options": [
+        "0.94 cal/cm²/min",
+        "1.94 cal/cm²/min",
+        "2.94 cal/cm²/min",
+        "3.20 cal/cm²/min"
+      ],
+      "answer": 1,
       "explanation": "Solar constant = 1.94 cal/sq cm/min. Earth is nearest to the Sun on 3 January (Perihelion, 147 million km) and farthest on 4 July (Aphelion, 152 million km).",
       "hook": "Perihelion = 3 Jan (147M km, nearer) | Aphelion = 4 July (152M km, Away) | 1.94 cal/cm²/min."
     },
@@ -43,12 +60,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Insolation & Heating Processes",
       "page": "FPG p. 68",
       "badge": "BPSC Trap",
-      "text": "Which regions of the Earth receive the MAXIMUM insolation at the surface, and why does the Equator receive comparatively LESS?",
+      "text": "Which regions of Earth receive the MAXIMUM solar insolation at the surface?",
       "options": [
-        "Subtropical deserts (clear skies); Equator gets less",
-        "Equator gets maximum (overhead Sun); deserts get less",
-        "Polar circles get maximum insolation in June solstice",
-        "Oceans receive more insolation than land at same lat"
+        "Subtropical deserts",
+        "Equatorial rainforests",
+        "Polar circles",
+        "Mid-latitude oceans"
       ],
       "answer": 0,
       "explanation": "Surface insolation ranges from ~320 W/m² in the tropics to ~70 W/m² at the poles. Maximum insolation occurs over subtropical deserts (least cloudiness), not the cloudy Equator. Continents also receive more than oceans at the same latitude.",
@@ -79,12 +96,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "North India's hot dry summer wind \"Loo\" and most diurnal weather variations in middle latitudes are caused primarily by which heat-transfer process?",
       "options": [
-        "Radiation",
-        "Conduction (contact heating)",
         "Convection (vertical air movement, confined to troposphere)",
-        "Advection (horizontal movement of air)"
+        "Conduction (contact heating)",
+        "Advection (horizontal movement of air)",
+        "Radiation"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Advection is horizontal heat transfer by moving air—more important than vertical convection; it causes diurnal weather changes in mid-latitudes and the summer \"Loo\" in northern India.",
       "hook": "Conduction=Contact · Convection=Vertical (Troposphere only) · Advection=Horizontal (Loo!)."
     },
@@ -111,14 +128,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Heat Budget & Albedo",
       "page": "FPG p. 69",
       "badge": "Numerical",
-      "text": "Out of 100 units of incoming insolation at the top of the atmosphere, how many units make up Earth's Albedo (reflected back to space), and how many are absorbed by Earth's surface vs the atmosphere?",
+      "text": "Out of 100 units of incoming solar radiation at the top of the atmosphere, how many units make up Earth's Albedo (reflected back to space)?",
       "options": [
-        "Albedo: 14 units | Surface absorbs: 65 units | Atmosphere absorbs: 21 units",
-        "Albedo: 35 units | Surface absorbs: 51 units | Atmosphere absorbs: 14 units",
-        "Albedo: 51 units | Surface absorbs: 35 units | Atmosphere absorbs: 14 units",
-        "Albedo: 35 units | Surface absorbs: 48 units | Atmosphere absorbs: 17 units"
+        "51 units",
+        "14 units",
+        "35 units",
+        "65 units"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Heat budget (100 units): 35 units reflected back (Albedo: 27 clouds, 2 snow/ice, 6 scattered). Remaining 65 absorbed: 14 by atmosphere + 51 by Earth's surface.",
       "hook": "100 In = 35 Albedo + 14 Atmosphere + 51 Earth Surface (= 65 absorbed)."
     },
@@ -128,14 +145,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Heat Budget & Albedo",
       "page": "FPG p. 69",
       "badge": "Numerical",
-      "text": "Of the 51 units radiated back by Earth's surface as terrestrial radiation, how do they return to space to balance the 65 absorbed units?",
+      "text": "Out of the 51 units of terrestrial radiation emitted by Earth's surface, how many units escape DIRECTLY to space?",
       "options": [
-        "All 65 units remain trapped permanently in air",
-        "34 units go to space; 17 absorbed by atmosphere",
-        "17 units go to space; 34 absorbed by atmosphere",
-        "51 units go to space; 14 absorbed by atmosphere"
+        "14 units",
+        "34 units",
+        "51 units",
+        "17 units"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Earth radiates 51 units: 17 directly to space + 34 absorbed by atmosphere (6 direct + 9 convection/turbulence + 19 latent heat of condensation). Atmosphere radiates 14+34 = 48 units to space; 17+48 = 65!",
       "hook": "51 Out = 17 direct to space + 34 to Atm (6+9+19) → Atm radiates 48 → 17+48=65 balanced!"
     },
@@ -147,12 +164,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Between which latitudes does the Earth–atmosphere system have a SURPLUS net radiation balance (redistributed poleward by winds and ocean currents)?",
       "options": [
-        "Between 60°N and 60°S",
-        "Between 23.5°N and 23.5°S",
+        "Between 40°N and 40°S",
         "Only in the Northern Hemisphere",
-        "Between 40°N and 40°S"
+        "Between 60°N and 60°S",
+        "Between 23.5°N and 23.5°S"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Fig. 8.3 (p. 70) shows a net radiation surplus between 40°N and 40°S and a net deficit near the poles; winds and ocean currents transfer this surplus heat poleward.",
       "hook": "Net radiation surplus = 40°N to 40°S | Deficit = Poleward of 40°."
     },
@@ -164,12 +181,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "In January (Northern Hemisphere winter), how do Isotherms bend over the North Atlantic Ocean versus over the Eurasian continent?",
       "options": [
-        "Bend only across the Southern Hemisphere",
-        "Bend south over North Atlantic, north over Siberia",
+        "Bend north over North Atlantic, south over Siberia",
         "Run strictly straight parallel to latitude lines",
-        "Bend north over North Atlantic, south over Siberia"
+        "Bend only across the Southern Hemisphere",
+        "Bend south over North Atlantic, north over Siberia"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "In January, warm Gulf Stream & North Atlantic Drift push isotherms northward over the North Atlantic, while cold continental interiors push isotherms sharply southward over Europe and Siberia. In the Southern Hemisphere (ocean-dominated), isotherms run nearly parallel to latitudes.",
       "hook": "Jan Isotherms (NH): Bend NORTH over oceans (warm) · Bend SOUTH over continents (cold)."
     },
@@ -179,14 +196,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Isotherms & Inversion",
       "page": "FPG p. 73",
       "badge": "Mapping",
-      "text": "Where on Earth is the HIGHEST annual range of temperature (>60°C between Jan & July) recorded, and where is the LEAST range (~3°C) found?",
+      "text": "Where on Earth is the HIGHEST annual range of temperature (>60°C between January and July) recorded?",
       "options": [
-        "Highest: North Atlantic | Least: Central Asia",
-        "Highest: NE Eurasia | Least: 20°S to 15°N",
-        "Highest: Sahara Desert | Least: Antarctica",
-        "Highest: Amazon Basin | Least: Central Siberia"
+        "Amazon Basin",
+        "North Atlantic Ocean",
+        "Sahara Desert",
+        "North-Eastern Eurasia"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Due to extreme continentality, north-eastern Eurasia (Siberia) records >60°C annual temperature range, while the tropical oceanic belt between 20°S and 15°N has the least range (~3°C).",
       "hook": "Max Annual Temp Range = >60°C (NE Eurasia) | Min = 3°C (20°S–15°N)."
     },
@@ -198,12 +215,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Which set of atmospheric conditions is IDEAL for Surface Temperature Inversion (temperature increasing with altitude)?",
       "options": [
-        "Long winter night, clear skies, and still air",
         "Monsoon afternoon with thunderstorm clouds",
         "Short summer night, cloudy sky, strong winds",
-        "Midday over a subtropical desert"
+        "Midday over a subtropical desert",
+        "Long winter night, clear skies, and still air"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "A long winter night with clear skies and still air lets Earth radiate heat rapidly, making the ground colder than air above—trapping smoke/dust and causing dense morning fog. Over polar areas, inversion is normal year-round.",
       "hook": "Ideal Inversion = Long winter night + Clear sky + Still air (Normal year-round at Poles)."
     },
@@ -215,12 +232,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In hills and mountains, what is \"Air Drainage\", and how does it benefit crops on valley slopes?",
       "options": [
-        "Strong katabatic winds triggering forest wildfires",
         "Rapid upward convection generating summer hail",
         "Warm moist valley air sinking onto mountain peaks",
-        "Dense cold night air draining down into valleys"
+        "Dense cold night air draining down into valleys",
+        "Strong katabatic winds triggering forest wildfires"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Cold dense air flows down mountain slopes like water into valley bottoms (valley inversion), leaving warmer air above and protecting orchards/plants on slopes from frost.",
       "hook": "Air Drainage = Cold dense air sinks into valley bottoms → protects slope plants from frost."
     },
@@ -247,14 +264,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Insolation & Heating Processes",
       "page": "FPG p. 74",
       "badge": "Mapping",
-      "text": "On 21st June (Summer Solstice), where is the Sun directly overhead at noon, and among Thiruvananthapuram, Hyderabad, Nagpur, and Chandigarh, which city has the LONGEST day (NCERT Exercise)?",
+      "text": "On 21st June (Summer Solstice), which of the following Indian cities experiences the LONGEST day (NCERT Exercise)?",
       "options": [
-        "66.5°N | Hyderabad",
-        "Equator (0°) | Thiruvananthapuram",
-        "23.5°S (Tropic of Capricorn) | Nagpur",
-        "23.5°N | Chandigarh"
+        "Hyderabad",
+        "Chandigarh",
+        "Nagpur",
+        "Thiruvananthapuram"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "On 21 June the Sun is overhead at 23.5°N; in the Northern Hemisphere summer, day length increases with latitude—so Chandigarh (northernmost) has the longest day!",
       "hook": "21 June overhead = 23.5°N | Longest summer day in India = highest latitude (Chandigarh)."
     },
@@ -266,12 +283,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "What angle does Earth's axis make with the plane of its orbit around the Sun—a key factor governing latitudinal insolation?",
       "options": [
-        "45°",
         "66.5°",
-        "23.5°",
-        "90°"
+        "90°",
+        "45°",
+        "23.5°"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Watch the classic NCERT trap! Earth's axis is tilted 23.5° from the vertical, which means it makes an angle of 66½° (66.5°) with the plane of its orbit around the Sun.",
       "hook": "Axis angle with ORBITAL PLANE = 66½° (tilt from vertical = 23½°)."
     },
@@ -283,12 +300,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why do higher latitudes receive less solar energy per unit area from slant sun rays than lower latitudes receiving vertical rays?",
       "options": [
-        "Spread over larger area & thicker air path",
         "Slant sun rays possess longer wavelengths",
+        "Slant rays travel slower than vertical rays",
         "Atmospheric gases are absent at the equator",
-        "Slant rays travel slower than vertical rays"
+        "Spread over larger area & thicker air path"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Slant rays cover a wider surface area (diluting net energy per unit area) and travel through a thicker atmospheric path, losing more energy to absorption, scattering, and diffusion.",
       "hook": "Slant rays = Larger area + Thicker atmospheric path → lower insolation."
     },
@@ -298,14 +315,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Isotherms & Inversion",
       "page": "FPG p. 71",
       "badge": "Mapping",
-      "text": "In the Southern Hemisphere during January, which latitudes do the 20°C, 10°C, and 0°C isotherms run roughly parallel to?",
+      "text": "During January in the Southern Hemisphere, along which latitude does the 10°C isotherm run roughly parallel?",
       "options": [
-        "20°C along 60°S · 10°C along 45°S · 0°C along 35°S",
-        "20°C along 10°S · 10°C along 20°S · 0°C along 30°S",
-        "20°C along 35°S · 10°C along 45°S · 0°C along 60°S",
-        "They bend sharply over South America like Siberia"
+        "60°S",
+        "35°S",
+        "20°S",
+        "45°S"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Because the Southern Hemisphere is ocean-dominated, isotherms run almost parallel to latitudes: 20°C at 35°S, 10°C at 45°S, and 0°C at 60°S.",
       "hook": "SH Jan Isotherms (parallel to lat): 20°C→35°S · 10°C→45°S · 0°C→60°S."
     },
@@ -317,12 +334,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "In January, along 60°E longitude, NCERT highlights that the mean temperature is −20°C at BOTH 80°N and 50°N, and continental interior temperatures in Eurasia plunge to:",
       "options": [
-        "+10°C to +15°C",
-        "0°C to −5°C",
         "−80°C uniformly",
-        "−18°C to −48°C"
+        "−18°C to −48°C",
+        "0°C to −5°C",
+        "+10°C to +15°C"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "In January, equatorial oceans average >27°C, tropics >24°C, mid-latitudes 2°C to 0°C, and Eurasian continental interior −18°C to −48°C.",
       "hook": "Jan Eurasian interior = −18°C to −48°C | July 30°C+ = Subtropical Asia along 30°N."
     },
@@ -334,12 +351,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "What is \"Specific Heat\" as defined in the NCERT Ch. 8 box, and why does it make coastal areas more equable than continental interiors?",
       "options": [
-        "Temperature gap between warmest and coldest months",
+        "Energy required to freeze 1 kg of pure water",
         "Heat radiated back by low clouds during night",
-        "Energy to raise 1 g of a substance by 1°C",
-        "Energy required to freeze 1 kg of pure water"
+        "Temperature gap between warmest and coldest months",
+        "Energy to raise 1 g of a substance by 1°C"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Specific heat = energy needed to raise 1 g of a substance by 1°C. Water heats and cools much more slowly than land, moderating coastal temperatures via sea/land breezes.",
       "hook": "Specific Heat = Energy to raise 1 g by 1°C (Water > Land → equable coasts)."
     },
@@ -351,12 +368,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Although Earth receives slightly MORE solar insolation at Perihelion (3 Jan) than at Aphelion (4 July), why does this NOT cause noticeable daily weather changes?",
       "options": [
-        "Thick clouds block all incoming sunlight in January",
-        "Land–sea contrast & circulation mask its small effect",
+        "Earth's axial rotation slows down at perihelion",
         "World oceans absorb almost no heat during January",
-        "Earth's axial rotation slows down at perihelion"
+        "Land–sea contrast & circulation mask its small effect",
+        "Thick clouds block all incoming sunlight in January"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "NCERT p. 67 explains that the slight solar output variation between 3 Jan (147M km) and 4 July (152M km) is masked by land–sea distribution and atmospheric circulation.",
       "hook": "Perihelion (3 Jan) slightly more insolation, but masked by land–sea & circulation."
     }

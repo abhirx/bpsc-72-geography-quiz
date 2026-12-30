@@ -28,12 +28,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Arrange the following Himalayan left-bank rivers joining the Ganga downstream of Prayagraj from WEST to EAST:",
       "options": [
-        "Ghaghara → Gandak → Gomati → Kosi",
-        "Gomati → Ghaghara → Gandak → Kosi",
         "Ghaghara → Gomati → Gandak → Kosi",
-        "Gomati → Gandak → Ghaghara → Kosi"
+        "Gomati → Gandak → Ghaghara → Kosi",
+        "Gomati → Ghaghara → Gandak → Kosi",
+        "Ghaghara → Gandak → Gomati → Kosi"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "UPSC 2024 PYQ! Moving West→East downstream of Prayagraj: Gomati (joins near Ghazipur) → Ghaghara (Chhapra) → Gandak (Sonpur) → Kosi (Kursela/Katihar).",
       "hook": "Ganga Left-Bank W→E: Ramganga → Gomati → Ghaghara → Gandak → Kosi → Mahananda."
     },
@@ -47,10 +47,10 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Garo Hills → Kamet → Nanda Devi → K2",
         "Nanda Devi → Garo Hills → K2 → Kamet",
-        "K2 → Kamet → Nanda Devi → Garo Hills",
-        "Garo Hills → Nanda Devi → Kamet → K2"
+        "Garo Hills → Nanda Devi → Kamet → K2",
+        "K2 → Kamet → Nanda Devi → Garo Hills"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "BPSC 70th (2024) PYQ! Moving East→West: Garo Hills (Meghalaya, ~90°E) → Nanda Devi (Uttarakhand, ~80°E) → Kamet (Uttarakhand, ~79.5°E) → K2 (Karakoram, ~76.5°E).",
       "hook": "E→W Order: Garo Hills → Nanda Devi → Kamet → K2."
     },
@@ -62,12 +62,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Arrange the following major Himalayan mountain passes from WEST to EAST:",
       "options": [
-        "Shipki La → Zoji La → Nathu La → Lipulekh → Bomdi La",
-        "Zoji La → Shipki La → Lipulekh → Nathu La → Bomdi La",
         "Zoji La → Lipulekh → Shipki La → Bomdi La → Nathu La",
-        "Nathu La → Bomdi La → Lipulekh → Shipki La → Zoji La"
+        "Nathu La → Bomdi La → Lipulekh → Shipki La → Zoji La",
+        "Shipki La → Zoji La → Nathu La → Lipulekh → Bomdi La",
+        "Zoji La → Shipki La → Lipulekh → Nathu La → Bomdi La"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "W→E: Zoji La (Ladakh) → Shipki La (Himachal Pradesh) → Lipulekh (Uttarakhand) → Nathu La (Sikkim) → Bomdi La (Arunachal Pradesh).",
       "hook": "Passes W→E: Zoji La (LA) → Shipki La (HP) → Lipulekh (UK) → Nathu La (SK) → Bomdi La (AR)."
     },
@@ -130,12 +130,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Arrange the following trans-Himalayan and Himalayan ranges from NORTH to SOUTH:",
       "options": [
-        "Ladakh → Karakoram → Pir Panjal → Zaskar → Shiwalik",
-        "Zaskar → Ladakh → Karakoram → Pir Panjal → Shiwalik",
+        "Karakoram → Ladakh → Zaskar → Pir Panjal → Shiwalik",
         "Karakoram → Zaskar → Ladakh → Shiwalik → Pir Panjal",
-        "Karakoram → Ladakh → Zaskar → Pir Panjal → Shiwalik"
+        "Ladakh → Karakoram → Pir Panjal → Zaskar → Shiwalik",
+        "Zaskar → Ladakh → Karakoram → Pir Panjal → Shiwalik"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Classic N→S ladder: Karakoram → Ladakh → Zaskar → Great Himalayas → Pir Panjal (Lesser) → Shiwalik (Outer). Mnemonic: \"KLZ-GPS\".",
       "hook": "N→S Himalayas: K-L-Z-G-P-S (Karakoram, Ladakh, Zaskar, Great, Pir Panjal, Shiwalik)."
     },
@@ -147,12 +147,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Arrange the following Eastern Ghats hill ranges from NORTH to SOUTH:",
       "options": [
+        "Mahendragiri → Nallamala → Veliconda → Palkonda → Javadi",
         "Nallamala → Mahendragiri → Veliconda → Javadi → Palkonda",
-        "Javadi → Palkonda → Veliconda → Nallamala → Mahendragiri",
         "Veliconda → Nallamala → Mahendragiri → Palkonda → Javadi",
-        "Mahendragiri → Nallamala → Veliconda → Palkonda → Javadi"
+        "Javadi → Palkonda → Veliconda → Nallamala → Mahendragiri"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "N→S in Eastern Ghats: Mahendragiri (Odisha) → Nallamala → Veliconda → Palkonda (Andhra) → Javadi (Tamil Nadu).",
       "hook": "Eastern Ghats N→S: Mahendragiri → Nallamala → Veliconda → Palkonda → Javadi."
     },
@@ -164,12 +164,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "What is \"Loktak\" (famous for floating phumdis and Keibul Lamjao National Park in Manipur)?",
       "options": [
-        "High-altitude glacial lake in Ladakh",
         "Inland saline playa in Rajasthan",
+        "Largest freshwater lake in NE India",
         "Brackish coastal lagoon in Odisha",
-        "Largest freshwater lake in NE India"
+        "High-altitude glacial lake in Ladakh"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "BPSC 71st (2025) PYQ! Loktak Lake (Manipur) is the largest freshwater lake in NE India, famous for floating phumdis and Keibul Lamjao (world's only floating National Park, home to Sangai deer).",
       "hook": "Loktak (Manipur) = Largest freshwater lake in NE India · Floating Keibul Lamjao NP (Sangai)."
     },
@@ -182,11 +182,11 @@ window.BPSC_CHAPTERS.push({
       "text": "Which of the following statements about Wular Lake, Kolleru Lake, and Kanwar Lake (Kabar Taal) is INCORRECT?",
       "options": [
         "Jhelum River passes through Wular Lake (largest freshwater lake in India)",
-        "Krishna River directly feeds Kolleru Lake",
+        "Meandering of the Burhi Gandak River formed Kanwar Lake (Bihar)",
         "Pulicat Lake is a brackish lagoon on the Andhra–Tamil Nadu border",
-        "Meandering of the Burhi Gandak River formed Kanwar Lake (Bihar)"
+        "Krishna River directly feeds Kolleru Lake"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "UPSC 2023 PYQ! Kolleru Lake (Andhra Pradesh) lies BETWEEN the Godavari and Krishna deltas—it is NOT directly fed by the Krishna River (fed by seasonal streams Budameru & Tammileru). Note: Kanwar Lake (Begusarai, Bihar) is an oxbow lake of Burhi Gandak.",
       "hook": "Kolleru = between Godavari & Krishna deltas (NOT directly fed by Krishna!)."
     },
@@ -196,14 +196,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Lakes & Waterfalls",
       "page": "India Atlas",
       "badge": "Mapping",
-      "text": "Match these three major brackish/saline lakes of India with their exact states:\nChilika · Pulicat · Sambhar",
+      "text": "On the border of which two Indian states is the brackish-water lagoon 'Pulicat Lake' situated?",
       "options": [
-        "Chilika (Odisha) · Pulicat (AP–TN border) · Sambhar (Rajasthan)",
-        "Chilika (West Bengal) · Pulicat (Kerala) · Sambhar (Gujarat)",
-        "Chilika (AP) · Pulicat (Odisha) · Sambhar (MP)",
-        "Chilika (Odisha) · Pulicat (Karnataka) · Sambhar (Haryana)"
+        "Kerala and Tamil Nadu",
+        "Odisha and West Bengal",
+        "Andhra Pradesh and Tamil Nadu",
+        "Karnataka and Goa"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Chilika (Odisha, largest brackish lagoon & India's 1st Ramsar site 1981), Pulicat (AP–TN border, enclosing Sriharikota barrier island), Sambhar (Rajasthan, India's largest inland salt lake).",
       "hook": "Chilika (OD, 1st Ramsar) · Pulicat (AP–TN, Sriharikota) · Sambhar (RJ, largest inland salt)."
     },
@@ -215,12 +215,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which lake in Maharashtra is a meteor-impact crater lake (a notified National Geo-heritage Monument in Buldhana district)?",
       "options": [
-        "Lonar Lake",
-        "Dal Lake",
         "Ashtamudi Lake",
-        "Vembanad Lake"
+        "Vembanad Lake",
+        "Lonar Lake",
+        "Dal Lake"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Lonar Lake (Buldhana, Maharashtra) is a saline, alkaline crater lake formed by a meteor impact on Deccan basalt.",
       "hook": "Lonar Lake (Maharashtra) = Meteor-impact crater lake on Deccan basalt."
     },
@@ -233,28 +233,45 @@ window.BPSC_CHAPTERS.push({
       "text": "Which is India's LONGEST lake, located in Kerala (part of the Malabar Kayals/backwaters and a Ramsar site)?",
       "options": [
         "Chilika Lake",
-        "Vembanad Lake",
         "Wular Lake",
-        "Loktak Lake"
+        "Loktak Lake",
+        "Vembanad Lake"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Vembanad Lake (Kerala) is the longest lake in India (hosting Punnamada Kayal & the Nehru Trophy Vallamkali boat race).",
       "hook": "Longest lake in India = Vembanad Lake (Kerala Kayals)."
     },
     {
-      "id": "pyq22_q14",
+      "id": "pyq22_q14_a",
       "cat": "lakes_falls",
       "catLabel": "Lakes & Waterfalls",
       "page": "India Atlas",
       "badge": "Mapping",
-      "text": "Match these famous Indian waterfalls with their exact rivers:\nJog (Gersoppa) · Shivasamudram · Hundru · Dhuandhar",
+      "text": "On which river in Karnataka is the famous Jog (Gersoppa) Waterfall located?",
       "options": [
-        "Jog: Netravati | Shivasamudram: Krishna | Hundru: Damodar | Dhuandhar: Tapi",
-        "Jog: Kaveri | Shivasamudram: Sharavathi | Hundru: Son | Dhuandhar: Chambal",
-        "Jog: Sharavathi | Shivasamudram: Kaveri | Hundru: Subarnarekha | Dhuandhar: Narmada",
-        "Jog: Tungabhadra | Shivasamudram: Godavari | Hundru: Mahanadi | Dhuandhar: Narmada"
+        "Kaveri",
+        "Sharavathi",
+        "Netravati",
+        "Tungabhadra"
       ],
-      "answer": 2,
+      "answer": 1,
+      "explanation": "Jog/Gersoppa = Sharavathi (KA); Shivasamudram = Kaveri (KA); Hundru = Subarnarekha (Ranchi, JH); Dhuandhar = Narmada (Jabalpur, MP).",
+      "hook": "Jog=Sharavathi · Shivasamudram=Kaveri · Hundru=Subarnarekha · Dhuandhar=Narmada."
+    },
+    {
+      "id": "pyq22_q14_b",
+      "cat": "lakes_falls",
+      "catLabel": "Lakes & Waterfalls",
+      "page": "India Atlas",
+      "badge": "Mapping",
+      "text": "On which river in Jharkhand is the Hundru Waterfall located?",
+      "options": [
+        "Subarnarekha",
+        "Mahanadi",
+        "Son",
+        "Damodar"
+      ],
+      "answer": 0,
       "explanation": "Jog/Gersoppa = Sharavathi (KA); Shivasamudram = Kaveri (KA); Hundru = Subarnarekha (Ranchi, JH); Dhuandhar = Narmada (Jabalpur, MP).",
       "hook": "Jog=Sharavathi · Shivasamudram=Kaveri · Hundru=Subarnarekha · Dhuandhar=Narmada."
     },
@@ -267,11 +284,11 @@ window.BPSC_CHAPTERS.push({
       "text": "Which river—flowing along the border of Bihar and Uttar Pradesh—originates in the Kaimur hills (Rohtas district, Bihar)?",
       "options": [
         "Bagmati River",
-        "Kosi River",
         "Karmanasa River",
-        "Gandak River"
+        "Gandak River",
+        "Kosi River"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "BPSC 71st (2025) PYQ! Karmanasa rises in the Kaimur hills (Rohtas district, Bihar) and forms part of the Bihar–UP boundary before joining the Ganga at Chausa.",
       "hook": "Karmanasa = Kaimur hills (Rohtas) → joins Ganga at Chausa (Bihar–UP border)."
     },
@@ -283,12 +300,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which soil type covers the LARGEST share of India's geographical area (~40%), is rich in potash, and is generally poor in phosphorus and nitrogen?",
       "options": [
-        "Laterite Soil",
         "Alluvial Soil",
         "Red and Yellow Soil",
-        "Black (Regur) Soil"
+        "Black (Regur) Soil",
+        "Laterite Soil"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Alluvial soil (~40% of India, Northern Plains & deltas) is generally rich in potash and poor in phosphorus/nitrogen; older = Bhangar (kankar nodules), newer = Khadar (more fertile).",
       "hook": "Alluvial (~40%, largest) = Rich in Potash, poor in P & N."
     },
@@ -300,12 +317,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Why is Black Cotton Soil (Regur) of the Deccan Plateau called \"self-ploughing\" soil?",
       "options": [
-        "Clay swells when wet and cracks deeply when dry",
-        "Seasonal river floods plough the topsoil yearly",
         "Dense earthworm colonies turn the soil naturally",
-        "High coarse sand content keeps it loose and airy"
+        "High coarse sand content keeps it loose and airy",
+        "Seasonal river floods plough the topsoil yearly",
+        "Clay swells when wet and cracks deeply when dry"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Regur/Black soil (derived from Deccan basalt) swells when wet and cracks deeply when dry—aerating itself (\"self-ploughing\") and retaining moisture long for cotton.",
       "hook": "Black/Regur = Self-ploughing (swells wet, cracks dry) · Best for cotton."
     },
@@ -315,14 +332,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Indian Soils & Minerals",
       "page": "ICAR / NCERT",
       "badge": "Conceptual",
-      "text": "Laterite soil (from Latin \"later\" = brick) develops under which climatic conditions, and which crops thrive on it in Kerala, Karnataka, and Tamil Nadu?",
+      "text": "Which climatic process produces Laterite soil (ideal for cashew nuts, tea, and coffee in South India)?",
       "options": [
-        "Polar tundra climate | Saffron & Apple",
-        "Hot wet leaching climate | Tea, Coffee & Cashew",
-        "Arid desert climate | Wheat & Mustard",
-        "Dry alluvial plains | Jute & Paddy"
+        "Aeolian wind deposition in deserts",
+        "Polar frost wedging",
+        "Intense leaching under high heat and rain",
+        "Alluvial silt deposition on floodplains"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Intense leaching in high-temp, heavy-rain areas washes away lime & silica, leaving iron/aluminium-rich Laterite (poor in organic matter, N, P, Ca). Ideal for cashew nuts (red laterite), tea & coffee.",
       "hook": "Laterite = High temp + heavy rain leaching → Brick-like · Cashew, Tea, Coffee."
     },
@@ -332,12 +349,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Indian Soils & Minerals",
       "page": "ICAR / NCERT",
       "badge": "Conceptual",
-      "text": "What gives Red Soil its characteristic reddish colour, and why does it turn YELLOW?",
+      "text": "What gives Red Soil its characteristic reddish colour across crystalline and metamorphic rocks of Peninsular India?",
       "options": [
-        "High organic humus | turns yellow in winter",
-        "Basaltic volcanic ash | turns yellow in summer",
-        "Limestone nodules | turns yellow with coarse sand",
-        "Iron diffusion in rocks | turns yellow when hydrated"
+        "High organic humus",
+        "Basaltic volcanic ash",
+        "Calcium carbonate nodules",
+        "Wide diffusion of iron"
       ],
       "answer": 3,
       "explanation": "Red soil develops on crystalline igneous/metamorphic rocks (low rainfall E & S Deccan); iron diffusion gives the red colour, turning yellow when hydrated.",
@@ -352,11 +369,11 @@ window.BPSC_CHAPTERS.push({
       "text": "Which of the following are ALL ores of IRON (as tested in BPSC 70th 2024 PYQ)?",
       "options": [
         "Galena, Sphalerite, Cinnabar, Argentite",
-        "Bauxite, Cryolite, Corundum, Diaspore",
+        "Haematite, Magnetite, Limonite, Siderite",
         "Pitchblende, Monazite, Thorianite, Carnotite",
-        "Haematite, Magnetite, Limonite, Siderite"
+        "Bauxite, Cryolite, Corundum, Diaspore"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Iron ores: Magnetite (Fe3O4, best magnetic, ~72% Fe), Haematite (Fe2O3, most widely used industrial ore), Limonite, Siderite. (Bauxite = Aluminium; Galena = Lead; Cinnabar = Mercury.)",
       "hook": "Iron ores = Magnetite · Haematite · Limonite · Siderite."
     },
@@ -366,14 +383,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Indian Soils & Minerals",
       "page": "India Geo",
       "badge": "Mapping",
-      "text": "Which rock system holds ~98% of India's coal reserves, and which state hosts the Jaduguda uranium mine?",
+      "text": "Which geological rock system holds approximately 98% of India's coal reserves?",
       "options": [
-        "Cuddapah system | Bihar",
-        "Dharwar system | Rajasthan",
-        "Gondwana system | Jharkhand",
-        "Vindhyan system | Odisha"
+        "Cuddapah system",
+        "Vindhyan system",
+        "Dharwar system",
+        "Gondwana system"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Gondwana rocks (Damodar, Son, Mahanadi, Godavari valleys) hold ~98% of India's coal. Jaduguda (Singhbhum, Jharkhand) is India's oldest/famous uranium mine.",
       "hook": "98% Indian coal = Gondwana | Jaduguda uranium = Jharkhand (Singhbhum)."
     },
@@ -419,12 +436,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "According to the Indus Waters Treaty (1960), which THREE eastern rivers are allocated to India (BPSC 71st 2025 PYQ)?",
       "options": [
-        "Chenab, Beas, and Satluj",
         "Ravi, Beas, and Satluj",
         "Indus, Jhelum, and Chenab",
+        "Chenab, Beas, and Satluj",
         "Indus, Ravi, and Beas"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "BPSC 71st (2025) PYQ! Under IWT 1960: Eastern rivers (Ravi, Beas, Satluj) → India; Western rivers (Indus, Jhelum, Chenab) → Pakistan (with limited non-consumptive/hydro use rights for India).",
       "hook": "IWT 1960: Eastern (India) = Ravi, Beas, Satluj | Western (Pak) = Indus, Jhelum, Chenab."
     }

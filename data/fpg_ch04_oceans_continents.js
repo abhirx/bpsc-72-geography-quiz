@@ -49,12 +49,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "In Wegener's Continental Drift Theory, around 200 million years ago, the supercontinent Pangaea first split into which two large landmasses?",
       "options": [
-        "Angaraland (South) and Gondwana (North)",
-        "Eurasia (North) and Lemuria (South)",
         "Panthalassa (North) and Tethys (South)",
-        "Laurasia (North) and Gondwanaland (South)"
+        "Angaraland (South) and Gondwana (North)",
+        "Laurasia (North) and Gondwanaland (South)",
+        "Eurasia (North) and Lemuria (South)"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Pangaea (\"all earth\"), surrounded by mega-ocean Panthalassa (\"all water\"), began splitting ~200 Ma into Laurasia (northern) and Gondwanaland (southern).",
       "hook": "Pangaea (200 Ma) → Laurasia (N) + Gondwanaland (S); Mega-ocean = Panthalassa."
     },
@@ -67,11 +67,11 @@ window.BPSC_CHAPTERS.push({
       "text": "In 1964, Bullard produced a computer-generated jig-saw-fit map of the Atlantic margins. At which depth contour was the match tried?",
       "options": [
         "4,000-metre abyssal plain",
+        "Present shoreline (0 m)",
         "200-metre continental shelf",
-        "1,000-fathom line",
-        "Present shoreline (0 m)"
+        "1,000-fathom line"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Bullard (1964) achieved a near-perfect fit of the Atlantic margins using a computer programme at the 1,000-fathom line instead of the present shoreline.",
       "hook": "Bullard's 1964 Atlantic Jig-Saw Fit = 1,000-fathom line."
     },
@@ -81,14 +81,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Continental Drift & Evidences",
       "page": "FPG p. 28",
       "badge": "Mapping",
-      "text": "Which of the following pairs of locations is cited by NCERT as evidence for Continental Drift via (i) Gold placer deposits and (ii) Mesosaurus reptile fossils?",
+      "text": "Rich placer deposits of gold along the Ghana coast—despite having no source rock there—are cited as Continental Drift evidence linked to gold-bearing veins in:",
       "options": [
-        "Gold: India & Australia | Mesosaurus: Madagascar & India",
-        "Gold: S. Africa & Antarctica | Mesosaurus: Brazil & Falklands",
-        "Gold: Ghana & Brazil | Mesosaurus: S. Africa & Brazil",
-        "Gold: Peru & Ghana | Mesosaurus: India & Australia"
+        "Brazil",
+        "Madagascar",
+        "Australia",
+        "South Africa"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Rich gold placer deposits on the Ghana coast have their source veins in Brazil. Skeletons of Mesosaurus (shallow brackish-water reptile) occur ONLY in Southern Cape (S. Africa) and Iraver formations (Brazil), now 4,800 km apart.",
       "hook": "Gold = Ghana↔Brazil | Mesosaurus = S. Cape (SA)↔Iraver (Brazil) | Lemurs = India-Madagascar-Africa."
     },
@@ -98,12 +98,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Continental Drift & Evidences",
       "page": "FPG p. 28",
       "badge": "Core Fact",
-      "text": "What is \"Tillite\", and in how many Southern Hemisphere landmasses are counterparts of India's Gondwana tillite system found?",
+      "text": "What type of rock is 'Tillite', whose Gondwana counterparts are found across six Southern Hemisphere landmasses?",
       "options": [
-        "Metamorphic trench rock | 3 landmasses",
-        "Glacial sedimentary rock | 6 landmasses",
-        "Volcanic basalt rock | 4 landmasses",
-        "Marine limestone rock | 5 landmasses"
+        "Metamorphic rock",
+        "Glacial sedimentary rock",
+        "Volcanic basalt rock",
+        "Marine limestone rock"
       ],
       "answer": 1,
       "explanation": "Tillite is sedimentary rock formed out of glacial deposits. India's Gondwana succession has counterparts in 6 Southern Hemisphere landmasses: India, Africa, Falkland Island, Madagascar, Antarctica, and Australia.",
@@ -115,14 +115,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Continental Drift & Evidences",
       "page": "FPG p. 28",
       "badge": "BPSC Trap",
-      "text": "Which two forces did Wegener suggest for continental drifting, and what does \"pole-fleeing force\" relate to?",
+      "text": "According to Alfred Wegener, which factor produces the 'pole-fleeing force' driving continental drift?",
       "options": [
-        "Solar wind & Tides | Ocean currents",
-        "Gravity & Magnetism | Axial tilt of Earth",
-        "Convection & Slab pull | Earth's revolution",
-        "Pole-fleeing & Tidal force | Earth's rotation"
+        "Rotation of Earth",
+        "Revolution of Earth",
+        "Axial tilt of Earth",
+        "Ocean currents"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Wegener proposed pole-fleeing force (due to Earth's rotation and equatorial bulge) and tidal force (Moon/Sun attraction)—both later judged inadequate by scholars.",
       "hook": "Wegener's forces = Pole-fleeing (Earth's ROTATION) + Tidal force."
     },
@@ -134,12 +134,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Who proposed the Convectional Current Theory in the mantle during the 1930s, explaining mantle currents driven by radioactive thermal differences?",
       "options": [
-        "Harry Hess",
         "Alfred Wegener",
-        "Morgan",
-        "Arthur Holmes"
+        "Harry Hess",
+        "Arthur Holmes",
+        "Morgan"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Arthur Holmes (1930s) proposed convection currents operating throughout the mantle due to radioactive elements causing thermal differences, later inspiring Harry Hess.",
       "hook": "Mantle Convection Currents (1930s) = Arthur Holmes."
     },
@@ -151,10 +151,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "Which key discovery from ocean-floor mapping led Harry Hess (1961) to propose Sea Floor Spreading?",
       "options": [
-        "Oceanic rocks are <200 Ma and age away from ridges",
-        "Mid-ocean ridges have deep foci; trenches have shallow foci",
+        "Oceanic rocks are under 200 Ma and age away from ridges",
+        "Mid-ocean ridges have deep-seated earthquake foci",
         "Oceanic crust rocks are older than 3,200 million years",
-        "Oceanic sediment columns exceed continental thickness"
+        "Oceanic sediment layers exceed continental thickness"
       ],
       "answer": 0,
       "explanation": "Oceanic crust is nowhere older than 200 Ma (continents reach 3,200 Ma), rocks equidistant from ridge crests match in age/magnetism, ridge quakes are shallow while trench quakes are deep-seated, and crust is consumed at trenches.",
@@ -166,14 +166,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Holmes & Sea Floor Spreading",
       "page": "FPG p. 29",
       "badge": "Conceptual",
-      "text": "Compare earthquake foci depth along Mid-Oceanic Ridges versus the Alpine-Himalayan belt and Pacific Rim:",
+      "text": "Along Mid-Oceanic Ridges, at what depth do earthquake foci generally occur?",
       "options": [
-        "Mid-ocean ridges: deep | Alpine-Pacific Rim: deep",
-        "Mid-ocean ridges: shallow | Alpine-Pacific Rim: deep",
-        "Mid-ocean ridges: deep | Alpine-Pacific Rim: shallow",
-        "Mid-ocean ridges: shallow | Alpine-Pacific Rim: shallow"
+        "Deep-seated depths",
+        "Intermediate depths only",
+        "Core-mantle depths",
+        "Shallow depths"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Mid-oceanic ridge earthquakes occur at shallow depths, whereas earthquakes along the Alpine-Himalayan belt and the Pacific Rim (\"Ring of Fire\") are deep-seated.",
       "hook": "Mid-Ocean Ridge quakes = SHALLOW | Trenches & Alpine-Himalayan = DEEP."
     },
@@ -185,12 +185,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "In 1967, which trio of scientists independently synthesised the theory of Plate Tectonics?",
       "options": [
-        "Hess, Ortelius, and Pellegrini",
         "Kant, Laplace, and Hubble",
         "McKenzie, Parker, and Morgan",
-        "Wegener, Holmes, and Bullard"
+        "Wegener, Holmes, and Bullard",
+        "Hess, Ortelius, and Pellegrini"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "In 1967, McKenzie and Parker, and independently Morgan, synthesised available ideas into the theory of Plate Tectonics.",
       "hook": "Plate Tectonics (1967) = McKenzie, Parker & Morgan."
     },
@@ -202,12 +202,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which of the following is NOT one of the seven MAJOR tectonic plates listed in NCERT (Exercise Trap)?",
       "options": [
-        "India-Australia-New Zealand plate",
         "Antarctica and surrounding oceanic plate",
         "Nazca plate",
-        "Pacific plate"
+        "Pacific plate",
+        "India-Australia-New Zealand plate"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "The 7 major plates are Antarctica, North American, South American, Pacific, India-Australia-New Zealand, Africa, and Eurasia. Nazca (between S. America & Pacific) is a minor plate.",
       "hook": "7 Major Plates vs Minor Plates (Cocos, Nazca, Arabian, Philippine, Caroline, Fuji)."
     },
@@ -217,14 +217,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Plate Tectonics & Boundaries",
       "page": "FPG p. 32",
       "badge": "Mapping",
-      "text": "Match these minor tectonic plates to their exact ocean/continent locations:\n1. Cocos plate\n2. Nazca plate\n3. Caroline plate\n4. Fuji plate",
+      "text": "Between which two regions does the minor tectonic 'Cocos Plate' lie?",
       "options": [
-        "1: S. America–Pacific | 2: C. America–Pacific | 3: NE Australia | 4: Arabian Sea",
-        "1: N. America–Atlantic | 2: Africa–Indian | 3: S. New Zealand | 4: Caribbean",
-        "1: C. America–Pacific | 2: S. America–Pacific | 3: N. of New Guinea | 4: NE Australia",
-        "1: C. America–Atlantic | 2: S. America–Atlantic | 3: N. of Japan | 4: W. of Chile"
+        "Philippine and Indian Plate",
+        "North America and Atlantic Plate",
+        "South America and Pacific Plate",
+        "Central America and Pacific Plate"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Cocos = between Central America & Pacific; Nazca = between South America & Pacific; Caroline = between Philippine & Indian plate (north of New Guinea); Fuji = north-east of Australia.",
       "hook": "Cocos=Central Am | Nazca=S. Am | Caroline=N. of New Guinea | Fuji=NE Australia."
     },
@@ -236,12 +236,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "At which type of plate boundary is crust neither created nor destroyed, with plates sliding horizontally past each other?",
       "options": [
-        "Convergent boundary (subduction zone)",
-        "Transform boundary (transform fault)",
         "Continent-continent collision zone",
-        "Divergent boundary (spreading site)"
+        "Divergent boundary (spreading site)",
+        "Transform boundary (transform fault)",
+        "Convergent boundary (subduction zone)"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Divergent = new crust generated (e.g., Mid-Atlantic Ridge); Convergent = crust destroyed at subduction zone; Transform = crust neither produced nor destroyed (generally perpendicular to mid-ocean ridges).",
       "hook": "Divergent = Created | Convergent = Destroyed | Transform = Neither (slide past)."
     },
@@ -251,14 +251,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Plate Tectonics & Boundaries",
       "page": "FPG p. 33",
       "badge": "Numerical",
-      "text": "Which ridge has the SLOWEST rate of plate movement, and which has the FASTEST rate according to NCERT?",
+      "text": "According to NCERT, which oceanic ridge has the SLOWEST rate of tectonic plate movement (<2.5 cm/yr)?",
       "options": [
-        "Slowest: Java Trench (<5 cm/yr) | Fastest: Mid-Atlantic (>12 cm/yr)",
-        "Slowest: East Pacific Rise (<2.5 cm/yr) | Fastest: Arctic Ridge (>15 cm/yr)",
-        "Slowest: Mid-Atlantic Ridge (<1 cm/yr) | Fastest: Indian Ridge (>20 cm/yr)",
-        "Slowest: Arctic Ridge (<2.5 cm/yr) | Fastest: East Pacific Rise (>15 cm/yr)"
+        "Mid-Atlantic Ridge",
+        "East Pacific Rise",
+        "Arctic Ridge",
+        "Java Trench"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Using magnetic strips parallel to ridges: Arctic Ridge is slowest (<2.5 cm/yr), while East Pacific Rise near Easter Island (~3,400 km west of Chile) is fastest (>15 cm/yr).",
       "hook": "Slowest = Arctic Ridge (<2.5 cm/yr) | Fastest = East Pacific Rise (>15 cm/yr)."
     },
@@ -270,12 +270,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Trace the boundaries of the Indian Plate as described in NCERT p. 34: which feature forms its WESTERN margin?",
       "options": [
-        "Kirthar Mts, Makrana coast, Red Sea & Chagos",
         "Oceanic ridge extending south of New Zealand",
+        "Rakinyoma Mountains of Myanmar & Java Trench",
         "Subduction zone running along the Himalayas",
-        "Rakinyoma Mountains of Myanmar & Java Trench"
+        "Kirthar Mts, Makrana coast, Red Sea & Chagos"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Indian Plate margins: North = Himalayan continent–continent convergence; East = Rakinyoma Mts (Myanmar) → Java Trench → SW Pacific ridge; West = Kirthar Mts (Pakistan) → Makrana coast → Red Sea rift → Chagos Archipelago; South = W–E divergent ridge with Antarctic plate.",
       "hook": "Indian Plate: N=Himalayas · E=Rakinyoma/Java · W=Kirthar/Makrana/Red Sea/Chagos · S=Antarctic ridge."
     },
@@ -287,12 +287,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "Which timeline accurately tracks the northward drift of the Indian Plate in NCERT Ch. 4?",
       "options": [
-        "225 Ma: Asia collision → 140 Ma: Deccan Traps → 40 Ma: Pangaea split",
-        "140 Ma: Equator → 60 Ma: 50°S latitude → 40 Ma: Deccan Traps",
+        "200 Ma: 50°N → 100 Ma: Deccan Traps → 10 Ma: Tethys Sea formed",
         "140 Ma: 50°S → 60 Ma: Deccan Traps → 40–50 Ma: Asia collision",
-        "200 Ma: 50°N → 100 Ma: Deccan Traps → 10 Ma: Tethys Sea formed"
+        "225 Ma: Asia collision → 140 Ma: Deccan Traps → 40 Ma: Pangaea split",
+        "140 Ma: Equator → 60 Ma: 50°S latitude → 40 Ma: Deccan Traps"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Tethys Sea separated India from Asia till ~225 Ma; India began moving north ~200 Ma; at 140 Ma it was at 50°S; at ~60 Ma (near the Equator) Deccan Traps erupted; at 40–50 Ma India collided with Eurasia uplifting the Himalayas.",
       "hook": "India Drift: 200 Ma start → 140 Ma (50°S) → 60 Ma Deccan Traps (Equator) → 40–50 Ma Himalayas."
     }

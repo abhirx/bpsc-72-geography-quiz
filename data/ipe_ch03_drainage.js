@@ -28,12 +28,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "When rivers originate from a central hill and flow outward in all directions—such as streams from the Amarkantak range—the drainage pattern is called:",
       "options": [
-        "Dendritic",
-        "Trellis",
         "Centripetal",
-        "Radial"
+        "Dendritic",
+        "Radial",
+        "Trellis"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Radial drainage flows outward from a central hill (e.g., Amarkantak). Dendritic is tree-like (Northern Plains); Trellis has parallel primary tributaries joined at 90°; Centripetal drains inward to a lake/depression.",
       "hook": "Radial = Outward from central hill (Amarkantak) | Dendritic = Tree-like (N. Plains)."
     },
@@ -45,12 +45,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In which drainage pattern do primary tributaries flow parallel to each other while secondary tributaries join them at right angles?",
       "options": [
-        "Radial",
-        "Centripetal",
+        "Dendritic",
         "Trellis",
-        "Dendritic"
+        "Centripetal",
+        "Radial"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "In Trellis drainage, primary tributaries run parallel and secondary tributaries meet them at right angles (90°). Centripetal drains inward from all sides into a basin/lake.",
       "hook": "Trellis = Parallel primary + 90° secondary | Centripetal = Inward to lake/depression."
     },
@@ -63,11 +63,11 @@ window.BPSC_CHAPTERS.push({
       "text": "Which three landforms form India's main water divide separating Bay of Bengal drainage (77%) from Arabian Sea drainage (23%)?",
       "options": [
         "Malda Gap, Shiwaliks, and Nilgiris",
-        "Himalayas, Vindhyas, and Eastern Ghats",
+        "Delhi Ridge, Aravalis, and Sahyadris",
         "Satpura, Maikal, and Rajmahal Hills",
-        "Delhi Ridge, Aravalis, and Sahyadris"
+        "Himalayas, Vindhyas, and Eastern Ghats"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Delhi Ridge, Aravalis, and Sahyadris divide India's drainage: ~77% flows into the Bay of Bengal (Ganga, Brahmaputra, Mahanadi, Godavari, Krishna, Kaveri) and ~23% into the Arabian Sea (Indus, Narmada, Tapi, Mahi, Periyar).",
       "hook": "Water Divide = Delhi Ridge + Aravalis + Sahyadris | 77% Bay of Bengal · 23% Arabian Sea."
     },
@@ -79,12 +79,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Which mighty Miocene river (5–24 Ma) was dismembered into the Indus, Ganga, and Brahmaputra systems by uplift of the Potwar Plateau and down-thrusting of the Malda Gap?",
       "options": [
+        "Saraswati River",
         "Tethys River",
         "Gondwana River",
-        "Indo-Brahma River",
-        "Saraswati River"
+        "Indo-Brahma River"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "The Shiwalik / Indo-Brahma river flowed from Assam to Sind during the Miocene; Pleistocene uplift of Potwar Plateau (Delhi Ridge) split Indus from Ganga, and mid-Pleistocene Malda Gap down-thrusting diverted Ganga & Brahmaputra to the Bay of Bengal.",
       "hook": "Indo-Brahma (Shiwalik) river split by Potwar Plateau uplift + Malda Gap down-thrusting."
     },
@@ -111,14 +111,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Indus, Ganga & Brahmaputra",
       "page": "IPE p. 20",
       "badge": "Mapping",
-      "text": "Near which glacier in the Kailash range (4,164 m) does the Indus originate, and what is it called in Tibet?",
+      "text": "Near which glacier in the Kailash range (4,164 m) does the Indus River originate (known in Tibet as Singi Khamban)?",
       "options": [
-        "Bokhar Chu · Singi Khamban",
-        "Chemayungdung · Tsangpo",
-        "Raksas Tal · Langchen Khambab",
-        "Verinag spring · Vitasta"
+        "Verinag spring",
+        "Bokhar Chu glacier",
+        "Raksas Tal lake",
+        "Chemayungdung glacier"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Indus rises near Bokhar Chu glacier (Kailash, 4,164 m), called Singi Khamban (Lion's mouth) in Tibet; flows NW between Ladakh & Zaskar ranges, cuts a gorge near Gilgit, enters Pakistan near Chilas (Dardistan), and receives Panjnad above Mithankot.",
       "hook": "Indus = Bokhar Chu · Singi Khamban · Between Ladakh & Zaskar · Panjnad above Mithankot."
     },
@@ -149,10 +149,10 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Ravi",
         "Jhelum",
-        "Satluj",
-        "Chenab"
+        "Chenab",
+        "Satluj"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Chenab (also called Chandrabhaga) is the largest tributary of the Indus, formed by Chandra + Bhaga at Tandi near Keylong (HP), flowing 1,180 km before entering Pakistan.",
       "hook": "Largest Indus tributary = Chenab (Chandra + Bhaga at Tandi, HP · 1,180 km)."
     },
@@ -164,12 +164,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which Indus tributary originates from a spring at Verinag at the foot of the Pir Panjal and flows through Srinagar and Wular Lake?",
       "options": [
-        "Ravi",
-        "Jhelum",
         "Chenab",
-        "Beas"
+        "Ravi",
+        "Beas",
+        "Jhelum"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "Jhelum rises at Verinag (SE Kashmir valley, foot of Pir Panjal), flows through Srinagar & Wular Lake, and joins Chenab near Jhang in Pakistan.",
       "hook": "Jhelum = Verinag (Pir Panjal) → Srinagar & Wular Lake → joins Chenab at Jhang."
     },
@@ -181,12 +181,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which antecedent river rises in Raksas Tal near Mansarovar (known in Tibet as Langchen Khambab), enters India through Shipki La, and feeds the Bhakra Nangal canals?",
       "options": [
+        "Satluj",
         "Indus",
         "Beas",
-        "Ravi",
-        "Satluj"
+        "Ravi"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Satluj rises in Raksas Tal (4,555 m, Tibet) as Langchen Khambab, flows parallel to Indus for ~400 km, enters India via Shipki La, exits a gorge at Rupar, and feeds Bhakra Nangal.",
       "hook": "Satluj (antecedent) = Raksas Tal (Langchen Khambab) → Shipki La → Rupar → Bhakra Nangal."
     },
@@ -198,12 +198,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which river of the Indus system originates at Beas Kund near Rohtang Pass (4,000 m), cuts gorges at Kati & Largi in Dhauladhar, and meets the Satluj at Harike entirely inside India?",
       "options": [
-        "Ravi",
         "Beas",
+        "Jhelum",
         "Chenab",
-        "Jhelum"
+        "Ravi"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Beas rises at Beas Kund (Rohtang Pass, 4,000 m), flows through Kullu valley, cuts Kati & Largi gorges in Dhauladhar, and joins Satluj at Harike in Punjab.",
       "hook": "Beas = Beas Kund (4,000 m) → Kati/Largi gorges → joins Satluj at Harike (100% in India)."
     },
@@ -215,12 +215,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which of the following are right-bank tributaries of the Indus originating in the Sulaiman Ranges (joining downstream of Attock)?",
       "options": [
-        "Subansiri, Kameng, Manas & Sankosh",
-        "Khurram, Tochi, Gomal & Sangar",
+        "Shyok, Gilgit, Zaskar & Nubra",
         "Chambal, Sind, Betwa & Ken",
-        "Shyok, Gilgit, Zaskar & Nubra"
+        "Khurram, Tochi, Gomal & Sangar",
+        "Subansiri, Kameng, Manas & Sankosh"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Indus receives Himalayan tributaries (Shyok, Gilgit, Zaskar, Hunza, Nubra, Shigar, Gasting, Dras) in Ladakh, Kabul at Attock, and Sulaiman right-bank tributaries (Khurram, Tochi, Gomal, Viboa, Sangar).",
       "hook": "Indus Ladakh = Shyok, Gilgit, Zaskar, Hunza, Nubra, Dras | Sulaiman = Khurram, Tochi, Gomal."
     },
@@ -232,29 +232,46 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "At which Prayag do the Dhauli Ganga and Vishnu Ganga meet to form the Alaknanda (originating from Satopanth glacier above Badrinath)?",
       "options": [
-        "Vishnu Prayag",
-        "Karna Prayag",
         "Rudra Prayag",
-        "Devprayag"
+        "Karna Prayag",
+        "Devprayag",
+        "Vishnu Prayag"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Dhauli + Vishnu Ganga meet at Joshimath (Vishnu Prayag). Alaknanda then meets Pindar at Karna Prayag, Mandakini at Rudra Prayag, and Bhagirathi at Devprayag.",
       "hook": "Prayags: Vishnu (Dhauli+Vishnu) → Karna (Pindar) → Rudra (Mandakini) → Dev (Bhagirathi)."
     },
     {
-      "id": "ipe03_q6b",
+      "id": "ipe03_q6b_a",
       "cat": "himalayan",
       "catLabel": "Indus, Ganga & Brahmaputra",
       "page": "IPE p. 21",
       "badge": "BPSC Trap",
-      "text": "Which tributaries join the Alaknanda at Karna Prayag and Rudra Prayag respectively?",
+      "text": "Which river joins the Alaknanda at Karna Prayag?",
       "options": [
-        "Karna: Bhagirathi | Rudra: Pindar",
-        "Karna: Yamuna | Rudra: Bhagirathi",
-        "Karna: Pindar | Rudra: Mandakini",
-        "Karna: Mandakini | Rudra: Dhauli Ganga"
+        "Bhagirathi",
+        "Pindar",
+        "Mandakini",
+        "Dhauli Ganga"
       ],
-      "answer": 2,
+      "answer": 1,
+      "explanation": "Pindar joins Alaknanda at Karna Prayag, Mandakini (Kali Ganga) joins at Rudra Prayag, and Bhagirathi (from Gangotri/Gaumukh) joins at Devprayag to form the Ganga.",
+      "hook": "Karna Prayag = Pindar | Rudra Prayag = Mandakini | Devprayag = Bhagirathi."
+    },
+    {
+      "id": "ipe03_q6b_b",
+      "cat": "himalayan",
+      "catLabel": "Indus, Ganga & Brahmaputra",
+      "page": "IPE p. 21",
+      "badge": "BPSC Trap",
+      "text": "Which river joins the Alaknanda at Rudra Prayag?",
+      "options": [
+        "Bhagirathi",
+        "Yamuna",
+        "Pindar",
+        "Mandakini"
+      ],
+      "answer": 3,
       "explanation": "Pindar joins Alaknanda at Karna Prayag, Mandakini (Kali Ganga) joins at Rudra Prayag, and Bhagirathi (from Gangotri/Gaumukh) joins at Devprayag to form the Ganga.",
       "hook": "Karna Prayag = Pindar | Rudra Prayag = Mandakini | Devprayag = Bhagirathi."
     },
@@ -266,12 +283,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "Out of the Ganga's total length of 2,525 km across four states, how many kilometres does it flow through BIHAR?",
       "options": [
+        "445 km",
         "110 km",
         "520 km",
-        "1,450 km",
-        "445 km"
+        "1,450 km"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "BPSC favourite! Ganga length (2,525 km total): Uttarakhand 110 km, Uttar Pradesh 1,450 km, Bihar 445 km, West Bengal 520 km. Enters plains at Haridwar; discharges near Sagar Island.",
       "hook": "Ganga (2,525 km) = UK 110 · UP 1,450 · BIHAR 445 · WB 520 km!"
     },
@@ -293,19 +310,36 @@ window.BPSC_CHAPTERS.push({
       "hook": "Gandak = Kaligandak + Trishulganga → Champaran → joins Ganga at Sonpur."
     },
     {
-      "id": "ipe03_q8b",
+      "id": "ipe03_q8b_a",
       "cat": "himalayan",
       "catLabel": "Indus, Ganga & Brahmaputra",
       "page": "IPE p. 22",
       "badge": "Mapping",
-      "text": "Where do the Ghaghara (origin: Mapchachungo glacier) and the Son (origin: Amarkantak plateau) join the Ganga in Bihar?",
+      "text": "Near which town in Bihar does the Ghaghara River join the Ganga?",
       "options": [
-        "Ghaghara: Arrah | Son: Sonpur",
-        "Ghaghara: Kannauj | Son: Bhagalpur",
-        "Ghaghara: Chhapra | Son: Arrah",
-        "Ghaghara: Sonpur | Son: Chhapra"
+        "Arrah",
+        "Sonpur",
+        "Chhapra",
+        "Bhagalpur"
       ],
       "answer": 2,
+      "explanation": "Ghaghara cuts a gorge at Shishapani, receives Sarda/Kali, and meets Ganga at Chhapra. Son is Ganga's major south/right-bank tributary, joining at Arrah west of Patna.",
+      "hook": "Bihar Confluences: Ghaghara=Chhapra · Gandak=Sonpur · Son=Arrah."
+    },
+    {
+      "id": "ipe03_q8b_b",
+      "cat": "himalayan",
+      "catLabel": "Indus, Ganga & Brahmaputra",
+      "page": "IPE p. 22",
+      "badge": "Mapping",
+      "text": "Near which town in Bihar does the Son River join the Ganga?",
+      "options": [
+        "Arrah",
+        "Sonpur",
+        "Munger",
+        "Chhapra"
+      ],
+      "answer": 0,
       "explanation": "Ghaghara cuts a gorge at Shishapani, receives Sarda/Kali, and meets Ganga at Chhapra. Son is Ganga's major south/right-bank tributary, joining at Arrah west of Patna.",
       "hook": "Bihar Confluences: Ghaghara=Chhapra · Gandak=Sonpur · Son=Arrah."
     },
@@ -334,12 +368,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "The Kosi (\"Sorrow of Bihar\") is an antecedent river whose main stream rises north of Mt. Everest in Tibet. What is that main stream?",
       "options": [
-        "Kali Ganga",
-        "Tamur Kosi",
         "Trishulganga",
-        "Arun"
+        "Arun",
+        "Tamur Kosi",
+        "Kali Ganga"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Kosi's main stream Arun rises north of Mt. Everest in Tibet; in Nepal, Son Kosi joins from the west and Tamur Kosi from the east to form Sapt Kosi.",
       "hook": "Kosi (Antecedent) = Arun (Tibet) + Son Kosi (W) + Tamur Kosi (E) = Sapt Kosi."
     },
@@ -351,12 +385,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which set of rivers joins the RIGHT bank of the Yamuna (originating from the Peninsular Plateau)?",
       "options": [
-        "Chambal, Sind, Betwa, and Ken",
-        "Hindan, Rind, Sengar, and Varuna",
+        "Gandak, Kosi, and Mahananda",
         "Ramganga, Gomati, and Ghaghara",
-        "Gandak, Kosi, and Mahananda"
+        "Chambal, Sind, Betwa, and Ken",
+        "Hindan, Rind, Sengar, and Varuna"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Yamuna (from Yamunotri on Banderpunch, 6,316 m → Prayag) receives Peninsular right-bank tributaries (Chambal, Sind, Betwa, Ken) and left-bank tributaries (Hindan, Rind, Sengar, Varuna).",
       "hook": "Yamuna Right-bank = Chambal, Sind, Betwa, Ken | Left-bank = Hindan, Rind, Sengar, Varuna."
     },
@@ -366,14 +400,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Indus, Ganga & Brahmaputra",
       "page": "IPE p. 22",
       "badge": "Mapping",
-      "text": "Where does the Chambal originate, and which major dam is constructed in its gorge above Kota in Rajasthan?",
+      "text": "Near which place in the Malwa Plateau of Madhya Pradesh does the Chambal River originate?",
       "options": [
-        "Pushkar · Bhakra Dam",
-        "Amarkantak · Sardar Sarovar",
-        "Sihawa · Hirakud Dam",
-        "Mhow · Gandhisagar Dam"
+        "Sihawa",
+        "Pushkar",
+        "Mhow",
+        "Amarkantak"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Chambal rises near Mhow (Malwa, MP), flows north through a gorge above Kota (Gandhisagar dam), crosses Bundi, Sawai Madhopur & Dholpur to join Yamuna—famous for Chambal ravines (badland topography).",
       "hook": "Chambal = Mhow (Malwa) · Gandhisagar Dam (Kota) · Badland ravines."
     },
@@ -385,12 +419,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which river flows through a RIFT VALLEY on the eastern margin of the Chotanagpur Plateau, has Barakar as its main tributary, and joins the Hugli?",
       "options": [
-        "Ramganga",
-        "Son",
         "Damodar",
-        "Mahananda"
+        "Ramganga",
+        "Mahananda",
+        "Son"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Damodar flows through a rift valley on the eastern Chotanagpur margin, receives Barakar, joins Hugli, and was tamed by Damodar Valley Corporation (once 'Sorrow of Bengal').",
       "hook": "Damodar = Rift valley (E. Chotanagpur) · Main trib = Barakar · Joins Hugli · DVC."
     },
@@ -402,12 +436,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Where does the Sarda (Saryu) river rise as Goriganga before joining the Ghaghara along the Indo-Nepal border (where it is called Kali or Chauk)?",
       "options": [
-        "Mapchachungo glacier",
         "Satopanth glacier",
         "Milam glacier",
-        "Gangotri glacier"
+        "Gangotri glacier",
+        "Mapchachungo glacier"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Sarda/Saryu rises in Milam glacier (Goriganga), becomes Kali/Chauk on the Indo-Nepal border, and joins the Ghaghara.",
       "hook": "Sarda/Saryu = Milam glacier (Goriganga) → Kali/Chauk → joins Ghaghara."
     },
@@ -417,14 +451,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Indus, Ganga & Brahmaputra",
       "page": "IPE p. 21",
       "badge": "Core Fact",
-      "text": "When was the Flagship \"Namami Gange Programme\" approved by the Union Government, and how many main pillars does NCERT list for it?",
+      "text": "In which year was the flagship 'Namami Gange Programme' (with 8 main pillars) approved by the Union Government?",
       "options": [
-        "January 2016 · 4 pillars",
-        "June 2014 · 8 pillars",
-        "June 2010 · 10 pillars",
-        "August 2019 · 5 pillars"
+        "2016",
+        "2019",
+        "2014",
+        "2010"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "NCERT p. 21 box: Namami Gange Programme was approved in June 2014 with 8 pillars (Sewerage Treatment, River-Front Dev, Surface Cleaning, Biodiversity, Afforestation, Public Awareness, Industrial Effluent Monitoring, Ganga Gram).",
       "hook": "Namami Gange = Approved June 2014 · 8 Pillars (incl. Ganga Gram)."
     },
@@ -436,12 +470,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which sequence correctly tracks the names of the Brahmaputra from Tibet through Arunachal Pradesh, Assam, and Bangladesh?",
       "options": [
+        "Singi Khamban → Lohit → Padma → Meghna",
         "Langchen Khambab → Dihang → Brahmaputra → Padma",
         "Tsangpo → Siang/Dihang → Brahmaputra → Jamuna",
-        "Tsangpo → Subansiri → Jamuna → Hugli",
-        "Singi Khamban → Lohit → Padma → Meghna"
+        "Tsangpo → Subansiri → Jamuna → Hugli"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Origin: Chemayungdung glacier (Kailash) → Tsangpo ('the purifier', Rango Tsangpo trib) → gorge near Namcha Barwa (7,755 m) → Siang/Dihang (west of Sadiya) → +Dibang & Lohit = Brahmaputra → +Tista in Bangladesh = Jamuna → merges with Padma.",
       "hook": "Brahmaputra: Tsangpo → Siang/Dihang (Namcha Barwa) → Brahmaputra (+Dibang/Lohit) → Jamuna (+Tista)."
     },
@@ -453,12 +487,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Which set consists ONLY of RIGHT-BANK tributaries of the Brahmaputra in the Assam valley (including an antecedent river rising in Tibet)?",
       "options": [
-        "Dibang, Lohit, Burhi Dihing, and Dhansari (South)",
-        "Barakar, Damodar, and Mahananda",
         "Subansiri, Kameng, Manas, and Sankosh",
+        "Barakar, Damodar, and Mahananda",
+        "Dibang, Lohit, Burhi Dihing, and Dhansari (South)",
         "Chambal, Betwa, Ken, and Son"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Brahmaputra in Assam: Right-bank (north) = Subansiri (antecedent, Tibet), Kameng, Manas, Sankosh (and Tista in Bangladesh). Left-bank (south) = Dibang/Sikang, Lohit, Burhi Dihing, Dhansari (South).",
       "hook": "Brahmaputra Right = Subansiri (Tibet), Kameng, Manas, Sankosh | Left = Dibang, Lohit, Burhi Dihing, Dhansari."
     },
@@ -485,12 +519,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Peninsular & Rajasthan Rivers",
       "page": "IPE p. 23",
       "badge": "Mapping",
-      "text": "Where do the Mahanadi, Godavari, Krishna, and Kaveri originate respectively?",
+      "text": "From which hills in Kodagu district of Karnataka does the Kaveri River originate?",
       "options": [
-        "Sihawa · Multai · Brahmagiri · Mahabaleshwar",
-        "Sihawa · Nasik · Mahabaleshwar · Brahmagiri",
-        "Betul · Nasik · Sihawa · Amarkantak",
-        "Amarkantak · Mahabaleshwar · Nasik · Nilgiris"
+        "Mahabaleshwar Hills",
+        "Brahmagiri Hills",
+        "Sihawa Hills",
+        "Amarkantak Plateau"
       ],
       "answer": 1,
       "explanation": "Mahanadi = Sihawa (Raipur, CG); Godavari = Nasik (MH; tribs: Penganga, Indravati, Pranhita, Manjra); Krishna = Mahabaleshwar (Sahyadri; Koyna, Tungbhadra, Bhima); Kaveri = Brahmagiri hills (Kodagu, KA; Kabini, Bhavani, Amravati).",
@@ -504,12 +538,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why does the Kaveri maintain water flow almost year-round with much less seasonal fluctuation than other Peninsular rivers?",
       "options": [
-        "Gets both SW summer & NE winter monsoon rain",
-        "Flows through a deep water-retaining rift valley",
         "Fed year-round by melting high Himalayan snow",
+        "Flows through a deep water-retaining rift valley",
+        "Gets both SW summer & NE winter monsoon rain",
         "Sustained by perennial subterranean hot springs"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Kaveri basin spans Kerala (3%), Karnataka (41% — SW summer monsoon), and Tamil Nadu (56% — NE winter monsoon), keeping its discharge steady year-round.",
       "hook": "Kaveri = Year-round flow (SW monsoon in upper Karnataka + NE monsoon in lower TN)."
     },
@@ -521,12 +555,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which west-flowing rift-valley river rises on the western flank of Amarkantak (1,057 m), forms Dhuandhar Falls in marble rocks near Jabalpur, and meets the Arabian Sea south of Bharuch?",
       "options": [
-        "Narmada",
-        "Mahi",
         "Tapi",
-        "Sabarmati"
+        "Mahi",
+        "Sabarmati",
+        "Narmada"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Narmada (1,312 km) flows between Vindhyas (N) & Satpura (S), forms marble-rock gorge & Dhuandhar Falls near Jabalpur, and creates a 27-km estuary south of Bharuch (Sardar Sarovar Project).",
       "hook": "Narmada = Amarkantak · 1,312 km · Dhuandhar Falls · 27 km estuary (Bharuch)."
     },
@@ -536,14 +570,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Peninsular & Rajasthan Rivers",
       "page": "IPE p. 24",
       "badge": "Mapping",
-      "text": "Where does the Tapi (724 km) originate, and which state holds 79% of its drainage basin?",
+      "text": "From which town in Betul district of Madhya Pradesh does the westward-flowing Tapi River originate?",
       "options": [
-        "Nasik · Gujarat",
-        "Multai · Maharashtra",
-        "Mahabaleshwar · Karnataka",
-        "Amarkantak · Madhya Pradesh"
+        "Nasik",
+        "Amarkantak",
+        "Multai",
+        "Mahabaleshwar"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Tapi originates from Multai in Betul district (MP), flows 724 km westward into the Arabian Sea, with 79% of its basin in Maharashtra, 15% in MP, and 6% in Gujarat.",
       "hook": "Tapi = Multai (Betul, MP) · 724 km · 79% basin in Maharashtra."
     },
@@ -555,12 +589,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "The Luni—largest ephemeral river of Rajasthan west of the Aravalis—starts near Pushkar as Saraswati & Sabarmati (joining at Govindgarh) and terminates in:",
       "options": [
+        "Indus River",
         "Rann of Kachchh",
-        "Gulf of Khambhat",
         "Yamuna River",
-        "Indus River"
+        "Gulf of Khambhat"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Luni exits the Aravalis after Govindgarh, flows west to Telwara, then turns SW to disappear into the Rann of Kachchh.",
       "hook": "Luni = Pushkar (Saraswati + Sabarmati at Govindgarh) → Rann of Kachchh (ephemeral)."
     },
@@ -587,14 +621,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Peninsular & Rajasthan Rivers",
       "page": "IPE p. 23",
       "badge": "BPSC Trap",
-      "text": "Which state holds the LARGEST share of the Krishna basin (44%) and the Kaveri basin (56%) respectively?",
+      "text": "Which Indian state holds the LARGEST share (56%) of the Kaveri river basin?",
       "options": [
-        "Krishna: Telangana | Kaveri: Karnataka",
-        "Krishna: Maharashtra | Kaveri: Karnataka",
-        "Krishna: Karnataka | Kaveri: Tamil Nadu",
-        "Krishna: Andhra Pradesh | Kaveri: Kerala"
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Kerala",
+        "Karnataka"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Basin shares: Krishna = 44% Karnataka, 29% AP/TS, 27% MH; Kaveri = 56% Tamil Nadu, 41% Karnataka, 3% Kerala; Godavari = 49% MH; Mahanadi = 53% MP/CG, 47% Odisha.",
       "hook": "Largest Basin Share: Godavari=MH(49%) · Krishna=KA(44%) · Kaveri=TN(56%) · Tapi=MH(79%)."
     },
@@ -604,14 +638,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Peninsular & Rajasthan Rivers",
       "page": "IPE p. 24",
       "badge": "Mapping",
-      "text": "South of which town does the Godavari form a picturesque gorge prone to heavy floods, and after which city does it split into a delta?",
+      "text": "After which city in Andhra Pradesh does the Godavari River split into several branches to form a large delta?",
       "options": [
-        "Jabalpur · Bharuch",
-        "Polavaram · Rajamundri",
-        "Kota · Prayag",
-        "Hogenekal · Thanjavur"
+        "Thanjavur",
+        "Vijayawada",
+        "Bharuch",
+        "Rajamundri"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "NCERT p. 24: Godavari suffers heavy floods south of Polavaram (gorge), is navigable only in its deltaic stretch, and splits into several branches after Rajamundri.",
       "hook": "Godavari = Polavaram gorge → splits into delta after Rajamundri."
     },

@@ -30,14 +30,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Endogenic & Exogenic Forces",
       "page": "FPG p. 37",
       "badge": "Conceptual",
-      "text": "In geomorphology, what is the difference between Degradation, Aggradation, and Gradation?",
+      "text": "In geomorphology, what is the filling up of basins and depressions by deposition called?",
       "options": [
-        "Degradation: wears relief; Aggradation: fills basins; Gradation: levels relief",
-        "Endogenic forces degrade relief while exogenic forces build mountains",
-        "Gradation is an internal endogenic process without surface erosion",
-        "Degradation: fills basins; Aggradation: wears down high elevations"
+        "Degradation",
+        "Gradation",
+        "Diastrophism",
+        "Aggradation"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Endogenic forces are mainly land-building; exogenic forces are mainly land-wearing, causing degradation (wearing down elevations) and aggradation (filling depressions).",
       "hook": "Endogenic = Land-building | Exogenic = Degradation (wear) + Aggradation (fill)."
     },
@@ -47,14 +47,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Endogenic & Exogenic Forces",
       "page": "FPG p. 38",
       "badge": "Conceptual",
-      "text": "How does Orogeny differ from Epeirogeny under Diastrophism?",
+      "text": "Under Diastrophism, what is the continental-building process involving uplift or warping of large crustal parts called?",
       "options": [
-        "Orogeny: continental warping; Epeirogeny: mountain folding",
-        "Orogeny: mountain folding; Epeirogeny: continental uplift",
-        "Orogeny: exogenic erosion; Epeirogeny: endogenic uplift",
-        "Orogeny: rapid volcanism; Epeirogeny: chemical weathering"
+        "Metamorphism",
+        "Orogeny",
+        "Epeirogeny",
+        "Exfoliation"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Diastrophism includes orogeny (mountain building via severe folding), epeirogeny (continent building via broad uplift/warping), earthquakes, and plate tectonics. All induce PVT changes causing metamorphism.",
       "hook": "Orogeny = Mountain building (severe folding) | Epeirogeny = Continent building (broad uplift)."
     },
@@ -66,12 +66,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "What are the main sources of internal energy driving endogenic geomorphic processes?",
       "options": [
-        "Radioactivity, tidal friction & primordial heat",
         "Surface gravity and atmospheric pressure gradients",
         "Solar insolation and planetary wind circulation",
+        "Radioactivity, tidal friction & primordial heat",
         "Photosynthesis, carbonation & chemical solution"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "Endogenic energy comes mainly from radioactivity, rotational & tidal friction, and primordial heat—inducing diastrophism and volcanism via geothermal gradients.",
       "hook": "Endogenic energy trio = Radioactivity + Rotational/Tidal friction + Primordial heat."
     },
@@ -117,12 +117,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which five processes constitute Chemical Weathering in NCERT?",
       "options": [
-        "Unloading, frost wedging, thermal expansion, and exfoliation",
-        "Creep, slump, debris slide, rock fall, and solifluction",
+        "Abrasion, plucking, deflation, attrition, and saltation",
         "Solution, carbonation, hydration, oxidation, and reduction",
-        "Abrasion, plucking, deflation, attrition, and saltation"
+        "Creep, slump, debris slide, rock fall, and solifluction",
+        "Unloading, frost wedging, thermal expansion, and exfoliation"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Chemical weathering acts via solution, carbonation, hydration, oxidation, and reduction—accelerated by water, oxygen, CO2, and heat.",
       "hook": "Chemical weathering 5: Solution · Carbonation · Hydration · Oxidation · Reduction."
     },
@@ -152,11 +152,11 @@ window.BPSC_CHAPTERS.push({
       "text": "What is \"Enrichment\" in the context of the economic significance of weathering?",
       "options": [
         "Adding chemical fertilizers to leached farmland",
-        "Deposition of fertile river silt on floodplains",
         "Leaching of unwanted matter to concentrate ores",
-        "Volcanic injection of gold veins into bedrock"
+        "Volcanic injection of gold veins into bedrock",
+        "Deposition of fertile river silt on floodplains"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Weathering leaches away soluble/less valuable materials, enriching and concentrating residual ores like iron, manganese, aluminium (bauxite), and copper for economic mining.",
       "hook": "Weathering Enrichment = leaching concentrates Fe, Mn, Al, Cu ores."
     },
@@ -168,12 +168,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Which of the following statements about Mass Movements is INCORRECT?",
       "options": [
-        "Weathering aids mass movement but is not a pre-requisite",
-        "Water, glaciers, wind, and waves act as its geomorphic agents",
+        "Mass movements are classified separately from erosion",
         "Rock debris moves downslope directly under gravity's pull",
-        "Mass movements are classified separately from erosion"
+        "Water, glaciers, wind, and waves act as its geomorphic agents",
+        "Weathering aids mass movement but is not a pre-requisite"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "No geomorphic agent (running water, wind, glacier, waves) carries debris in mass movements—gravity alone acts directly (though debris may carry air/water/ice with it). Hence mass movements are NOT erosion.",
       "hook": "Mass Movements = Gravity ONLY (no geomorphic agent) · Weathering aids, NOT prerequisite!"
     },
@@ -183,14 +183,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Mass Movements & Erosion",
       "page": "FPG p. 42",
       "badge": "Core Fact",
-      "text": "In landslide classification, how does a \"Slump\" differ from a \"Debris Slide\"?",
+      "text": "In landslide classification, which movement involves slipping of rock debris WITH backward rotation?",
       "options": [
-        "Slump slides without rotation; Debris slide rotates backward",
-        "Slump slips with backward rotation; Debris slide lacks rotation",
-        "Slump affects only loose soil; Debris slide affects hard bedrock",
-        "Slump occurs only underwater; Debris slide occurs on dry cliffs"
+        "Slump",
+        "Solifluction",
+        "Debris slide",
+        "Rock fall"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Slump = slipping of one or more debris units with backward rotation; Debris slide = rapid rolling/sliding without backward rotation; Rockslide = sliding along bedding/joint/fault planes; Rock fall = free fall from superficial face.",
       "hook": "Slump = WITH backward rotation | Debris slide = WITHOUT backward rotation."
     },
@@ -220,11 +220,11 @@ window.BPSC_CHAPTERS.push({
       "text": "Of the five geomorphic agents of erosion (wind, running water, glaciers, waves, groundwater), which TWO are NOT controlled by climatic conditions?",
       "options": [
         "Running water and wind",
-        "Glaciers and waves",
         "Wind and glaciers",
-        "Waves and Groundwater"
+        "Waves and Groundwater",
+        "Glaciers and waves"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Wind (gas), running water (liquid), and glaciers (solid) are climatically controlled. Waves depend on coastal location, while groundwater erosion depends on lithology (permeable, soluble limestone/dolomite).",
       "hook": "Climate-controlled = Wind, Water, Glacier | Non-climate = Waves (coast) & Groundwater (lithology)."
     },
@@ -236,12 +236,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Among the five basic factors of soil formation (Parent material, Topography, Climate, Biological activity, Time), which two are explicitly classified as PASSIVE control factors?",
       "options": [
-        "Climate and Time",
         "Climate and Biological activity",
-        "Parent material and Topography",
-        "Topography and Biological activity"
+        "Topography and Biological activity",
+        "Climate and Time",
+        "Parent material and Topography"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Parent material and Topography are passive control factors, while Climate and Biological activity are active factors in pedogenesis (soil formation).",
       "hook": "Soil Passive Factors = Parent material + Topography | Active = Climate + Biology."
     },
@@ -251,14 +251,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Pedogenesis (Soil Formation)",
       "page": "FPG p. 45",
       "badge": "Core Fact",
-      "text": "Match these three soil-forming processes from NCERT p. 45:\n1. Eluviation\n2. Illuviation\n3. Desilication",
+      "text": "In soil formation, what is the downward transport of soil components by percolating water called?",
       "options": [
-        "1: Capillary salt rise | 2: Humus decay | 3: Nitrogen fixation",
-        "1: Downward water transport | 2: Subsoil deposition | 3: Silica removal",
-        "1: Silica removal | 2: Downward transport | 3: Subsoil deposition",
-        "1: Mechanical breaking | 2: Chemical oxidation | 3: Wind deflation"
+        "Eluviation",
+        "Illuviation",
+        "Calcification",
+        "Desilication"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Excess water drives eluviation (downward washing/transport) and illuviation (deposition in lower horizons). In wet equatorial climates, heavy rainfall removes silica too—called desilication.",
       "hook": "E-luviation = Exit downward · I-lluviation = In (deposited below) · Desilication = Silica washed out (wet tropics)."
     },
@@ -270,12 +270,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In dry climates where evaporation exceeds precipitation, groundwater rises by capillary action leaving hardpans of salts on the surface. What are these calcium carbonate nodules in tropical/dry soils called in India?",
       "options": [
-        "Humus",
-        "Tillite",
+        "Kankar",
         "Regolith",
-        "Kankar"
+        "Humus",
+        "Tillite"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "In dry climates, capillary action brings salts upward, forming hardpans or calcium carbonate deposits/nodules (kankar) in intermediate climates.",
       "hook": "Dry climate capillary salt crust + intermediate climate CaCO3 nodules = Kankar."
     },
@@ -287,12 +287,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why is humus accumulation higher in sub-arctic and tundra climates than in humid tropical/equatorial climates?",
       "options": [
-        "Slow bacterial decay in cold climates preserves humus",
         "Tundra regions support much denser broadleaf forests",
+        "Slow bacterial decay in cold climates preserves humus",
         "Rhizobium bacteria destroy all soil humus in tropics",
         "Equatorial rains wash away bedrock before soil forms"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "High temperature and moisture in humid tropics drive intense bacterial decomposition that consumes organic matter rapidly (low humus); cold climates suppress bacterial action, allowing humus/peat accumulation.",
       "hook": "Humid Tropics = Low humus (fast bacterial decay) | Cold Tundra = High humus/peat (slow decay)."
     }

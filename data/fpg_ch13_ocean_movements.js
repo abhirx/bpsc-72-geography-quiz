@@ -26,14 +26,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Ocean Waves",
       "page": "FPG p. 108",
       "badge": "Conceptual",
-      "text": "How does the movement of water in Ocean Waves differ from Ocean Currents?",
+      "text": "What actually travels horizontally across the ocean surface in an Ocean Wave?",
       "options": [
-        "Both waves and currents are strictly vertical motions",
-        "Waves transport water globally; currents stay in place",
-        "Waves transfer energy in orbits; currents move water mass",
-        "Wave speed is measured in millibars; currents in knots"
+        "Energy in orbital motion",
+        "Saline bottom sediment",
+        "Deep abyssal water",
+        "Surface water mass"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Horizontal motions = waves & currents; vertical motions = tides, upwelling & sinking. In waves, energy moves forward while water particles trace small circles (wave speed is measured in knots; wave amplitude = ½ wave height).",
       "hook": "Waves = Energy moves (water circles) · Speed in Knots | Currents = Water itself flows."
     },
@@ -43,29 +43,46 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Tides (Spring, Neap & Effects)",
       "page": "FPG p. 109",
       "badge": "Conceptual",
-      "text": "What creates the TWO simultaneous tidal bulges on opposite sides of the Earth?",
+      "text": "Which force is primarily responsible for producing the tidal bulge on the side of Earth OPPOSITE to the Moon?",
       "options": [
-        "Simultaneous atmospheric pressure surges globally",
-        "Moon's gravity on near side; centrifugal force on far side",
-        "Sun's gravitational pull acting equally on both sides",
-        "Equatorial ocean currents colliding on opposite shores"
+        "Centrifugal force",
+        "Coriolis deflection",
+        "Atmospheric pressure surge",
+        "Ocean current convergence"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The tide-generating force is the difference between the Moon's gravitational attraction and Earth's centrifugal force—creating one bulge toward the Moon and one on the opposite side. Irregular wind/pressure water rises are Surges (not tides).",
       "hook": "Two tidal bulges = Moon's gravity (near side) + Centrifugal force (far side)."
     },
     {
-      "id": "fpg13_q3",
+      "id": "fpg13_q3_a",
       "cat": "tides",
       "catLabel": "Tides (Spring, Neap & Effects)",
       "page": "FPG p. 110",
       "badge": "Mapping",
-      "text": "Where do the HIGHEST tides in the world (15–16 m tidal bulge) occur, and where is India's 3 MW tidal power project located according to NCERT?",
+      "text": "Where in the world do the HIGHEST tides (15–16 m tidal bulge) occur?",
       "options": [
-        "Bay of Fundy | Durgaduani in Sunderbans, WB",
-        "Hudson Bay | Chilika Lagoon, Odisha",
-        "Gulf of Khambhat | Kochi Backwaters, Kerala",
-        "Bay of Bengal | Visakhapatnam, Andhra Pradesh"
+        "Gulf of Khambhat",
+        "Bay of Bengal",
+        "Bay of Fundy",
+        "Hudson Bay"
+      ],
+      "answer": 2,
+      "explanation": "World's highest tides (15–16 m, rising ~240 cm/hr) occur in the funnel-shaped Bay of Fundy (Nova Scotia, Canada). NCERT p. 111 notes a 3 MW tidal power project at Durgaduani in Sunderbans, West Bengal.",
+      "hook": "Highest tides = Bay of Fundy (Canada, 15–16 m) | India 3 MW tidal = Durgaduani, Sunderbans."
+    },
+    {
+      "id": "fpg13_q3_b",
+      "cat": "tides",
+      "catLabel": "Tides (Spring, Neap & Effects)",
+      "page": "FPG p. 110",
+      "badge": "Mapping",
+      "text": "Where is India's 3 MW tidal power project cited in NCERT Class XI located?",
+      "options": [
+        "Durgaduani, Sunderbans",
+        "Kochi, Kerala",
+        "Visakhapatnam, AP",
+        "Chilika, Odisha"
       ],
       "answer": 0,
       "explanation": "World's highest tides (15–16 m, rising ~240 cm/hr) occur in the funnel-shaped Bay of Fundy (Nova Scotia, Canada). NCERT p. 111 notes a 3 MW tidal power project at Durgaduani in Sunderbans, West Bengal.",
@@ -77,12 +94,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Tides (Spring, Neap & Effects)",
       "page": "FPG p. 110",
       "badge": "BPSC Trap",
-      "text": "Distinguish between Spring Tides and Neap Tides in terms of Sun–Moon–Earth alignment and timing:",
+      "text": "When do 'Neap Tides' (minimum tidal range) occur?",
       "options": [
-        "Spring: March–May only | Neap: winter months only",
-        "Spring: lowest range | Neap: highest tidal range",
-        "Spring: quarter moons | Neap: Full & New Moon",
-        "Spring: straight line | Neap: Sun & Moon at 90°"
+        "During New Moon alignment",
+        "During Full Moon alignment",
+        "At lunar perigee only",
+        "When Sun and Moon are at right angles"
       ],
       "answer": 3,
       "explanation": "Spring tides (not seasonal!) happen twice a month (Full & New Moon) when Sun–Moon–Earth align; Neap tides occur ~7 days later when Sun & Moon are at right angles. Perigee & Perihelion (3 Jan) amplify tidal ranges; Apogee & Aphelion (4 July) reduce them. Falling tide = Ebb; rising tide = Flow/Flood.",
@@ -94,14 +111,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Ocean Currents & Gyres",
       "page": "FPG p. 111",
       "badge": "Numerical",
-      "text": "Why is ocean water near the Equator about 8 cm higher in level than in middle latitudes, and what share of ocean water makes up surface currents vs deep-water currents?",
+      "text": "Approximately what share of total ocean water is involved in deep-water currents (below 400 m)?",
       "options": [
-        "Lunar tidal pull | Surface: 90%; Deep: 10%",
-        "Coriolis force | Surface: 25%; Deep: 75%",
-        "River discharge | Surface: 50%; Deep: 50%",
-        "Thermal expansion | Surface: ~10%; Deep: ~90%"
+        "10%",
+        "50%",
+        "90%",
+        "25%"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Solar heating expands equatorial water (~8 cm higher than mid-latitudes). Primary forces initiating currents: solar heating, wind, gravity, Coriolis (forming circular Gyres). Surface currents (top 400 m) = ~10% of ocean water; density-driven deep currents = ~90%.",
       "hook": "Equator ocean = +8 cm higher | Surface currents (400 m) = 10% | Deep currents = 90%."
     },
@@ -111,14 +128,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Ocean Currents & Gyres",
       "page": "FPG p. 112",
       "badge": "Mapping",
-      "text": "Where are the world's BEST fishing grounds located in relation to ocean currents, and which coast of continents in tropical/subtropical latitudes is bordered by COLD currents?",
+      "text": "Where are the world's BEST marine fishing grounds located in relation to ocean currents?",
       "options": [
-        "Mid-ocean gyres | Cold currents on tropical east coasts",
-        "Warm currents only | Warm currents on tropical west coasts",
-        "Equatorial doldrums | Cold currents only on the equator",
-        "Warm–cold mixing zones | Cold currents on tropical west coasts"
+        "Calm equatorial doldrums",
+        "Mixing zones of warm and cold currents",
+        "Pure warm equatorial currents",
+        "Mid-ocean subtropical gyres"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Mixing of warm & cold currents replenishes oxygen and favours plankton growth—creating the world's richest fishing grounds (e.g., Gulf Stream + Labrador near Newfoundland; Kuroshio + Oyashio near Japan). In tropical/subtropical latitudes, COLD currents flow on WEST coasts (creating fog & coastal deserts) and WARM currents on EAST coasts (reversed in middle/high latitudes in NH!).",
       "hook": "Warm + Cold mixing = Best fishing grounds | Tropics: Cold = West coast, Warm = East coast."
     },
@@ -128,12 +145,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Ocean Waves",
       "page": "FPG p. 109",
       "badge": "Conceptual",
-      "text": "What does a wave's shape reveal about its origin, and how is Wave Amplitude related to Wave Height?",
+      "text": "How is 'Wave Amplitude' related to 'Wave Height'?",
       "options": [
-        "Steep waves: distant origin | Amplitude = 2× Height",
-        "Steep waves: local wind | Amplitude = 1/2 Height",
-        "Slow waves: local wind | Amplitude = Wavelength",
-        "Deep waves: tidal origin | Amplitude = Wave Period"
+        "Twice the wave height",
+        "One-half of wave height",
+        "Equal to wavelength",
+        "Equal to wave period"
       ],
       "answer": 1,
       "explanation": "Steep = young/local wind; slow & steady = distant origin. Wave height = trough to crest; Wave amplitude = ½ wave height; Wavelength = crest to crest; Wave speed = knots.",
@@ -145,12 +162,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Tides (Spring, Neap & Effects)",
       "page": "FPG p. 110",
       "badge": "Core Fact",
-      "text": "Distinguish between Semi-diurnal, Diurnal, and Mixed tides—and where do Mixed Tides generally occur?",
+      "text": "Which is the MOST COMMON tidal pattern globally, featuring two nearly equal high tides and two low tides each day?",
       "options": [
-        "Semi-diurnal: 2/day | Diurnal: 1/day | Mixed: varying",
-        "Diurnal: most common | Semi-diurnal: 1/day | Mixed: equal",
-        "Mixed: only Bay of Fundy | Diurnal: 2/day | Semi: 1/week",
-        "Semi-diurnal: 1/week | Diurnal: 2/week | Mixed: none"
+        "Semi-diurnal tide",
+        "Diurnal tide",
+        "Mixed tide",
+        "Apogean tide"
       ],
       "answer": 0,
       "explanation": "Semi-diurnal (2 highs + 2 lows of similar height/day) is most common; Diurnal = 1 high + 1 low; Mixed (unequal heights) = west coast of North America & many Pacific islands.",
@@ -162,14 +179,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Tides (Spring, Neap & Effects)",
       "page": "FPG p. 110",
       "badge": "BPSC Trap",
-      "text": "When is the distance between the Earth and the Moon MINIMUM (producing unusually high/low tidal ranges), and what are the rising vs falling tide intervals called (NCERT Exercise)?",
+      "text": "What is the position of the Moon when its distance from Earth is MINIMUM (causing unusually high tidal ranges)?",
       "options": [
-        "Aphelion | Rising = Gyre; Falling = Ebb",
-        "Apogee | Rising = Surge; Falling = Drift",
-        "Perihelion | Rising = Ebb; Falling = Flow",
-        "Perigee | Rising = Flow/Flood; Falling = Ebb"
+        "Aphelion",
+        "Perigee",
+        "Perihelion",
+        "Apogee"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Moon–Earth closest = Perigee (greater tidal range), farthest = Apogee (lower range). Sun–Earth closest = Perihelion (3 Jan, greater range), farthest = Aphelion (4 July, lower range). Rising = Flow/Flood; Falling = Ebb.",
       "hook": "Moon closest = Perigee (high range) · Sun closest = Perihelion (3 Jan) | Fall=Ebb · Rise=Flow."
     },
@@ -179,14 +196,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Tides (Spring, Neap & Effects)",
       "page": "FPG p. 109",
       "badge": "Conceptual",
-      "text": "How do coastline shape and shelf width affect tidal magnitude, and which two ecological/economic benefits do tides provide to harbours?",
+      "text": "Which coastal landform geometry magnifies the height and magnitude of incoming ocean tides?",
       "options": [
-        "Wide shelves & funnel bays amplify; aid ships & desilting",
-        "Narrow shelves amplify tides; block navigation & add silt",
-        "Mid-ocean islands have highest tides; stop estuary flushing",
-        "Vertical tidal forces exceed horizontal ones in open seas"
+        "Isolated mid-ocean coral islands",
+        "Steep narrow volcanic sea cliffs",
+        "Deep abyssal subduction trenches",
+        "Funnel-shaped bays and wide shelves"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Horizontal tide-generating forces matter more than vertical ones; wide shelves & funnel bays amplify tides (e.g., Bay of Fundy). Tides aid navigation over shallow bars, desilt estuaries, and generate tidal power (Canada, France, Russia, China, Durgaduani in Sundarbans).",
       "hook": "Wide shelves & funnel bays = High tides | Benefits = Navigation over bars + Desilting + Tidal power."
     },
@@ -213,14 +230,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Ocean Currents & Gyres",
       "page": "FPG p. 111",
       "badge": "BPSC Trap",
-      "text": "In MIDDLE AND HIGHER LATITUDES of the Northern Hemisphere, which coasts of continents are bordered by WARM currents vs COLD currents?",
+      "text": "In the middle and higher latitudes of the Northern Hemisphere, which continental coasts are bordered by WARM ocean currents?",
       "options": [
-        "Both west and east coasts have warm ocean currents",
-        "Both west and east coasts have cold ocean currents",
-        "West coasts have warm currents; east coasts have cold",
-        "West coasts have cold currents; east coasts have warm"
+        "Polar coasts",
+        "Southern coasts",
+        "Eastern coasts",
+        "Western coasts"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Huge UPSC/BPSC trap! In low/subtropical latitudes: West coast = COLD, East coast = WARM. In mid/high latitudes (NH): it REVERSES — West coast = WARM (North Atlantic Drift, Alaska Current → mild winters), East coast = COLD (Labrador, Oyashio)!",
       "hook": "Current Coast Rule: Tropics (W=Cold, E=Warm) | High Lat NH REVERSES (W=Warm, E=Cold)!"
     },
@@ -233,11 +250,11 @@ window.BPSC_CHAPTERS.push({
       "text": "From NCERT Fig. 13.3 (Major Ocean Currents), which set contains ONLY COLD ocean currents?",
       "options": [
         "Kuroshio, Labrador, Canary, Agulhas",
-        "Gulf Stream, Kuroshio, Agulhas, Brazil",
         "Labrador, Canary, Benguela, Oyashio",
+        "Gulf Stream, Kuroshio, Agulhas, Brazil",
         "Gulf Stream, California, Peru, Brazil"
       ],
-      "answer": 2,
+      "answer": 1,
       "explanation": "Cold currents (Fig. 13.3): Atlantic = Labrador, Canary, Benguela, Falkland; Pacific = California, Peru/Humboldt, Oyashio; Indian = West Australian. Warm currents: Gulf Stream, North Atlantic Drift, Brazil, Kuroshio, Alaska, East Australian, Agulhas.",
       "hook": "Cold Currents = Labrador, Canary, Benguela, Falkland, California, Peru, Oyashio, W. Australian."
     },
@@ -264,14 +281,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Ocean Currents & Gyres",
       "page": "FPG p. 112",
       "badge": "Conceptual",
-      "text": "What climate pattern do cold currents create along tropical/subtropical WEST coasts (e.g., Atacama/Namib) versus warm currents along tropical/subtropical EAST coasts?",
+      "text": "What coastal climate pattern do cold ocean currents create along tropical and subtropical WEST coasts (such as Atacama and Namib)?",
       "options": [
-        "Cold W. coasts: fog & aridity | Warm E. coasts: warm & rainy",
-        "Both cold W. and warm E. currents create polar tundra",
-        "Ocean currents have zero impact on coastal precipitation",
-        "Cold W. coasts: rainforests | Warm E. coasts: hot deserts"
+        "Perennial polar tundra ice",
+        "Heavy equatorial rainforests",
+        "Fog and pronounced aridity",
+        "Seasonal monsoon downpours"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "NCERT p. 112: Tropical/subtropical west coasts (cold currents) are cool, foggy, and arid (deserts); east coasts (warm currents, western margins of subtropical anticyclones) are warm and rainy.",
       "hook": "Tropics: Cold W-coast = Fog + Arid Desert | Warm E-coast = Warm + Rainy."
     },
@@ -281,14 +298,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Ocean Currents & Gyres",
       "page": "FPG p. 111",
       "badge": "Conceptual",
-      "text": "What is the circulation direction of major mid-latitude ocean Gyres, and which ocean's currents reverse seasonally under monsoon winds?",
+      "text": "Which ocean's surface currents reverse their direction seasonally under the influence of monsoon winds?",
       "options": [
-        "Strictly east-to-west | Arctic Ocean reverses",
-        "Anticlockwise in NH, clockwise in SH | Atlantic",
-        "Anticyclonic mid-lat | N. Indian Ocean reverses",
-        "Cyclonic mid-lat | Pacific Ocean reverses"
+        "North Pacific Ocean",
+        "South Atlantic Ocean",
+        "Arctic Ocean",
+        "Northern Indian Ocean"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Mid-latitude oceanic circulation mirrors atmospheric anticyclones (clockwise in NH, anticlockwise in SH); high latitudes are cyclonic; monsoon regions (N. Indian Ocean) follow seasonal monsoon wind reversal.",
       "hook": "Mid-lat Gyres = Anticyclonic (CW in NH, ACW in SH) | N. Indian Ocean = Monsoon-reversed."
     }

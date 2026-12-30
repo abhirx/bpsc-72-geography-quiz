@@ -45,12 +45,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Geography is concerned with three sets of questions: \"What?\", \"Where?\", and \"Why?\". Which question elevated Geography into a scientific discipline?",
       "options": [
-        "Where? (location of features)",
-        "When? (chronological dating)",
+        "Why? (causal explanation)",
         "What? (pattern identification)",
-        "Why? (causal explanation)"
+        "When? (chronological dating)",
+        "Where? (location of features)"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "\"What?\" and \"Where?\" only gave inventorised information (popular in the colonial period). Adding \"Why?\"—explaining causal relationships between features and processes—made Geography a scientific discipline.",
       "hook": "What + Where = Colonial inventory; WHY = Scientific Geography."
     },
@@ -60,14 +60,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Core Concepts & Questions",
       "page": "FPG p. 4",
       "badge": "Conceptual",
-      "text": "How does NCERT contrast the core synthesis attempted by Geography versus History?",
+      "text": "According to NCERT Class XI Geography, what type of synthesis does Geography primarily attempt (in contrast to History's temporal synthesis)?",
       "options": [
-        "Geography: physical space; History: human culture",
-        "Geography: temporal only; History: temporal only",
-        "Geography: spatial synthesis; History: temporal synthesis",
-        "Geography: temporal synthesis; History: spatial synthesis"
+        "Temporal synthesis",
+        "Regional synthesis",
+        "Cultural synthesis",
+        "Spatial synthesis"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Geography is a discipline of spatial synthesis (integrating phenomena over space), whereas History attempts temporal synthesis (integrating events over time).",
       "hook": "Geography = Spatial synthesis | History = Temporal synthesis."
     },
@@ -79,12 +79,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In geographical studies, why is \"time\" treated as the fourth dimension?",
       "options": [
-        "Earth rotates on its axis every 24 hours",
-        "Latitude, longitude, and altitude stay fixed",
         "Space can be converted into time and vice versa",
-        "Historical geography relies exclusively on maps"
+        "Latitude, longitude, and altitude stay fixed",
+        "Historical geography relies exclusively on maps",
+        "Earth rotates on its axis every 24 hours"
       ],
-      "answer": 2,
+      "answer": 0,
       "explanation": "Distance (e.g., 1,500 km) can be expressed as 2 hours by plane or 17 hours by fast train; every geographical phenomenon also evolves temporally, making time the fourth dimension.",
       "hook": "4th dimension in Geography = Time (space ↔ travel time)."
     },
@@ -96,12 +96,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Which phrase best captures the study of variations in physical and cultural phenomena across the Earth's surface?",
       "options": [
-        "Areal differentiation",
         "Temporal stratification",
         "Spatial isolation",
-        "Environmental determinism"
+        "Environmental determinism",
+        "Areal differentiation"
       ],
-      "answer": 0,
+      "answer": 3,
       "explanation": "Because physical and cultural phenomena vary over space, Geography was logically perceived as the study of areal differentiation—and the causal associations behind those variations.",
       "hook": "Areal differentiation = variations in phenomena over space (Hartshorne)."
     },
@@ -128,31 +128,48 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Core Concepts & Questions",
       "page": "FPG p. 4",
       "badge": "Core Fact",
-      "text": "In spatial organisation through transport and communication networks, what do \"links\" and \"nodes\" refer to?",
+      "text": "In spatial organisation through transport and communication networks, what do 'nodes' represent?",
       "options": [
-        "Links = settlements; Nodes = river valleys",
-        "Links = latitudes; Nodes = longitudes",
-        "Links = routes; Nodes = human settlements",
-        "Links = markets; Nodes = mountain passes"
+        "River valleys",
+        "Mountain passes",
+        "Transport routes",
+        "Human settlements"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Space gets organised via transport and communication networks where links represent routes and nodes represent settlements of all types and hierarchies.",
       "hook": "Spatial organisation: Links = Routes | Nodes = Settlements."
     },
     {
-      "id": "fpg01_q8",
+      "id": "fpg01_q8_a",
       "cat": "approaches",
       "catLabel": "Approaches & Scholars",
       "page": "FPG p. 6",
       "badge": "BPSC Trap",
-      "text": "Who introduced the Systematic Geography approach, and who developed the Regional Geography approach?",
+      "text": "Who introduced the Systematic Geography approach?",
       "options": [
-        "Systematic: Alexander von Humboldt | Regional: Karl Ritter",
-        "Systematic: Eratosthenes | Regional: Ptolemy",
-        "Systematic: Karl Ritter | Regional: Alexander von Humboldt",
-        "Systematic: Richard Hartshorne | Regional: Alfred Hettner"
+        "Alexander von Humboldt",
+        "Karl Ritter",
+        "Richard Hartshorne",
+        "Alfred Hettner"
       ],
       "answer": 0,
+      "explanation": "Alexander von Humboldt (German, 1769–1859) introduced the Systematic (general) geography approach, while his contemporary Karl Ritter (German, 1779–1859) developed the Regional geography approach.",
+      "hook": "Systematic = Humboldt | Regional = Ritter (both German contemporaries)."
+    },
+    {
+      "id": "fpg01_q8_b",
+      "cat": "approaches",
+      "catLabel": "Approaches & Scholars",
+      "page": "FPG p. 6",
+      "badge": "BPSC Trap",
+      "text": "Who developed the Regional Geography approach?",
+      "options": [
+        "Alexander von Humboldt",
+        "Karl Ritter",
+        "Eratosthenes",
+        "Ptolemy"
+      ],
+      "answer": 1,
       "explanation": "Alexander von Humboldt (German, 1769–1859) introduced the Systematic (general) geography approach, while his contemporary Karl Ritter (German, 1779–1859) developed the Regional geography approach.",
       "hook": "Systematic = Humboldt | Regional = Ritter (both German contemporaries)."
     },
@@ -162,14 +179,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Approaches & Scholars",
       "page": "FPG p. 6",
       "badge": "Conceptual",
-      "text": "How does the Systematic approach differ from the Regional approach in studying a phenomenon like natural vegetation?",
+      "text": "In the Systematic approach to studying Geography, how is a phenomenon such as natural vegetation examined?",
       "options": [
-        "Systematic: one phenomenon globally; Regional: all phenomena in one region",
-        "Systematic: ignores physical aspects; Regional: ignores human aspects",
-        "Systematic: qualitative analysis; Regional: purely mathematical analysis",
-        "Systematic: one region holistically; Regional: one phenomenon globally"
+        "Physical landforms are excluded in favour of cultural traits alone",
+        "Historical timelines are prioritised over spatial distribution",
+        "One phenomenon is studied worldwide first to identify typologies",
+        "One region is selected first and all its features are studied together"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "In the Systematic approach, a phenomenon (e.g., natural vegetation) is studied worldwide to delimit typologies (equatorial, monsoon, etc.). In the Regional approach, all phenomena within a region are studied holistically.",
       "hook": "Systematic = 1 phenomenon worldwide | Regional = all phenomena in 1 region."
     },
@@ -181,12 +198,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Who defined Geography as being \"concerned with the description and explanation of the areal differentiation of the earth's surface\"?",
       "options": [
+        "Richard Hartshorne",
         "Alfred Hettner",
-        "Eratosthenes",
         "Karl Ritter",
-        "Richard Hartshorne"
+        "Eratosthenes"
       ],
-      "answer": 3,
+      "answer": 0,
       "explanation": "Richard Hartshorne defined Geography as the description and explanation of areal differentiation of the Earth's surface. Hettner defined it as studying \"the differences of phenomena usually related in different parts of the earth's surface.\"",
       "hook": "Areal differentiation definition = Richard Hartshorne (p. 9 box)."
     },
@@ -215,12 +232,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Under the Systematic approach, which four sub-branches make up Physical Geography?",
       "options": [
-        "Plant Geography, Zoo Geography, Ecology, Environmental Geography",
-        "Geomorphology, Climatology, Hydrology, Soil Geography",
         "Geology, Meteorology, Pedology, Sociology",
-        "Cartography, GIS, Remote Sensing, GPS"
+        "Cartography, GIS, Remote Sensing, GPS",
+        "Geomorphology, Climatology, Hydrology, Soil Geography",
+        "Plant Geography, Zoo Geography, Ecology, Environmental Geography"
       ],
-      "answer": 1,
+      "answer": 2,
       "explanation": "Physical Geography under the systematic approach consists of Geomorphology (landforms), Climatology (atmosphere/climate), Hydrology (water realm), and Soil Geography (soil formation/types).",
       "hook": "Physical Geography 4 pillars: Geomorphology · Climatology · Hydrology · Soil."
     },
@@ -232,12 +249,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which of the following is NOT one of the four branches under the Regional Approach (Fig. 1.3)?",
       "options": [
-        "Regional Development & Regional Analysis",
         "Regional Studies / Area Studies (Macro, Meso, Micro)",
-        "Regional Planning (Rural & Urban)",
-        "Geomorphology and Climatology"
+        "Geomorphology and Climatology",
+        "Regional Development & Regional Analysis",
+        "Regional Planning (Rural & Urban)"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "The four branches under the Regional Approach are Regional Studies/Area Studies, Regional Planning, Regional Development, and Regional Analysis. Geomorphology and Climatology belong to Systematic Physical Geography.",
       "hook": "Regional Approach = Studies · Planning · Development · Analysis."
     },
@@ -249,12 +266,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Geo-informatics—listed under Methods and Techniques common to all branches of Geography—comprises which technologies?",
       "options": [
-        "Seismology, Pedology, and Botany",
-        "Hydrology, Glaciology, and Meteorology",
         "Cartography, Demography, and Ethnography",
-        "Remote Sensing, GIS, and GPS"
+        "Hydrology, Glaciology, and Meteorology",
+        "Remote Sensing, GIS, and GPS",
+        "Seismology, Pedology, and Botany"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Under Methods & Techniques (Cartography, Quantitative Techniques, Field Survey, Geo-informatics), Geo-informatics includes Remote Sensing, GIS (Geographic Information System), and GPS.",
       "hook": "Geo-informatics = Remote Sensing + GIS + GPS."
     },
@@ -281,12 +298,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Core Concepts & Questions",
       "page": "FPG p. 5",
       "badge": "Mapping",
-      "text": "According to NCERT Ch. 1, how did India's physical geography shape its historical contacts with the outside world?",
+      "text": "According to NCERT Ch. 1, which physical feature of India historically provided overland routes to migrants and invaders from Central Asia?",
       "options": [
-        "Himalayan passes gave Central Asian links; coasts aided sea trade",
-        "Himalayas completely blocked all overland migration and trade",
-        "Western deserts alone connected India to Europe and Africa",
-        "Oceanic expanse kept India isolated from European contact"
+        "Himalayan mountain passes",
+        "Thar Desert sand dunes",
+        "Western Ghats escarpments",
+        "Deccan lava plateaus"
       ],
       "answer": 0,
       "explanation": "The Himalayas provided protection while passes enabled Central Asian contacts; the long coastline enabled maritime trade with East/SE Asia, Europe, and Africa, and later European navigation enabled colonisation.",

@@ -292,7 +292,7 @@
         <div class="brand-icon">G</div>
         <div>
           <div class="brand-title">BPSC 72nd Geography</div>
-          <div class="brand-sub">NCERT Class XI (Physical &amp; India) · SRS &amp; Exam Hub</div>
+          <div class="brand-sub">NCERT Class XI (Physical &amp; India) · SRS &amp; Exam Hub · v7</div>
         </div>
       </div>
       <div class="row">
@@ -434,7 +434,7 @@
 
         <div class="nav-footer">
           <button id="btn-prev" type="button" class="btn" style="padding:10px 14px;">← Prev</button>
-          <button id="btn-next" type="button" class="btn btn-dark" style="padding:10px 18px;">Next →</button>
+          <span id="auto-next-hint" style="font-size:12px;font-weight:600;color:var(--muted);"></span>
         </div>
       </article>
     </section>
@@ -600,29 +600,29 @@
   </div>
 
   <!-- Load NCERT Class XI Geography Chapter Data Files -->
-  <script src="data/fpg_ch01_discipline.js"></script>
-  <script src="data/fpg_ch02_earth_origin.js"></script>
-  <script src="data/fpg_ch03_interior.js"></script>
-  <script src="data/fpg_ch04_oceans_continents.js"></script>
-  <script src="data/fpg_ch05_geomorphic.js"></script>
-  <script src="data/fpg_ch06_landforms.js"></script>
-  <script src="data/fpg_ch07_atmosphere.js"></script>
-  <script src="data/fpg_ch08_solar_heat.js"></script>
-  <script src="data/fpg_ch09_circulation.js"></script>
-  <script src="data/fpg_ch10_water_atm.js"></script>
-  <script src="data/fpg_ch11_world_climate.js"></script>
-  <script src="data/fpg_ch12_oceans.js"></script>
-  <script src="data/fpg_ch13_ocean_movements.js"></script>
-  <script src="data/fpg_ch14_biodiversity.js"></script>
-  <script src="data/ipe_ch01_location.js"></script>
-  <script src="data/ipe_ch02_physiography.js"></script>
-  <script src="data/ipe_ch03_drainage.js"></script>
-  <script src="data/ipe_ch04_climate.js"></script>
-  <script src="data/ipe_ch05_vegetation.js"></script>
-  <script src="data/ipe_ch06_hazards.js"></script>
-  <script src="data/pyq_ch21_upsc_statement_traps.js"></script>
-  <script src="data/pyq_ch22_india_mapping_lakes_soils.js"></script>
-  <script src="data/pyq_ch23_bihar_special_geo.js"></script>
+  <script src="data/fpg_ch01_discipline.js?v=7"></script>
+  <script src="data/fpg_ch02_earth_origin.js?v=7"></script>
+  <script src="data/fpg_ch03_interior.js?v=7"></script>
+  <script src="data/fpg_ch04_oceans_continents.js?v=7"></script>
+  <script src="data/fpg_ch05_geomorphic.js?v=7"></script>
+  <script src="data/fpg_ch06_landforms.js?v=7"></script>
+  <script src="data/fpg_ch07_atmosphere.js?v=7"></script>
+  <script src="data/fpg_ch08_solar_heat.js?v=7"></script>
+  <script src="data/fpg_ch09_circulation.js?v=7"></script>
+  <script src="data/fpg_ch10_water_atm.js?v=7"></script>
+  <script src="data/fpg_ch11_world_climate.js?v=7"></script>
+  <script src="data/fpg_ch12_oceans.js?v=7"></script>
+  <script src="data/fpg_ch13_ocean_movements.js?v=7"></script>
+  <script src="data/fpg_ch14_biodiversity.js?v=7"></script>
+  <script src="data/ipe_ch01_location.js?v=7"></script>
+  <script src="data/ipe_ch02_physiography.js?v=7"></script>
+  <script src="data/ipe_ch03_drainage.js?v=7"></script>
+  <script src="data/ipe_ch04_climate.js?v=7"></script>
+  <script src="data/ipe_ch05_vegetation.js?v=7"></script>
+  <script src="data/ipe_ch06_hazards.js?v=7"></script>
+  <script src="data/pyq_ch21_upsc_statement_traps.js?v=7"></script>
+  <script src="data/pyq_ch22_india_mapping_lakes_soils.js?v=7"></script>
+  <script src="data/pyq_ch23_bihar_special_geo.js?v=7"></script>
 
   <script>
     const CHAPTERS = window.BPSC_CHAPTERS || [];
@@ -663,6 +663,7 @@
       timerSec: 0,
       qSec: 0,
       timerHandle: null,
+      autoAdvanceHandle: null,
       customCount: 20,
       customMode: 'exam'
     };
@@ -766,7 +767,24 @@
       }).map(q => q.id);
     }
 
+    function clearAutoAdvance() {
+      if (session.autoAdvanceHandle) { clearTimeout(session.autoAdvanceHandle); session.autoAdvanceHandle = null; }
+      const hint = document.getElementById('auto-next-hint');
+      if (hint) hint.textContent = '';
+    }
+
+    function advanceNext() {
+      clearAutoAdvance();
+      if (session.view !== 'quiz') return;
+      if (session.idx < getSessionQs().length - 1) {
+        session.idx++; session.qSec = 0; session.pendingConf = 'sure'; renderQuiz();
+      } else {
+        session.submitted = true; setView('summary');
+      }
+    }
+
     function stopTimer() {
+      clearAutoAdvance();
       if (session.timerHandle) { clearInterval(session.timerHandle); session.timerHandle = null; }
     }
 
@@ -945,6 +963,7 @@
           b.className = session.activeCat === cat.id ? 'cat-pill active' : 'cat-pill';
           b.textContent = `${cat.label} (${cnt})`;
           b.addEventListener('click', () => {
+            clearAutoAdvance();
             session.activeCat = cat.id;
             session.qIds = (cat.id === 'all' ? session.chapterObj.questions : session.chapterObj.questions.filter(q => q.cat === cat.id)).map(q => q.id);
             session.idx = 0;
@@ -977,7 +996,7 @@
             d.className = 'pal-flag';
             btn.appendChild(d);
           }
-          btn.addEventListener('click', () => { session.idx = i; session.qSec = 0; renderQuiz(); });
+          btn.addEventListener('click', () => { clearAutoAdvance(); session.idx = i; session.qSec = 0; renderQuiz(); });
           grid.appendChild(btn);
         });
       }
@@ -1056,19 +1075,26 @@
       } else { fb.classList.add('hidden'); }
 
       document.getElementById('btn-prev').disabled = session.idx === 0;
-      document.getElementById('btn-next').textContent = session.idx === qs.length - 1 ? 'Summary →' : 'Next →';
     }
 
     function handleAnswer(q, optIdx) {
       if (session.mode === 'practice' && store.answers[q.id] !== undefined) return;
       if (session.mode === 'exam' && session.submitted) return;
+      clearAutoAdvance();
       const conf = session.pendingConf || 'sure';
+      const isRight = optIdx === q.answer;
       store.answers[q.id] = optIdx;
       if (!store.firstAttempted[q.id]) store.firstAttempted[q.id] = todayKey();
       store.confidence[q.id] = conf;
-      updateSRS(q.id, optIdx === q.answer, conf);
+      updateSRS(q.id, isRight, conf);
       saveStore();
       renderQuiz();
+      if (!session.submitted) {
+        const delayMs = session.mode === 'exam' ? 600 : (isRight ? 1500 : 2200);
+        const hint = document.getElementById('auto-next-hint');
+        if (hint) hint.textContent = session.idx < getSessionQs().length - 1 ? 'Next question…' : 'Opening summary…';
+        session.autoAdvanceHandle = setTimeout(() => { advanceNext(); }, delayMs);
+      }
     }
 
     function renderSummary() {
@@ -1490,13 +1516,11 @@
       saveStore(); renderQuiz();
     });
     document.getElementById('btn-prev').addEventListener('click', () => {
+      clearAutoAdvance();
       if (session.idx > 0) { session.idx--; session.qSec = 0; session.pendingConf = 'sure'; renderQuiz(); }
     });
-    document.getElementById('btn-next').addEventListener('click', () => {
-      if (session.idx < getSessionQs().length - 1) { session.idx++; session.qSec = 0; session.pendingConf = 'sure'; renderQuiz(); }
-      else { session.submitted = true; setView('summary'); }
-    });
     document.getElementById('btn-finish').addEventListener('click', () => {
+      clearAutoAdvance();
       session.submitted = true; setView('summary');
     });
     document.getElementById('btn-back-to-quiz').addEventListener('click', () => setView('quiz'));
@@ -1589,15 +1613,23 @@
       if (!q) return;
       const map = { a: 0, b: 1, c: 2, d: 3, '1': 0, '2': 1, '3': 2, '4': 3 };
       if (key in map) handleAnswer(q, map[key]);
-      else if (e.key === 'ArrowRight' || e.key === 'Enter') document.getElementById('btn-next').click();
+      else if (e.key === 'ArrowRight' || e.key === 'Enter') advanceNext();
       else if (e.key === 'ArrowLeft') document.getElementById('btn-prev').click();
       else if (key === 'f') document.getElementById('btn-flag').click();
       else if (key === 'g') { session.pendingConf = session.pendingConf === 'guess' ? 'sure' : 'guess'; renderQuiz(); }
     });
 
-    // Register Offline Service Worker
+    // Register Offline Service Worker with auto-reload on update
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
+      let swReloading = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (swReloading) return;
+        swReloading = true;
+        location.reload();
+      });
+      navigator.serviceWorker.register('./sw.js?v=7').then((reg) => {
+        reg.update().catch(() => {});
+      }).catch(() => {});
     }
 
     loadStore();

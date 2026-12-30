@@ -30,14 +30,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Sources & Gravity",
       "page": "FPG p. 18",
       "badge": "Numerical",
-      "text": "What is the approximate radius of the Earth, and what depth has the deepest drill at Kola (Arctic Ocean) reached?",
+      "text": "What depth has the world's deepest drill at Kola in the Arctic Ocean reached (cited in NCERT)?",
       "options": [
-        "Radius: 6,378 km | Kola drill: 12 km",
-        "Radius: 6,378 km | Kola drill: 4 km",
-        "Radius: 2,900 km | Kola drill: 12 km",
-        "Radius: 6,378 km | Kola drill: 30 km"
+        "4 km",
+        "12 km",
+        "30 km",
+        "42 km"
       ],
-      "answer": 0,
+      "answer": 1,
       "explanation": "Earth's radius is ~6,378 km. South African gold mines reach 3–4 km, while the deepest drill at Kola (Arctic Ocean) reached 12 km.",
       "hook": "Earth radius = 6,378 km | SA gold mines = 3–4 km | Kola drill = 12 km."
     },
@@ -51,10 +51,10 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Gravitational anomaly",
         "Meteors",
-        "Earthquake waves",
-        "Volcanic eruptions"
+        "Volcanic eruptions",
+        "Earthquake waves"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Direct sources are surface/mining rocks, deep ocean drilling projects (DODP/IODP), and volcanic eruptions. Earthquake waves, meteors, gravity, and magnetic surveys are indirect sources.",
       "hook": "Direct sources = Mining + Drilling + Volcanoes (Meteors & Quakes = Indirect!)."
     },
@@ -66,12 +66,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why is gravitational force (g) greater near the poles and less at the equator?",
       "options": [
+        "Polar regions have thicker oceanic basalt crust",
         "Vast oceans cover most of the equatorial belt",
         "Earth's magnetic field peaks near the equator",
-        "Equatorial surface lies farther from Earth's centre",
-        "Polar regions have thicker oceanic basalt crust"
+        "Equatorial surface lies farther from Earth's centre"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Earth bulges at the equator, making the equatorial surface farther from Earth's centre than the poles; hence g is higher at poles and lower at the equator. Local deviations from expected g are called gravity anomalies.",
       "hook": "Gravity g: Poles > Equator (equator is farther from Earth's centre)."
     },
@@ -81,12 +81,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Earthquakes & Shadow Zones",
       "page": "FPG p. 19",
       "badge": "Core Fact",
-      "text": "In an earthquake, what is the difference between the Focus (Hypocentre) and the Epicentre?",
+      "text": "In an earthquake, what is the 'Epicentre'?",
       "options": [
-        "Focus is on the crust; Epicentre stops S-waves",
-        "Focus is underground origin; Epicentre is surface above it",
-        "Both lie directly on the surface along a fault line",
-        "Focus lies on the surface; Epicentre is in the core"
+        "Underground point where seismic energy is released",
+        "Surface point directly above the underground focus",
+        "Zone beyond 105° where S-waves are not recorded",
+        "Boundary separating Earth's crust from the mantle"
       ],
       "answer": 1,
       "explanation": "Energy is released along a fault at the focus (hypocentre) inside the lithosphere (up to 200 km depth); the epicentre is the surface point directly above it, first to experience the waves.",
@@ -117,29 +117,46 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Which earthquake waves arrive last on a seismograph and are considered the most destructive?",
       "options": [
-        "Body waves",
         "S-waves",
         "P-waves",
-        "Surface waves"
+        "Surface waves",
+        "Body waves"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "Body waves interact with surface rocks to generate Surface waves, which arrive last on the seismograph and cause the greatest rock displacement and structural collapse.",
       "hook": "Most destructive & last to arrive = Surface waves."
     },
     {
-      "id": "fpg03_q7",
+      "id": "fpg03_q7_a",
       "cat": "quakes",
       "catLabel": "Earthquakes & Shadow Zones",
       "page": "FPG p. 20",
       "badge": "Mapping",
-      "text": "What are the angular shadow zones (from the epicentre) for P-waves and S-waves respectively?",
+      "text": "Which angular zone from the earthquake epicentre forms the P-wave shadow zone?",
       "options": [
-        "Both share identical shadow zones of 105°–145°",
-        "P-wave: beyond 105° | S-wave: 105°–145°",
-        "P-wave: 105°–145° | S-wave: beyond 105°",
-        "P-wave: 90°–120° | S-wave: beyond 145°"
+        "105° to 145°",
+        "105° to 180°",
+        "145° to 180°",
+        "90° to 120°"
       ],
-      "answer": 2,
+      "answer": 0,
+      "explanation": "Seismographs within 105° record both P and S waves. Beyond 145°, only P-waves arrive. Thus 105°–145° is the P-wave shadow zone, while the entire zone beyond 105° (>40% of Earth's surface) is the S-wave shadow zone—proving the outer core is liquid!",
+      "hook": "Shadow Zones: P-wave = 105°–145° band | S-wave = entire >105° (>40% Earth)."
+    },
+    {
+      "id": "fpg03_q7_b",
+      "cat": "quakes",
+      "catLabel": "Earthquakes & Shadow Zones",
+      "page": "FPG p. 20",
+      "badge": "Mapping",
+      "text": "Which angular zone from the earthquake epicentre forms the S-wave shadow zone?",
+      "options": [
+        "Entire zone beyond 145°",
+        "90° to 120°",
+        "105° to 145°",
+        "Entire zone beyond 105°"
+      ],
+      "answer": 3,
       "explanation": "Seismographs within 105° record both P and S waves. Beyond 145°, only P-waves arrive. Thus 105°–145° is the P-wave shadow zone, while the entire zone beyond 105° (>40% of Earth's surface) is the S-wave shadow zone—proving the outer core is liquid!",
       "hook": "Shadow Zones: P-wave = 105°–145° band | S-wave = entire >105° (>40% Earth)."
     },
@@ -149,14 +166,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Earthquakes & Shadow Zones",
       "page": "FPG p. 21",
       "badge": "BPSC Trap",
-      "text": "Compare the Richter Scale and the Mercalli Scale for measuring earthquakes:",
+      "text": "Which earthquake scale measures the visible intensity of damage on a scale of 1 to 12?",
       "options": [
-        "Both scales measure only seismic energy released",
-        "Richter: magnitude (0–10); Mercalli: intensity (1–12)",
-        "Richter: Italian scale; Mercalli: American scale",
-        "Richter: intensity (1–12); Mercalli: magnitude (0–10)"
+        "Saffir-Simpson Scale",
+        "Richter Scale",
+        "Beaufort Scale",
+        "Mercalli Scale"
       ],
-      "answer": 1,
+      "answer": 3,
       "explanation": "The Richter scale measures magnitude (energy released, 0–10). The Mercalli scale (named after Italian seismologist Mercalli) measures intensity (visible damage, 1–12).",
       "hook": "Richter = Magnitude/Energy (0–10) | Mercalli = Intensity/Damage (1–12)."
     },
@@ -166,12 +183,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Crust, Mantle & Core",
       "page": "FPG p. 22",
       "badge": "Numerical",
-      "text": "What is the mean thickness of the oceanic crust, continental crust, and continental crust under the Himalayas respectively?",
+      "text": "What is the approximate mean thickness of the oceanic crust compared to the ~30 km continental crust?",
       "options": [
-        "Oceanic: 5 km | Continental: 30 km | Himalayas: up to 70 km",
-        "Oceanic: 15 km | Continental: 50 km | Himalayas: 200 km",
-        "Oceanic: 30 km | Continental: 5 km | Himalayas: 100 km",
-        "Oceanic: 5 km | Continental: 70 km | Himalayas: 400 km"
+        "5 km",
+        "15 km",
+        "30 km",
+        "70 km"
       ],
       "answer": 0,
       "explanation": "Oceanic crust is thinner (mean 5 km) than continental crust (~30 km), which thickens to ~70 km under major mountain systems like the Himalayas.",
@@ -183,14 +200,14 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Crust, Mantle & Core",
       "page": "FPG p. 22",
       "badge": "Core Fact",
-      "text": "The Mantle extends from Moho's discontinuity to a depth of how many kilometres, and what is its weak upper magma-source zone called?",
+      "text": "What is the weak upper portion of Earth's mantle (extending up to 400 km) that serves as the main source of magma called?",
       "options": [
-        "2,900 km | Asthenosphere (up to 400 km)",
-        "2,900 km | Nife layer (up to 400 km)",
-        "1,500 km | Asthenosphere (up to 100 km)",
-        "6,378 km | Lithosphere (up to 200 km)"
+        "Mesosphere",
+        "Lithosphere",
+        "Asthenosphere",
+        "Barysphere"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "The Mantle extends from Moho's discontinuity down to 2,900 km. Its upper weak portion—the Asthenosphere (astheno = weak, extending up to 400 km)—is the main source of magma.",
       "hook": "Mantle: Moho → 2,900 km | Asthenosphere (weak, magma source) = up to 400 km."
     },
@@ -202,12 +219,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Which layers make up the \"Lithosphere\", and what is its thickness range (NCERT Exercise)?",
       "options": [
-        "Upper and lower mantle (400–2,900 km)",
-        "Continental crust only (5–70 km)",
         "Crust and outer core (0–2,900 km)",
-        "Crust and uppermost mantle (10–200 km)"
+        "Upper and lower mantle (400–2,900 km)",
+        "Crust and uppermost mantle (10–200 km)",
+        "Continental crust only (5–70 km)"
       ],
-      "answer": 3,
+      "answer": 2,
       "explanation": "The lithosphere comprises the crust plus the uppermost solid part of the mantle, with thickness ranging from 10 to 200 km. All natural earthquakes occur in the lithosphere.",
       "hook": "Lithosphere = Crust + Uppermost Mantle (10–200 km) — NOT crust alone!"
     },
@@ -217,12 +234,12 @@ window.BPSC_CHAPTERS.push({
       "catLabel": "Crust, Mantle & Core",
       "page": "FPG p. 23",
       "badge": "Core Fact",
-      "text": "What is the physical state and composition of Earth's Outer Core and Inner Core (below 2,900 km)?",
+      "text": "What is the physical state of Earth's Outer Core (below 2,900 km) as revealed by S-wave shadow zones?",
       "options": [
-        "Outer: liquid | Inner: solid | Nickel & Iron",
-        "Outer: solid | Inner: solid | Magnesium & Silicon",
-        "Outer: solid | Inner: liquid | Silica & Aluminium",
-        "Outer: liquid | Inner: liquid | Basalt & Granite"
+        "Liquid",
+        "Solid",
+        "Semi-solid",
+        "Gaseous"
       ],
       "answer": 0,
       "explanation": "Below the core–mantle boundary (2,900 km), the outer core is liquid (blocking S-waves) while the inner core is solid; composed mainly of heavy nickel and iron (Nife layer).",
@@ -238,10 +255,10 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Mid-Ocean Ridge Volcano",
         "Caldera",
-        "Shield Volcano",
-        "Composite Volcano"
+        "Composite Volcano",
+        "Shield Volcano"
       ],
-      "answer": 2,
+      "answer": 3,
       "explanation": "Shield volcanoes (e.g., Hawaii) erupt fluid basalt with low explosivity (unless water enters the vent), creating broad, gentle slopes.",
       "hook": "Shield Volcano = Fluid basalt + gentle slope + Hawaii."
     },
@@ -253,12 +270,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which are the most explosive volcanoes on Earth, collapsing inward upon eruption into large depressions rather than building tall cones?",
       "options": [
-        "Shield volcanoes",
-        "Composite volcanoes",
         "Flood basalt provinces",
-        "Calderas"
+        "Calderas",
+        "Shield volcanoes",
+        "Composite volcanoes"
       ],
-      "answer": 3,
+      "answer": 1,
       "explanation": "Calderas are the most explosive volcanoes; their huge, nearby magma chambers cause violent eruptions where the structure collapses on itself.",
       "hook": "Most explosive + collapse depression = Caldera."
     },
@@ -270,12 +287,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which type of volcanic eruption formed the Deccan Traps covering most of the Maharashtra plateau?",
       "options": [
-        "Composite volcanic eruption",
         "Flood Basalt eruption",
+        "Composite volcanic eruption",
         "Caldera collapse eruption",
         "Shield volcanic eruption"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "The Deccan Traps (Maharashtra plateau) are a classic Flood Basalt Province formed by highly fluid basaltic lava flows over 50 m thick extending hundreds of km.",
       "hook": "Deccan Traps (Maharashtra) = Flood Basalt Province."
     },
@@ -287,29 +304,46 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which intrusive volcanic landform—solidifying almost perpendicular to the ground as wall-like structures—is most common in western Maharashtra and served as feeders for the Deccan Traps?",
       "options": [
-        "Batholiths",
         "Dykes",
         "Phacoliths",
+        "Batholiths",
         "Lapoliths"
       ],
-      "answer": 1,
+      "answer": 0,
       "explanation": "Dykes are near-vertical, wall-like intrusive igneous bodies common in western Maharashtra, acting as feeders for the Deccan Trap eruptions.",
       "hook": "Dykes = Vertical wall-like feeders of Deccan Traps (W. Maharashtra)."
     },
     {
-      "id": "fpg03_q17",
+      "id": "fpg03_q17_a",
       "cat": "volcanoes",
       "catLabel": "Volcanoes & Intrusive Forms",
       "page": "FPG p. 25",
       "badge": "BPSC Trap",
-      "text": "Match these intrusive igneous landforms with their exact shapes:\n1. Saucer-shaped, concave to the sky\n2. Wavy mass at base of syncline or top of anticline\n3. Large dome-shaped with level base & pipe conduit\n4. Thick near-horizontal deposit",
+      "text": "Which intrusive igneous landform is saucer-shaped and concave to the sky?",
       "options": [
-        "1-Sill, 2-Dyke, 3-Batholith, 4-Lapolith",
-        "1-Phacolith, 2-Lapolith, 3-Sill, 4-Sheet",
-        "1-Lacolith, 2-Batholith, 3-Lapolith, 4-Dyke",
-        "1-Lapolith, 2-Phacolith, 3-Lacolith, 4-Sill"
+        "Batholith",
+        "Lapolith",
+        "Lacolith",
+        "Phacolith"
       ],
-      "answer": 3,
+      "answer": 1,
+      "explanation": "Lapolith = saucer/concave up; Phacolith = wavy lens in folded syncline/anticline; Lacolith = dome with flat base & pipe (e.g., Karnataka plateau domal granite hills); Sill = thick horizontal (thin = sheet); Batholith = huge cooled magma chamber.",
+      "hook": "LaPo=Saucer · Phaco=Wavy fold · Laco=Dome+pipe (Karnataka) · Sill=Thick horizontal · Dyke=Vertical."
+    },
+    {
+      "id": "fpg03_q17_b",
+      "cat": "volcanoes",
+      "catLabel": "Volcanoes & Intrusive Forms",
+      "page": "FPG p. 25",
+      "badge": "BPSC Trap",
+      "text": "Which intrusive igneous landform occurs as a wavy mass at the base of a syncline or top of an anticline?",
+      "options": [
+        "Phacolith",
+        "Lapolith",
+        "Dyke",
+        "Sill"
+      ],
+      "answer": 0,
       "explanation": "Lapolith = saucer/concave up; Phacolith = wavy lens in folded syncline/anticline; Lacolith = dome with flat base & pipe (e.g., Karnataka plateau domal granite hills); Sill = thick horizontal (thin = sheet); Batholith = huge cooled magma chamber.",
       "hook": "LaPo=Saucer · Phaco=Wavy fold · Laco=Dome+pipe (Karnataka) · Sill=Thick horizontal · Dyke=Vertical."
     },
@@ -321,12 +355,12 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "Approximately how long is the interconnected Mid-Ocean Ridge volcanic system stretching through all the ocean basins?",
       "options": [
-        "More than 70,000 km",
         "More than 150,000 km",
-        "About 40,000 km",
-        "About 15,000 km"
+        "About 15,000 km",
+        "More than 70,000 km",
+        "About 40,000 km"
       ],
-      "answer": 0,
+      "answer": 2,
       "explanation": "NCERT p. 24 notes that the mid-ocean ridge system is more than 70,000 km long across all ocean basins, with frequent eruptions along its central rift.",
       "hook": "Mid-Ocean Ridge system = >70,000 km long (longest mountain chain on Earth)."
     },
