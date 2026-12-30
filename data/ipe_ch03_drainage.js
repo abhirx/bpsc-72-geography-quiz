@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "ipe_ch03_drainage",
   "chapterNumber": 17,
@@ -82,7 +81,7 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Tethys River",
         "Gondwana River",
-        "Shiwalik (Indo-Brahma) River",
+        "Indo-Brahma River",
         "Saraswati River"
       ],
       "answer": 2,
@@ -114,8 +113,8 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Near which glacier in the Kailash range (4,164 m) does the Indus originate, and what is it called in Tibet?",
       "options": [
-        "Bokhar Chu glacier · Singi Khamban",
-        "Chemayungdung glacier · Tsangpo",
+        "Bokhar Chu · Singi Khamban",
+        "Chemayungdung · Tsangpo",
         "Raksas Tal · Langchen Khambab",
         "Verinag spring · Vitasta"
       ],
@@ -216,10 +215,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which of the following are right-bank tributaries of the Indus originating in the Sulaiman Ranges (joining downstream of Attock)?",
       "options": [
-        "Subansiri, Kameng, Manas, and Sankosh",
-        "Khurram, Tochi, Gomal, Viboa, and Sangar",
-        "Chambal, Sind, Betwa, and Ken",
-        "Shyok, Gilgit, Zaskar, and Nubra"
+        "Subansiri, Kameng, Manas & Sankosh",
+        "Khurram, Tochi, Gomal & Sangar",
+        "Chambal, Sind, Betwa & Ken",
+        "Shyok, Gilgit, Zaskar & Nubra"
       ],
       "answer": 1,
       "explanation": "Indus receives Himalayan tributaries (Shyok, Gilgit, Zaskar, Hunza, Nubra, Shigar, Gasting, Dras) in Ladakh, Kabul at Attock, and Sulaiman right-bank tributaries (Khurram, Tochi, Gomal, Viboa, Sangar).",
@@ -233,7 +232,7 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "At which Prayag do the Dhauli Ganga and Vishnu Ganga meet to form the Alaknanda (originating from Satopanth glacier above Badrinath)?",
       "options": [
-        "Vishnu Prayag (Joshimath)",
+        "Vishnu Prayag",
         "Karna Prayag",
         "Rudra Prayag",
         "Devprayag"
@@ -250,10 +249,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Which tributaries join the Alaknanda at Karna Prayag and Rudra Prayag respectively?",
       "options": [
-        "Karna Prayag: Bhagirathi | Rudra Prayag: Pindar",
-        "Karna Prayag: Yamuna | Rudra Prayag: Bhagirathi",
-        "Karna Prayag: Pindar | Rudra Prayag: Mandakini (Kali Ganga)",
-        "Karna Prayag: Mandakini | Rudra Prayag: Dhauli Ganga"
+        "Karna: Bhagirathi | Rudra: Pindar",
+        "Karna: Yamuna | Rudra: Bhagirathi",
+        "Karna: Pindar | Rudra: Mandakini",
+        "Karna: Mandakini | Rudra: Dhauli Ganga"
       ],
       "answer": 2,
       "explanation": "Pindar joins Alaknanda at Karna Prayag, Mandakini (Kali Ganga) joins at Rudra Prayag, and Bhagirathi (from Gangotri/Gaumukh) joins at Devprayag to form the Ganga.",
@@ -285,7 +284,7 @@ window.BPSC_CHAPTERS.push({
       "text": "The Gandak (comprising Kaligandak and Trishulganga) enters the Ganga plain in Champaran district of Bihar and joins the Ganga at:",
       "options": [
         "Arrah",
-        "Sonpur (near Patna)",
+        "Sonpur",
         "Chhapra",
         "Bhagalpur"
       ],
@@ -303,7 +302,7 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Ghaghara: Arrah | Son: Sonpur",
         "Ghaghara: Kannauj | Son: Bhagalpur",
-        "Ghaghara: Chhapra | Son: Arrah (west of Patna)",
+        "Ghaghara: Chhapra | Son: Arrah",
         "Ghaghara: Sonpur | Son: Chhapra"
       ],
       "answer": 2,
@@ -370,9 +369,9 @@ window.BPSC_CHAPTERS.push({
       "text": "Where does the Chambal originate, and which major dam is constructed in its gorge above Kota in Rajasthan?",
       "options": [
         "Pushkar · Bhakra Dam",
-        "Amarkantak · Sardar Sarovar Dam",
+        "Amarkantak · Sardar Sarovar",
         "Sihawa · Hirakud Dam",
-        "Mhow (Malwa Plateau, MP) · Gandhisagar Dam"
+        "Mhow · Gandhisagar Dam"
       ],
       "answer": 3,
       "explanation": "Chambal rises near Mhow (Malwa, MP), flows north through a gorge above Kota (Gandhisagar dam), crosses Bundi, Sawai Madhopur & Dholpur to join Yamuna—famous for Chambal ravines (badland topography).",
@@ -405,7 +404,7 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Mapchachungo glacier",
         "Satopanth glacier",
-        "Milam glacier (Nepal Himalayas)",
+        "Milam glacier",
         "Gangotri glacier"
       ],
       "answer": 2,
@@ -489,7 +488,7 @@ window.BPSC_CHAPTERS.push({
       "text": "Where do the Mahanadi, Godavari, Krishna, and Kaveri originate respectively?",
       "options": [
         "Sihawa · Multai · Brahmagiri · Mahabaleshwar",
-        "Sihawa (Raipur) · Nasik · Mahabaleshwar · Brahmagiri (Kodagu)",
+        "Sihawa · Nasik · Mahabaleshwar · Brahmagiri",
         "Betul · Nasik · Sihawa · Amarkantak",
         "Amarkantak · Mahabaleshwar · Nasik · Nilgiris"
       ],
@@ -505,10 +504,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why does the Kaveri maintain water flow almost year-round with much less seasonal fluctuation than other Peninsular rivers?",
       "options": [
-        "Upper basin gets SW summer rain while lower basin gets NE winter rain",
-        "It flows through a deep rift valley",
-        "It is snow-fed from high Himalayan glaciers",
-        "It is fed by perennial volcanic springs"
+        "Gets both SW summer & NE winter monsoon rain",
+        "Flows through a deep water-retaining rift valley",
+        "Fed year-round by melting high Himalayan snow",
+        "Sustained by perennial subterranean hot springs"
       ],
       "answer": 0,
       "explanation": "Kaveri basin spans Kerala (3%), Karnataka (41% — SW summer monsoon), and Tamil Nadu (56% — NE winter monsoon), keeping its discharge steady year-round.",
@@ -540,7 +539,7 @@ window.BPSC_CHAPTERS.push({
       "text": "Where does the Tapi (724 km) originate, and which state holds 79% of its drainage basin?",
       "options": [
         "Nasik · Gujarat",
-        "Multai (Betul, MP) · Maharashtra",
+        "Multai · Maharashtra",
         "Mahabaleshwar · Karnataka",
         "Amarkantak · Madhya Pradesh"
       ],
@@ -574,9 +573,9 @@ window.BPSC_CHAPTERS.push({
       "text": "Which geological event gave most major Peninsular rivers their eastward orientation toward the Bay of Bengal?",
       "options": [
         "Glacial carving during the Ice Age",
-        "Uplift of the Arabian Sea floor",
-        "Submergence of the Eastern Ghats",
-        "Slight NW-to-SE tilting of the Peninsular block"
+        "Rapid uplift of the Arabian Sea floor",
+        "Complete submergence of Eastern Ghats",
+        "NW-to-SE tilting of Peninsular block"
       ],
       "answer": 3,
       "explanation": "Three events shaped Peninsular drainage: (1) Early Tertiary western-flank subsidence, (2) Himalayan upheaval causing Narmada–Tapi trough faulting, and (3) slight NW-to-SE tilting directing drainage to the Bay of Bengal.",

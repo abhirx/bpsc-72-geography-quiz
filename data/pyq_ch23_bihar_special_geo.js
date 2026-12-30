@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "pyq_ch23_bihar_special_geo",
   "chapterNumber": 23,
@@ -32,7 +31,7 @@ window.BPSC_CHAPTERS.push({
         "Jamui district (SE Bihar)",
         "Kishanganj district (NE Bihar)",
         "Kaimur district (SW Bihar)",
-        "West Champaran district (NW Bihar)"
+        "West Champaran (NW Bihar)"
       ],
       "answer": 3,
       "explanation": "Someshwar Range, Harha (Dun) Valley, and Ramnagar Dun lie in West Champaran (NW Bihar)—representing the only Himalayan/Shiwalik tract in Bihar.",
@@ -63,7 +62,7 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "What is the approximate total geographical area of Bihar, and how many districts does it share with Nepal along its northern international border?",
       "options": [
-        "94,163 sq km | 7 districts (West Champaran to Kishanganj)",
+        "94,163 sq km | 7 districts",
         "88,500 sq km | 6 districts",
         "79,714 sq km | 5 districts",
         "1,10,000 sq km | 9 districts"
@@ -80,10 +79,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Under Koeppen's climate classification, most of Bihar falls under which climate type (BPSC 71st 2025 PYQ)?",
       "options": [
-        "BWh (Hot desert)",
-        "Cwg (Mesothermal, dry winter, Gangetic plain type)",
-        "ET (Tundra)",
-        "Af (Tropical wet rainforest)"
+        "BWh (Hot desert type)",
+        "Cwg (Gangetic dry-winter)",
+        "ET (Highland tundra type)",
+        "Af (Equatorial rainforest)"
       ],
       "answer": 1,
       "explanation": "BPSC 71st (2025) PYQ! Under Koeppen, most of Bihar (North & Central Ganga plains) comes under Cwg (Humid subtropical with dry winter / Gangetic type; NCERT writes Cwa).",
@@ -97,7 +96,7 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which district of Bihar receives the HIGHEST annual rainfall, and which receives among the LOWEST?",
       "options": [
-        "Highest: Kishanganj (NE Bihar) | Lowest: Aurangabad / Arwal / Gaya (SW/South Bihar)",
+        "Highest: Kishanganj | Lowest: Aurangabad/Gaya",
         "Highest: Gaya | Lowest: Kishanganj",
         "Highest: Buxar | Lowest: Supaul",
         "Highest: Patna | Lowest: West Champaran"
@@ -148,10 +147,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "How many Agro-Climatic Zones is Bihar divided into, and which zone covers the flood-prone Kosi–Mahananda belt (NE Bihar)?",
       "options": [
-        "3 main zones (Zone I: NW, Zone II: NE/Kosi-Mahananda, Zone III: South — split into IIIA & IIIB)",
-        "2 zones only",
-        "5 zones",
-        "1 single uniform zone"
+        "3 main zones (Zone II = Kosi–Mahananda)",
+        "2 main zones (Zone I = Kosi–Mahananda)",
+        "5 main zones (Zone IV = Kosi–Mahananda)",
+        "4 main zones (Zone III = Kosi–Mahananda)"
       ],
       "answer": 0,
       "explanation": "Bihar has 3 Agro-Climatic Zones: Zone I (NW alluvial plain, 13 districts), Zone II (NE alluvial plain, 8 districts incl. Kosi/Mahananda), and Zone III (South alluvial plain — IIIA SE 6 districts + IIIB SW 11 districts).",
@@ -167,7 +166,7 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Enters at Gaya | Exits at Munger",
         "Enters at Valmikinagar | Exits at Kishanganj",
-        "Enters at Chausa (Buxar) | Exits near Katihar/Manihari (passing Rajmahal hills)",
+        "Enters at Chausa | Exits at Katihar",
         "Enters at Patna | Exits at Bhagalpur"
       ],
       "answer": 2,
@@ -182,9 +181,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Arrange the major NORTH Bihar left-bank tributaries of the Ganga from WEST to EAST:",
       "options": [
-        "Ghaghara → Bagmati → Gandak → Mahananda → Kosi",
-        "Mahananda → Kosi → Burhi Gandak → Gandak → Ghaghara",
-        "Gandak → Ghaghara → Kosi → Burhi Gandak → Mahananda",
+        "Ghaghara → Bagmati → Gandak → Burhi Gandak → Mahananda → Kosi",
+        "Mahananda → Kosi → Bagmati → Burhi Gandak → Gandak → Ghaghara",
+        "Gandak → Ghaghara → Kosi → Bagmati → Burhi Gandak → Mahananda",
         "Ghaghara → Gandak → Burhi Gandak → Bagmati → Kosi → Mahananda"
       ],
       "answer": 3,
@@ -201,7 +200,7 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Son → Karmanasa → Kiul → Punpun → Phalgu",
         "Punpun → Son → Karmanasa → Phalgu → Kiul",
-        "Karmanasa → Son → Punpun → Phalgu (Niranjana) → Kiul",
+        "Karmanasa → Son → Punpun → Phalgu → Kiul",
         "Kiul → Phalgu → Punpun → Son → Karmanasa"
       ],
       "answer": 2,
@@ -233,8 +232,8 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Where is the Valmiki Tiger Reserve (Bihar's only Tiger Reserve & National Park) located, and on which river's bank does it sit?",
       "options": [
-        "West Champaran · Gandak River",
-        "Kaimur · Son River",
+        "West Champaran · Gandak",
+        "Kaimur · Karmanasa",
         "Jamui · Kiul River",
         "Katihar · Kosi River"
       ],
@@ -250,10 +249,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Match Bihar's first three Ramsar wetlands (2020 & 2024) with their exact districts:\nKanwar Lake (Kabar Taal) · Nagi Bird Sanctuary · Nakti Bird Sanctuary",
       "options": [
-        "Kanwar Lake: Darbhanga | Nagi & Nakti: Katihar",
-        "Kanwar Lake: Gaya | Nagi & Nakti: Patna",
-        "Kanwar Lake: Muzaffarpur | Nagi & Nakti: Rohtas",
-        "Kanwar Lake: Begusarai (2020) | Nagi & Nakti: Jamui (2024)"
+        "Kanwar: Darbhanga | Nagi–Nakti: Katihar",
+        "Kanwar: Gaya | Nagi–Nakti: Patna",
+        "Kanwar: Muzaffarpur | Nagi–Nakti: Rohtas",
+        "Kanwar: Begusarai | Nagi–Nakti: Jamui"
       ],
       "answer": 3,
       "explanation": "Kabar Taal / Kanwar Lake (Begusarai, 2020) was Bihar's 1st Ramsar site; Nagi & Nakti Bird Sanctuaries (Jamui) were added in 2024 (followed by Gokul Jalashay, Udaipur Jheel & Gogabeel).",
@@ -267,10 +266,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Where is Bihar's famous hot-spring site Brahmakund (hottest spring in Bihar) and Kakolat Waterfall located respectively?",
       "options": [
-        "Brahmakund: Rajgir (Nalanda) | Kakolat Waterfall: Nawada",
-        "Brahmakund: Gaya | Kakolat Waterfall: Jamui",
-        "Brahmakund: Munger | Kakolat Waterfall: Rohtas",
-        "Brahmakund: Patna | Kakolat Waterfall: Banka"
+        "Brahmakund: Rajgir | Kakolat: Nawada",
+        "Brahmakund: Gaya | Kakolat: Jamui",
+        "Brahmakund: Munger | Kakolat: Rohtas",
+        "Brahmakund: Patna | Kakolat: Banka"
       ],
       "answer": 0,
       "explanation": "Brahmakund hot spring (~87°C) is at Rajgir (Nalanda); Kakolat Waterfall is in Nawada district. (Bhimbandh hot springs are in Munger.)",
@@ -285,7 +284,7 @@ window.BPSC_CHAPTERS.push({
       "text": "In which district of Bihar are India's largest estimated primary GOLD reserves found (BPSC 71st 2025 PYQ)?",
       "options": [
         "Madhubani",
-        "Jamui (Sono block)",
+        "Jamui",
         "Rohtas",
         "Kaimur"
       ],
@@ -302,7 +301,7 @@ window.BPSC_CHAPTERS.push({
       "text": "Which district of Bihar is the leading producer of PYRITE (sulphide mineral) and Vindhyan LIMESTONE?",
       "options": [
         "West Champaran",
-        "Rohtas (Amjhore)",
+        "Rohtas",
         "Sitamarhi",
         "Purnia"
       ],
@@ -335,9 +334,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which district leads Bihar in FOX NUT (Makhana) production, and which leads in JUTE production?",
       "options": [
-        "Makhana: Darbhanga / Madhubani (Mithilanchal) | Jute: Kishanganj / Purnia",
+        "Makhana: Darbhanga | Jute: Kishanganj",
         "Makhana: Buxar | Jute: Jamui",
-        "Makhana: West Champaran | Jute: Aurangabad",
+        "Makhana: Champaran | Jute: Aurangabad",
         "Makhana: Gaya | Jute: Rohtas"
       ],
       "answer": 0,
@@ -372,7 +371,7 @@ window.BPSC_CHAPTERS.push({
         "Rohtas · Buxar",
         "Patna · Gaya",
         "Katihar · Purnia",
-        "Barauni (Begusarai district) · Kanti (Muzaffarpur district)"
+        "Barauni · Kanti"
       ],
       "answer": 3,
       "explanation": "IOCL Barauni Refinery (Begusarai) is Bihar's major oil refinery (linked to Assam pipeline), while Kanti Thermal Power Station is in Muzaffarpur.",
@@ -386,10 +385,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Match these Bihar mineral deposits with their districts:\nMica · Bauxite · Quartz/Silica Sand",
       "options": [
-        "All three occur in Saran and Siwan",
+        "Mica: Saran | Bauxite: Siwan | Quartz: Gopalganj",
         "Mica: Kishanganj | Bauxite: Darbhanga | Quartz: Supaul",
-        "Mica: West Champaran | Bauxite: Purnia | Quartz: Araria",
-        "Mica: Nawada/Gaya | Bauxite: Rohtas/Munger | Quartz: Jamui/Munger/Lakhisarai"
+        "Mica: Champaran | Bauxite: Purnia | Quartz: Araria",
+        "Mica: Nawada–Gaya | Bauxite: Rohtas | Quartz: Jamui–Munger"
       ],
       "answer": 3,
       "explanation": "South Bihar's Chotanagpur/Dharwar fringe holds Bihar's minerals: Mica (Nawada/Gaya/Jamui), Bauxite (Rohtas/Munger), Quartz & Silica (Jamui/Munger/Lakhisarai).",

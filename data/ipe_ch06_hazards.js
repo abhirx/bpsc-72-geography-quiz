@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "ipe_ch06_hazards",
   "chapterNumber": 20,
@@ -29,10 +28,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "How does a \"Natural Hazard\" differ from a \"Natural Disaster\" in NCERT Ch. 6?",
       "options": [
-        "Natural disasters are slow; hazards are always instant",
-        "Natural hazards are always human-made; disasters are always natural",
-        "Both terms mean the exact same thing",
-        "A Natural Hazard is an environmental condition with the POTENTIAL to cause harm; it becomes a Natural Disaster only when it strikes suddenly and causes widespread death, property loss, and social disruption exceeding normal emergency capacity"
+        "Disasters are slow; hazards are always instantaneous",
+        "Hazards are human-made; disasters are purely natural",
+        "Both terms refer to identical catastrophic events",
+        "Hazard is potential harm; disaster is actual disruption"
       ],
       "answer": 3,
       "explanation": "Natural hazards are potential threats in the environment (e.g., steep slopes, seismic faults); disasters are sudden events causing massive loss of life/property beyond normal statutory emergency services.",
@@ -46,9 +45,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "When and where was the \"Yokohama Strategy and Plan of Action for a Safer World\" formalised following the 1989 UN General Assembly initiative?",
       "options": [
-        "May 1994, World Conference on Disaster Management at Yokohama, Japan",
-        "December 1997, Kyoto, Japan",
-        "June 1992, Rio de Janeiro, Brazil",
+        "May 1994, Yokohama, Japan",
+        "Dec 1997, Kyoto, Japan",
+        "June 1992, Rio de Janeiro",
         "March 2015, Sendai, Japan"
       ],
       "answer": 0,
@@ -63,10 +62,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "In India's Earthquake Hazard Zones (Fig. 6.2, NCERT Ch. 6), which regions—including a part of BIHAR—fall in the Very High Damage Risk Zone (Zone V)?",
       "options": [
-        "Western Rajasthan and Madhya Pradesh",
-        "Odisha and Tamil Nadu coast",
-        "North-East states, areas north of Darbhanga & Araria along Indo-Nepal border in BIHAR, Uttarakhand, Western Himachal, Kashmir Valley, and Kachchh (Gujarat)",
-        "Deccan Plateau and Karnataka"
+        "Western Rajasthan, Malwa & Madhya Pradesh",
+        "Coastal Odisha, Andhra & Tamil Nadu plains",
+        "NE India, N. Bihar, UK, Kashmir & Kachchh",
+        "Central Deccan Plateau & Interior Karnataka"
       ],
       "answer": 2,
       "explanation": "BPSC direct hit! Very High Damage Risk Zone includes NE states, north Bihar (north of Darbhanga & Araria along Indo-Nepal border), Uttarakhand, W. Himachal, Kashmir Valley, and Kachchh (Gujarat). Stable Deccan blocks are lowest risk (except occasional faults like Latur 1993 & Osmanabad).",
@@ -80,10 +79,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why does a ship in the deep open ocean barely feel a Tsunami, while the same wave becomes a devastating 15 m+ wall of water near the coast (\"Shallow Water Waves\")?",
       "options": [
-        "Because tsunami speed increases near the coast",
-        "Because ships float above seismic waves",
-        "Because tsunamis are caused by winds near the beach",
-        "Because in deep water a tsunami has a very LONG wavelength and tiny wave height (1–2 m), whereas in shallow coastal water its wavelength shrinks while wave period stays unchanged"
+        "Tsunami speed accelerates near shallow beaches",
+        "Ships ride cleanly above deep seismic waves",
+        "Coastal winds amplify tsunami waves at shore",
+        "Wavelength shrinks in shallows, boosting wave height"
       ],
       "answer": 3,
       "explanation": "In deep ocean, tsunami wavelength is huge and height is only 1–2 m; entering shallow coastal water, wavelength decreases while period stays constant, driving wave height up to 15 m+ (\"Shallow Water Waves\"). India joined the International Tsunami Warning System after the 26 Dec 2004 tsunami (>300,000 deaths).",
@@ -97,10 +96,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "In NCERT IPE Ch. 6, within which latitude belt are Tropical Cyclones confined, and what are their horizontal and vertical extents?",
       "options": [
-        "60°N to 60°S | Horizontal: 2,500 km | Vertical: 50 km",
-        "30°N to 30°S | Horizontal: 500–1,000 km | Vertical: surface to 12–14 km",
-        "23.5°N to 66.5°N | Horizontal: 1,500 km | Vertical: 25 km",
-        "0° to 10°N only | Horizontal: 100 km | Vertical: 5 km"
+        "60°N–60°S | 2,500 km wide | 50 km high",
+        "30°N–30°S | 500–1,000 km | 12–14 km high",
+        "23.5°N–66.5°N | 1,500 km | 25 km high",
+        "0°–10°N only | 100 km wide | 5 km high"
       ],
       "answer": 1,
       "explanation": "Tropical cyclones are intense low-pressure heat engines (fuelled by latent heat of condensation) between 30°N and 30°S, spanning 500–1,000 km horizontally and 12–14 km vertically. Bay of Bengal generates far more cyclones than the Arabian Sea (peaks in Oct–Nov and May–June).",
@@ -114,10 +113,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "According to the Rashtriya Barh Ayog (National Flood Commission) cited in NCERT Ch. 6, approximately how much area of India is flood-prone, and which states are the worst affected?",
       "options": [
-        "~40 million hectares (12% of India) | Assam, West Bengal, and BIHAR are among the highest flood-prone states",
-        "~10 million hectares | Himachal and Ladakh",
-        "~100 million hectares | Karnataka and Kerala",
-        "~5 million hectares | Rajasthan and Gujarat"
+        "~40M ha (12%) | Assam, WB & Bihar",
+        "~10M ha (3%) | Himachal & Ladakh",
+        "~100M ha (30%) | Karnataka & Kerala",
+        "~5M ha (1.5%) | Rajasthan & Gujarat"
       ],
       "answer": 0,
       "explanation": "Rashtriya Barh Ayog identified ~40 million hectares as flood-prone in India—with Assam, West Bengal, and Bihar among the most severely affected (plus UP, Odisha, Andhra, Punjab, Haryana). Note: Majuli in Assam is also highlighted for severe river erosion/flooding.",
@@ -131,10 +130,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Match the FOUR types of Drought defined in NCERT Ch. 6 with their exact diagnostic definitions:\n1. Meteorological Drought\n2. Agricultural Drought (Soil Moisture Drought)\n3. Hydrological Drought\n4. Ecological Drought",
       "options": [
-        "1: Aquifer depletion | 2: Ecosystem collapse | 3: Low rainfall | 4: Crop failure",
-        "All four mean simply <50 cm annual rainfall",
-        "1: Prolonged inadequate rainfall with mal-distribution | 2: Low soil moisture causing crop failure | 3: Storage in aquifers, lakes & reservoirs falls below rainfall replenishment | 4: Natural ecosystem productivity fails due to water shortage",
-        "1: Low soil moisture | 2: Low rainfall | 3: Ecological collapse | 4: Reservoir drying"
+        "1: Aquifer drop | 2: Ecosystem loss | 3: Low rain | 4: Crop fail",
+        "All four denote receiving under 50 cm annual rainfall",
+        "1: Low rain | 2: Low soil moisture | 3: Low storage | 4: Ecosystem loss",
+        "1: Low soil moisture | 2: Low rain | 3: Ecosystem loss | 4: Dry dams"
       ],
       "answer": 2,
       "explanation": "Classic UPSC/BPSC question! 4 Drought Types: Meteorological (inadequate/mal-distributed rain), Agricultural/Soil Moisture (crop failure; note: >30% irrigated cropped area is excluded from drought-prone category!), Hydrological (reservoirs/aquifers fall below replenishment), Ecological (ecosystem productivity fails).",
@@ -148,10 +147,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "In India's Landslide Vulnerability Zones (NCERT Ch. 6), which regions are in the VERY HIGH Vulnerability Zone, and what is the 3-stage framework of Disaster Management?",
       "options": [
-        "Very High Landslide Zone: Only Kashmir Valley | 2 Stages only",
-        "Very High Landslide Zone: Young unstable Himalayas, Andaman & Nicobar, steep Western Ghats & Nilgiris, and NE regions | 3 Stages: (1) Pre-disaster, (2) During disaster (rescue/relief), (3) Post-disaster",
-        "Very High Landslide Zone: Deccan Plateau | 3 Stages: Warning, Evacuation, Compensation",
-        "Very High Landslide Zone: Rajasthan & Haryana | 3 Stages: Ignore, Wait, Rebuild"
+        "Only Kashmir Valley | 2-stage management framework",
+        "Himalayas, NE, W. Ghats & A&N | Pre, During & Post",
+        "Deccan Plateau | Warning, Evacuation & Compensation",
+        "Rajasthan & Haryana | Ignore, Wait & Rebuild stages"
       ],
       "answer": 1,
       "explanation": "Very High Landslide Vulnerability = Himalayas (highly unstable young mountains), Andaman & Nicobar, steep high-rainfall Western Ghats & Nilgiris, and NE regions. Disaster Management has 3 phases: Pre-disaster (data/mapping/preparedness), During disaster (rescue/evacuation/relief), Post-disaster (rehabilitation & capacity building).",
@@ -165,10 +164,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "In NCERT Table 6.1 (Classification of Natural Disasters into 4 categories), which category do Drought, Landslides, Storm Surge, and Locusts belong to respectively?",
       "options": [
-        "Drought: Terrestrial | Storm Surge: Atmospheric | Tsunamis: Terrestrial",
+        "Drought: Terrestrial | Landslides: Aquatic | Storm Surge: Atmospheric | Locusts: Biological",
         "Drought: Aquatic | Landslides: Atmospheric | Storm Surge: Terrestrial | Locusts: Terrestrial",
-        "All four are Atmospheric disasters",
-        "Drought: Atmospheric | Landslides: Terrestrial | Storm Surge: Aquatic | Locusts/Bird flu/Dengue: Biological"
+        "Drought: Atmospheric | Landslides: Atmospheric | Storm Surge: Atmospheric | Locusts: Atmospheric",
+        "Drought: Atmospheric | Landslides: Terrestrial | Storm Surge: Aquatic | Locusts: Biological"
       ],
       "answer": 3,
       "explanation": "Table 6.1 trap! Atmospheric = Blizzards, Thunderstorms, Lightning, Tornadoes, Tropical Cyclone, DROUGHT, Hailstorm, Frost, Heat/Cold Wave. Terrestrial = Earthquakes, Volcanoes, Landslides, Avalanches, Subsidence, Soil Erosion. Aquatic = Floods, Tidal Waves, Storm Surge, Tsunami. Biological = Locusts, fungal/bacterial/viral diseases (bird flu, dengue).",
@@ -216,10 +215,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "How do earth scientists explain severe earthquakes inside the supposedly stable Peninsular block—such as Latur and Osmanabad (Maharashtra, 1993) and Gujarat (1819, 1956, 2001)?",
       "options": [
-        "Emergence of a fault line and energy build-up along the Bhima (Krishna) river fault near Latur–Osmanabad and possible breaking down of the Indian plate",
-        "Tsunami waves hitting central Maharashtra",
-        "Active volcanic eruptions in the Western Ghats",
-        "Glacial melting in the Satpuras"
+        "Energy build-up along Bhima fault & plate fracture",
+        "Deep tsunami waves reaching central Maharashtra",
+        "Active volcanic eruptions inside Western Ghats",
+        "Rapid glacial melting across Satpura highlands"
       ],
       "answer": 0,
       "explanation": "NCERT p. 56 cites energy build-up along the Bhima (Krishna) fault line near Latur & Osmanabad (1967, 1993) and Gujarat (1819, 1956, 2001).",
@@ -233,10 +232,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which regions of India fall under the HIGH Damage Risk Zone (Zone IV) in NCERT IPE p. 57 (just below Very High Zone V)?",
       "options": [
-        "Kerala and Tamil Nadu",
-        "Chhattisgarh and Telangana",
-        "Remaining parts of J&K, Ladakh, HP, Northern Punjab, Eastern Haryana, Delhi, Western UP, and Northern Bihar",
-        "Western Rajasthan and MP"
+        "Kerala, Coastal Karnataka & Tamil Nadu",
+        "Chhattisgarh, Odisha & Interior Telangana",
+        "J&K, Ladakh, HP, Delhi, W. UP & N. Bihar",
+        "Western Rajasthan, Malwa & Madhya Pradesh"
       ],
       "answer": 2,
       "explanation": "BPSC direct hit! Very High (Zone V) = North of Darbhanga & Araria along Indo-Nepal border in Bihar, NE, UK, W. HP, Kashmir Valley, Kachchh. High (Zone IV) = Northern Bihar, Delhi, W. UP, E. Haryana, N. Punjab, remaining J&K/Ladakh/HP.",
@@ -250,10 +249,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "What positive agricultural contribution of annual floods is specifically illustrated by Majuli (Assam)—the largest riverine island in the world—in NCERT p. 62?",
       "options": [
-        "Floods eliminate mosquitoes",
-        "Floods create desert oases",
-        "Annual Brahmaputra floods deposit fresh fertile silt over agricultural fields, supporting rich paddy crops",
-        "Floods permanently stop all river erosion"
+        "Annual floods eliminate disease vectors",
+        "Floodwaters create permanent desert oases",
+        "Brahmaputra floods deposit fertile paddy silt",
+        "Seasonal floods permanently halt bank erosion"
       ],
       "answer": 2,
       "explanation": "While floods cause massive damage, NCERT p. 62 notes annual fertile silt deposition yields good paddy harvests in Majuli (Assam), the world's largest riverine island.",
@@ -267,10 +266,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "In India's Drought-Prone Zones (NCERT Ch. 6), which regions make up the EXTREME Drought Affected Areas (<90 mm rainfall, Marusthali & Kachchh)?",
       "options": [
-        "Assam and West Bengal",
-        "Most of Rajasthan and the Kachchh region of Gujarat",
-        "Kerala and Coastal Karnataka",
-        "Northern Bihar and Eastern UP"
+        "Assam valley and West Bengal plains",
+        "Most of Rajasthan and Kachchh region",
+        "Kerala coast and Coastal Karnataka",
+        "Northern Bihar and Eastern Uttar Pradesh"
       ],
       "answer": 1,
       "explanation": "Extreme Drought = W. Rajasthan (Jaisalmer, Barmer <90 mm) & Kachchh. Severe Drought = E. Rajasthan, most of MP, E. Maharashtra, interior AP, Karnataka plateau, interior TN, S. Jharkhand, interior Odisha. About 19% of India's area & 12% of population are drought-affected annually (overall ~30% area drought-prone).",
@@ -284,10 +283,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "What is a \"Storm Surge\" during a Tropical Cyclone, and why does it cause catastrophic coastal devastation?",
       "options": [
-        "A seismic wave caused by underwater earthquakes",
-        "Abnormal rise of sea level generated by interaction of air, sea, and land, inundating coastal settlements & fields",
-        "A freshwater river flood from melting snow",
-        "A regular lunar high tide"
+        "Seismic sea wave from undersea quakes",
+        "Abnormal sea-level rise flooding coasts",
+        "Freshwater flood from melting glaciers",
+        "Regular fortnightly lunar spring tide"
       ],
       "answer": 1,
       "explanation": "Storm surges are meteorological (cyclonic pressure gradient + violent onshore winds driving seawater over low-lying coasts)—unlike tsunamis (seismic) or tides (gravitational).",
@@ -301,10 +300,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "How does NCERT Ch. 6 distinguish DIRECT human-made disasters from INDIRECT human-induced disasters?",
       "options": [
-        "Direct = Bhopal Gas Tragedy, Chernobyl nuclear disaster, wars, CFC/GHG release, pollution | Indirect = Landslides and floods accelerated by deforestation, unscientific land use, and fragile-zone construction",
-        "Direct = Earthquakes; Indirect = Tsunamis",
-        "Direct = Cyclones; Indirect = Volcanoes",
-        "Humans cannot cause or accelerate any disasters"
+        "Direct: Bhopal/Chernobyl/wars | Indirect: deforestation slides",
+        "Direct: tectonic earthquakes | Indirect: coastal tsunamis",
+        "Direct: tropical cyclones | Indirect: volcanic eruptions",
+        "Humans neither directly cause nor accelerate disasters"
       ],
       "answer": 0,
       "explanation": "NCERT p. 54 contrasts direct anthropogenic disasters (Bhopal, Chernobyl, wars, pollution) with indirect ones where human deforestation/encroachment intensifies natural floods and landslides.",
@@ -318,10 +317,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which four agencies jointly analysed over 1,200 past earthquakes to divide India into five Seismic Hazard Zones (NCERT p. 56)?",
       "options": [
-        "NDRF, Indian Army, Coast Guard, and BRO",
-        "BSI, ZSI, FSI, and CPCB",
-        "ISRO, RBI, NITI Aayog, and UNESCO",
-        "National Geophysical Laboratory, Geological Survey of India (GSI), India Meteorological Department (IMD), and National Institute of Disaster Management (NIDM)"
+        "NDRF, Indian Army, Coast Guard & BRO",
+        "BSI, ZSI, FSI & CPCB",
+        "ISRO, RBI, NITI Aayog & UNESCO",
+        "NGL, GSI, IMD & NIDM"
       ],
       "answer": 3,
       "explanation": "NCERT p. 56 credits NGL, GSI, IMD, and NIDM for analysing >1,200 earthquakes to map India's five seismic damage risk zones.",

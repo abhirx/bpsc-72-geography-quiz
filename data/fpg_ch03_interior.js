@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "fpg_ch03_interior",
   "chapterNumber": 3,
@@ -53,7 +52,7 @@ window.BPSC_CHAPTERS.push({
         "Gravitational anomaly",
         "Meteors",
         "Earthquake waves",
-        "Volcanic eruptions (magma/lava)"
+        "Volcanic eruptions"
       ],
       "answer": 3,
       "explanation": "Direct sources are surface/mining rocks, deep ocean drilling projects (DODP/IODP), and volcanic eruptions. Earthquake waves, meteors, gravity, and magnetic surveys are indirect sources.",
@@ -67,10 +66,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why is gravitational force (g) greater near the poles and less at the equator?",
       "options": [
-        "Because oceans cover the equator",
-        "Because magnetic field is stronger at the equator",
-        "Because the distance from Earth's centre is greater at the equator than at the poles",
-        "Because poles have thicker oceanic crust"
+        "Vast oceans cover most of the equatorial belt",
+        "Earth's magnetic field peaks near the equator",
+        "Equatorial surface lies farther from Earth's centre",
+        "Polar regions have thicker oceanic basalt crust"
       ],
       "answer": 2,
       "explanation": "Earth bulges at the equator, making the equatorial surface farther from Earth's centre than the poles; hence g is higher at poles and lower at the equator. Local deviations from expected g are called gravity anomalies.",
@@ -84,10 +83,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "In an earthquake, what is the difference between the Focus (Hypocentre) and the Epicentre?",
       "options": [
-        "Epicentre is where S-waves stop",
-        "Focus (Hypocentre) is the underground point where energy is released; Epicentre is the surface point directly above it",
-        "Both are located on the surface along a fault",
-        "Focus is on the surface; Epicentre is inside the core"
+        "Focus is on the crust; Epicentre stops S-waves",
+        "Focus is underground origin; Epicentre is surface above it",
+        "Both lie directly on the surface along a fault line",
+        "Focus lies on the surface; Epicentre is in the core"
       ],
       "answer": 1,
       "explanation": "Energy is released along a fault at the focus (hypocentre) inside the lithosphere (up to 200 km depth); the epicentre is the surface point directly above it, first to experience the waves.",
@@ -135,9 +134,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "What are the angular shadow zones (from the epicentre) for P-waves and S-waves respectively?",
       "options": [
-        "Both have identical shadow zones of 105°–145°",
+        "Both share identical shadow zones of 105°–145°",
         "P-wave: beyond 105° | S-wave: 105°–145°",
-        "P-wave: 105°–145° | S-wave: entire zone beyond 105°",
+        "P-wave: 105°–145° | S-wave: beyond 105°",
         "P-wave: 90°–120° | S-wave: beyond 145°"
       ],
       "answer": 2,
@@ -152,10 +151,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Compare the Richter Scale and the Mercalli Scale for measuring earthquakes:",
       "options": [
-        "Both measure only energy released",
-        "Richter measures magnitude/energy released (0–10); Mercalli measures intensity/visible damage (1–12)",
-        "Richter is named after an Italian seismologist",
-        "Richter measures visible damage (1–12); Mercalli measures energy released (0–10)"
+        "Both scales measure only seismic energy released",
+        "Richter: magnitude (0–10); Mercalli: intensity (1–12)",
+        "Richter: Italian scale; Mercalli: American scale",
+        "Richter: intensity (1–12); Mercalli: magnitude (0–10)"
       ],
       "answer": 1,
       "explanation": "The Richter scale measures magnitude (energy released, 0–10). The Mercalli scale (named after Italian seismologist Mercalli) measures intensity (visible damage, 1–12).",
@@ -204,9 +203,9 @@ window.BPSC_CHAPTERS.push({
       "text": "Which layers make up the \"Lithosphere\", and what is its thickness range (NCERT Exercise)?",
       "options": [
         "Upper and lower mantle (400–2,900 km)",
-        "Only the continental crust (5–70 km)",
+        "Continental crust only (5–70 km)",
         "Crust and outer core (0–2,900 km)",
-        "Crust and uppermost solid part of the mantle (10–200 km)"
+        "Crust and uppermost mantle (10–200 km)"
       ],
       "answer": 3,
       "explanation": "The lithosphere comprises the crust plus the uppermost solid part of the mantle, with thickness ranging from 10 to 200 km. All natural earthquakes occur in the lithosphere.",
@@ -220,10 +219,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "What is the physical state and composition of Earth's Outer Core and Inner Core (below 2,900 km)?",
       "options": [
-        "Outer core: liquid | Inner core: solid | Nickel and Iron (Nife)",
-        "Both solid | Magnesium and Silicon",
-        "Outer core: solid | Inner core: liquid | Silica & Aluminium",
-        "Both liquid | Basalt and Granite"
+        "Outer: liquid | Inner: solid | Nickel & Iron",
+        "Outer: solid | Inner: solid | Magnesium & Silicon",
+        "Outer: solid | Inner: liquid | Silica & Aluminium",
+        "Outer: liquid | Inner: liquid | Basalt & Granite"
       ],
       "answer": 0,
       "explanation": "Below the core–mantle boundary (2,900 km), the outer core is liquid (blocking S-waves) while the inner core is solid; composed mainly of heavy nickel and iron (Nife layer).",
@@ -272,8 +271,8 @@ window.BPSC_CHAPTERS.push({
       "text": "Which type of volcanic eruption formed the Deccan Traps covering most of the Maharashtra plateau?",
       "options": [
         "Composite volcanic eruption",
-        "Flood Basalt Province eruption",
-        "Caldera collapse",
+        "Flood Basalt eruption",
+        "Caldera collapse eruption",
         "Shield volcanic eruption"
       ],
       "answer": 1,

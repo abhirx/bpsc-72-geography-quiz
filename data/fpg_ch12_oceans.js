@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "fpg_ch12_oceans",
   "chapterNumber": 12,
@@ -29,9 +28,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which continental shelf is the LARGEST in the world (stretching 1,500 km wide), versus coasts where the continental shelf is almost absent or very narrow?",
       "options": [
-        "Largest: Indian west coast | Narrow: Atlantic coast of Europe",
+        "Largest: Indian west coast | Narrow: Atlantic Europe",
         "Largest: East coast of Africa | Narrow: Bay of Bengal",
-        "Largest: Siberian shelf | Narrow/absent: coasts of Chile & west coast of Sumatra",
+        "Largest: Siberian shelf | Narrow: Chile & W. Sumatra",
         "Largest: Chile coast | Narrow: Siberian shelf"
       ],
       "answer": 2,
@@ -63,10 +62,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Match these minor ocean-floor relief features with their exact NCERT definitions & examples:\n1. Seamount\n2. Guyot\n3. Atoll\n4. Submarine Canyon",
       "options": [
-        "1: Pointed volcanic submarine mountain | 2: Flat-topped seamount | 3: Low tropical coral ring island around a lagoon | 4: Deep valley cutting shelf/slope",
-        "1: Oceanic deep | 2: Continental rise | 3: Atoll | 4: Seamount",
-        "1: Coral reef | 2: Abyssal plain | 3: Volcanic island above water | 4: Shelf break",
-        "1: Flat-topped mountain | 2: Pointed peak | 3: Deep trench | 4: Mid-ocean ridge"
+        "1: Pointed volcano | 2: Flat-topped peak | 3: Coral ring | 4: Shelf valley",
+        "1: Deep trench | 2: Continental rise | 3: Coral atoll | 4: Seamount",
+        "1: Coral reef | 2: Abyssal plain | 3: Volcanic island | 4: Shelf break",
+        "1: Flat-topped peak | 2: Pointed peak | 3: Deep trench | 4: Ocean ridge"
       ],
       "answer": 0,
       "explanation": "Seamount = pointed volcanic peak not reaching surface (Emperor seamount); Guyot = flat-topped subsided seamount (>10,000 in Pacific); Atoll = tropical coral ring enclosing a lagoon; Hudson Canyon = best-known submarine canyon; Iceland = exposed part of Mid-Atlantic Ridge.",
@@ -80,10 +79,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "What is the \"Thermocline\" in ocean waters, and what percentage of the total ocean water volume lies BELOW it?",
       "options": [
-        "The warm surface layer (0–50 m) | 10%",
-        "The zone of rapid salinity increase | 50%",
-        "The boundary layer where temperature decreases rapidly with depth | ~90% of total ocean volume lies below it (near 0°C)",
-        "A layer found ONLY in the Arctic and Antarctic circles"
+        "Warm surface layer (0–50 m) | 10% below it",
+        "Zone of rapid salinity rise | 50% below it",
+        "Rapid temperature-drop zone | ~90% below it",
+        "Polar cold-water boundary | ~25% below it"
       ],
       "answer": 2,
       "explanation": "In low/mid-latitudes, oceans have 3 thermal layers: warm top layer (~500 m, 20–25°C), thermocline (rapid temp drop, 500–1,000 m thick), and deep cold layer (~90% of ocean volume, near 0°C). At poles, only ONE cold layer exists from surface to floor!",
@@ -97,10 +96,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Which statement about the horizontal distribution of ocean surface temperature is CORRECT?",
       "options": [
-        "Enclosed seas in high latitudes are warmer than open seas",
-        "Southern Hemisphere oceans are warmer (19°C) than Northern Hemisphere oceans (16°C)",
-        "Northern Hemisphere oceans are warmer (avg ~19°C) than Southern Hemisphere oceans (~16°C), and highest surface temperature is recorded slightly NORTH of the Equator",
-        "Offshore winds pile up warm water against the coast"
+        "High-latitude enclosed seas are warmer than open seas",
+        "Southern oceans (~19°C) are warmer than Northern (~16°C)",
+        "Northern oceans (~19°C) are warmer than Southern (~16°C)",
+        "Offshore winds pile up warm surface water near coasts"
       ],
       "answer": 2,
       "explanation": "NH oceans average ~19°C vs SH ~16°C due to larger NH landmass contact; max temperature is slightly north of the Equator. Offshore winds cause cold-water upwelling; enclosed low-latitude seas are warmer, while enclosed high-latitude seas are colder than open seas.",
@@ -114,10 +113,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "Salinity is expressed as grams of salt dissolved in 1,000 gm (1 kg) of seawater (o/oo or ppt). What is the upper limit demarcating \"brackish water\", and which water body has the HIGHEST salinity in NCERT?",
       "options": [
-        "Brackish limit: 10 o/oo | Highest salinity: Red Sea (238 o/oo)",
-        "Brackish limit: 35 o/oo | Highest salinity: Dead Sea (330 o/oo)",
-        "Brackish limit: 24.7 o/oo | Highest salinity: Great Salt Lake (330 o/oo)",
-        "Brackish limit: 24.7 o/oo | Highest salinity: Lake Van in Turkey (330 o/oo), ahead of Dead Sea (238 o/oo) and Great Salt Lake (220 o/oo)"
+        "Brackish: 10 o/oo | Highest: Red Sea (238 o/oo)",
+        "Brackish: 35 o/oo | Highest: Dead Sea (330 o/oo)",
+        "Brackish: 24.7 o/oo | Highest: Great Salt Lake (330 o/oo)",
+        "Brackish: 24.7 o/oo | Highest: Lake Van (330 o/oo)"
       ],
       "answer": 3,
       "explanation": "NCERT p. 104: Brackish water upper limit = 24.7 o/oo. Highest salinity water bodies: Lake Van, Turkey (330 o/oo) > Dead Sea (238 o/oo) > Great Salt Lake (220 o/oo). Normal open ocean = 33–37 o/oo.",
@@ -131,10 +130,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Why does the Arabian Sea record HIGHER salinity than the Bay of Bengal (average Indian Ocean salinity = 35 o/oo)?",
       "options": [
-        "Because the Arabian Sea receives huge river freshwater influx",
-        "Because the Arabian Sea is enclosed by polar ice",
-        "Because of the North Atlantic Drift",
-        "Because the Bay of Bengal receives massive freshwater influx from rivers, whereas the Arabian Sea has high evaporation and low freshwater influx"
+        "Arabian Sea receives far heavier river freshwater influx",
+        "Arabian Sea is bordered by melting polar glaciers",
+        "North Atlantic Drift raises Arabian Sea salinity",
+        "High evaporation & lower river influx in Arabian Sea"
       ],
       "answer": 3,
       "explanation": "Bay of Bengal = lower salinity (huge river inflow from Ganga, Brahmaputra, Mahanadi, Godavari, Krishna, Kaveri); Arabian Sea = higher salinity (high evaporation, less river inflow). Similarly, North Sea (North Atlantic Drift) & Red Sea (41‰) & Mediterranean are high-salinity, while Baltic Sea & Black Sea (river influx) have low salinity.",
@@ -166,9 +165,9 @@ window.BPSC_CHAPTERS.push({
       "text": "What percentage of planetary water is held in the oceans, and roughly what share of precipitation falling on land returns to the atmosphere via evaporation?",
       "options": [
         "~71% in oceans | ~59% returns via evaporation",
-        "~50% in oceans | ~90% evaporates",
-        "~97% in rivers | ~10% evaporates",
-        "~71% in glaciers | ~29% in oceans"
+        "~50% in oceans | ~90% returns via evaporation",
+        "~97% in rivers | ~10% returns via evaporation",
+        "~71% in glaciers | ~29% returns via evaporation"
       ],
       "answer": 0,
       "explanation": "NCERT p. 101 states ~71% of planetary water is in the oceans, and nearly 59% of water falling on land returns to the atmosphere through evaporation (note: in Ch. 12 Exercise, \"Hydration\" is NOT part of the hydrological cycle!).",
@@ -182,10 +181,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "Match the four major divisions of the Ocean Floor with their exact NCERT depths and gradients:\n1. Continental Shelf\n2. Continental Slope\n3. Deep Sea Plain\n4. Oceanic Deeps (Trenches)",
       "options": [
-        "1: 10° gradient | 2: 1° gradient | 3: rugged ridges | 4: flat plains",
-        "1: ≤1° gradient, 30–600 m deep, avg 80 km wide | 2: 2°–5° gradient, 200–3,000 m deep | 3: 3,000–6,000 m, flattest & smoothest | 4: 3–5 km deeper than surrounding floor",
-        "All four lie above 200 m depth",
-        "1: 3,000–6,000 m | 2: 30–600 m | 3: 200–3,000 m | 4: 500 m"
+        "1: 10° slope | 2: 1° slope | 3: rugged ridges | 4: flat plains",
+        "1: ≤1°, 30–600 m | 2: 2°–5°, to 3 km | 3: 3–6 km | 4: 3–5 km deeper",
+        "1: >200 m deep | 2: >500 m deep | 3: 1–2 km deep | 4: 100–200 m",
+        "1: 3–6 km deep | 2: 30–600 m | 3: 200–3,000 m | 4: 500 m trench"
       ],
       "answer": 1,
       "explanation": "Shelf (≤1°, 30–600 m, avg 80 km wide, ends at shelf break) → Slope (2°–5°, 200–3,000 m, canyons & trenches, end of continents) → Deep Sea Plain (3,000–6,000 m, flattest/smoothest, fine clay/silt) → Trenches (3–5 km deeper than floor).",
@@ -233,10 +232,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "What is the average surface temperature of equatorial ocean waters, and at what approximate rate does ocean surface temperature decrease per degree of latitude poleward?",
       "options": [
-        "~15°C at equator | Uniform to 60°",
-        "~27°C at equator | Decreases ~0.5°C per latitude",
-        "~35°C at equator | Decreases 2°C per latitude",
-        "~27°C at equator | Increases toward poles"
+        "~15°C at equator | Uniform up to 60° latitude",
+        "~27°C at equator | Drops ~0.5°C per latitude",
+        "~35°C at equator | Drops ~2.0°C per latitude",
+        "~27°C at equator | Rises toward polar circles"
       ],
       "answer": 1,
       "explanation": "Average surface ocean temp = 27°C at equator, dropping ~0.5°C per degree of latitude (22°C at 20°, 14°C at 40°, 0°C at poles). Vertically, temperature falls very rapidly down to 200 m, then slows down.",
@@ -250,10 +249,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "How do the Gulf Stream and the Labrador Current affect coastal temperatures on opposite sides of the North Atlantic?",
       "options": [
-        "Both are warm currents",
-        "Warm Gulf Stream raises temperatures along eastern North America & Western Europe, while cold Labrador Current lowers temperatures along NE North America",
-        "Gulf Stream cools Europe; Labrador warms Canada",
-        "Both are cold currents"
+        "Both Gulf Stream & Labrador are warm currents",
+        "Warm Gulf Stream warms W. Europe; cold Labrador cools NE N. America",
+        "Cold Gulf Stream cools W. Europe; warm Labrador warms Canada",
+        "Both Gulf Stream & Labrador are cold polar currents"
       ],
       "answer": 1,
       "explanation": "Warm Gulf Stream + North Atlantic Drift warm E. North America & W. Europe; cold Labrador Current cools NE North America.",
@@ -267,10 +266,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Despite its high-latitude location, why does the North Sea record HIGHER salinity than the nearby Baltic Sea?",
       "options": [
-        "North Sea is completely landlocked",
-        "North Sea receives more saline water brought by the North Atlantic Drift, whereas the Baltic Sea receives huge freshwater influx from rivers",
-        "North Sea has higher temperatures than the Red Sea",
-        "Baltic Sea has zero rivers"
+        "North Sea is completely landlocked from oceans",
+        "North Atlantic Drift adds saline water; Baltic gets river influx",
+        "North Sea has higher surface temperatures than Red Sea",
+        "Baltic Sea has zero river drainage and high evaporation"
       ],
       "answer": 1,
       "explanation": "North Sea = higher salinity (North Atlantic Drift); Baltic Sea = low salinity (large river influx). Similarly, Mediterranean = high salinity (high evaporation); Black Sea = very low salinity (enormous river influx).",
@@ -286,8 +285,8 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Atlantic avg: 41 o/oo | Indian avg: 24.7 o/oo",
         "Atlantic avg: 25 o/oo | Indian avg: 41 o/oo",
-        "Atlantic avg: ~36 o/oo | Indian Ocean avg: 35 o/oo",
-        "Both average 30 o/oo"
+        "Atlantic avg: ~36 o/oo | Indian avg: 35 o/oo",
+        "Atlantic avg: 30 o/oo | Indian avg: 30 o/oo"
       ],
       "answer": 2,
       "explanation": "Open ocean = 33–37‰; Atlantic avg = 36‰ (max 37‰ in 20–30°N, 20–60°W); Indian Ocean avg = 35‰; landlocked Red Sea = 41‰; hot dry lagoons up to 70‰; Arctic/estuaries fluctuate 0–35‰.",
@@ -301,10 +300,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why is salinity at great ocean depths virtually FIXED compared to the variable surface layer?",
       "options": [
-        "Because sunlight heats the abyssal plain",
-        "Because winds stir the ocean floor constantly",
-        "Because deep water has zero salt",
-        "Because at depth there is no way for water to be lost or salt to be added/diluted by rivers"
+        "Sunlight heats the deep abyssal plain uniformly",
+        "Surface winds constantly mix the deep ocean floor",
+        "Deep abyssal waters contain virtually zero salt",
+        "No water loss or river salt dilution occurs at depth"
       ],
       "answer": 3,
       "explanation": "Surface salinity fluctuates with evaporation, precipitation, river inflow, and ice freezing/thawing; deep ocean salinity is nearly constant, with dense high-salinity water resting below lower-salinity surface water.",
@@ -318,10 +317,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "In the Pacific Ocean, why does salinity drop from 35 o/oo to 31 o/oo on the western parts of the Northern Hemisphere?",
       "options": [
-        "Due to the influx of melted freshwater from the Arctic region",
-        "Due to high evaporation near Japan",
-        "Due to the Gulf Stream",
-        "Due to volcanic eruptions"
+        "Influx of melted freshwater from the Arctic",
+        "Intense surface evaporation near southern Japan",
+        "Warm saline waters of the Gulf Stream drift",
+        "Submarine volcanic eruptions along trenches"
       ],
       "answer": 0,
       "explanation": "NCERT p. 105: Western North Pacific salinity falls from 35‰ to 31‰ due to Arctic meltwater influx (and drops to 33‰ south of 15°–20°S).",

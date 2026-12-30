@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "fpg_ch01_discipline",
   "chapterNumber": 1,
@@ -46,10 +45,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Geography is concerned with three sets of questions: \"What?\", \"Where?\", and \"Why?\". Which question elevated Geography into a scientific discipline?",
       "options": [
-        "\"Where?\" (distributional location)",
-        "\"When?\" (chronological dating)",
-        "\"What?\" (identification of patterns)",
-        "\"Why?\" (explanation and causal relationships)"
+        "Where? (location of features)",
+        "When? (chronological dating)",
+        "What? (pattern identification)",
+        "Why? (causal explanation)"
       ],
       "answer": 3,
       "explanation": "\"What?\" and \"Where?\" only gave inventorised information (popular in the colonial period). Adding \"Why?\"—explaining causal relationships between features and processes—made Geography a scientific discipline.",
@@ -63,10 +62,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "How does NCERT contrast the core synthesis attempted by Geography versus History?",
       "options": [
-        "Geography studies only physical space; History studies only human culture",
-        "Both attempt only temporal synthesis",
-        "Geography attempts spatial synthesis; History attempts temporal synthesis",
-        "Geography attempts temporal synthesis; History attempts spatial synthesis"
+        "Geography: physical space; History: human culture",
+        "Geography: temporal only; History: temporal only",
+        "Geography: spatial synthesis; History: temporal synthesis",
+        "Geography: temporal synthesis; History: spatial synthesis"
       ],
       "answer": 2,
       "explanation": "Geography is a discipline of spatial synthesis (integrating phenomena over space), whereas History attempts temporal synthesis (integrating events over time).",
@@ -80,10 +79,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In geographical studies, why is \"time\" treated as the fourth dimension?",
       "options": [
-        "Because Earth rotates once every 24 hours",
-        "Because latitude, longitude, and altitude are fixed forever",
-        "Because space can be converted in terms of time and vice versa",
-        "Because only historical geography uses maps"
+        "Earth rotates on its axis every 24 hours",
+        "Latitude, longitude, and altitude stay fixed",
+        "Space can be converted into time and vice versa",
+        "Historical geography relies exclusively on maps"
       ],
       "answer": 2,
       "explanation": "Distance (e.g., 1,500 km) can be expressed as 2 hours by plane or 17 hours by fast train; every geographical phenomenon also evolves temporally, making time the fourth dimension.",
@@ -114,10 +113,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "With the help of technology, human societies moved from a stage of necessity to a stage of freedom, creating:",
       "options": [
-        "Complete independence from physical relief",
-        "Humanised nature and naturalised human beings",
-        "Static ecosystems",
-        "Only naturalised humans"
+        "Complete independence from relief",
+        "Humanised nature and naturalised humans",
+        "Static ecological landscapes",
+        "Naturalised humans without technology"
       ],
       "answer": 1,
       "explanation": "Human beings adapt to and modify nature using technology, producing both \"humanised nature\" and \"naturalised human beings\"—an interactive relationship studied by Geography.",
@@ -131,9 +130,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "In spatial organisation through transport and communication networks, what do \"links\" and \"nodes\" refer to?",
       "options": [
-        "Links = settlements; Nodes = rivers",
+        "Links = settlements; Nodes = river valleys",
         "Links = latitudes; Nodes = longitudes",
-        "Links = routes; Nodes = settlements of all types and hierarchies",
+        "Links = routes; Nodes = human settlements",
         "Links = markets; Nodes = mountain passes"
       ],
       "answer": 2,
@@ -165,10 +164,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "How does the Systematic approach differ from the Regional approach in studying a phenomenon like natural vegetation?",
       "options": [
-        "Systematic studies one phenomenon worldwide first to identify typologies; Regional divides the world into regions and studies all phenomena in each region",
-        "Systematic ignores physical geography; Regional ignores human geography",
-        "Systematic is qualitative; Regional is purely mathematical",
-        "Systematic studies one region holistically; Regional studies one phenomenon worldwide"
+        "Systematic: one phenomenon globally; Regional: all phenomena in one region",
+        "Systematic: ignores physical aspects; Regional: ignores human aspects",
+        "Systematic: qualitative analysis; Regional: purely mathematical analysis",
+        "Systematic: one region holistically; Regional: one phenomenon globally"
       ],
       "answer": 0,
       "explanation": "In the Systematic approach, a phenomenon (e.g., natural vegetation) is studied worldwide to delimit typologies (equatorial, monsoon, etc.). In the Regional approach, all phenomena within a region are studied holistically.",
@@ -284,10 +283,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "According to NCERT Ch. 1, how did India's physical geography shape its historical contacts with the outside world?",
       "options": [
-        "The Himalayas acted as a barrier while mountain passes gave routes to migrants/invaders from Central Asia, and the sea coast fostered contact with East/SE Asia, Europe, and Africa",
-        "The Himalayas blocked all human movement completely",
-        "Only overland deserts connected India to Europe",
-        "Oceanic expanse isolated India from European colonisation"
+        "Himalayan passes gave Central Asian links; coasts aided sea trade",
+        "Himalayas completely blocked all overland migration and trade",
+        "Western deserts alone connected India to Europe and Africa",
+        "Oceanic expanse kept India isolated from European contact"
       ],
       "answer": 0,
       "explanation": "The Himalayas provided protection while passes enabled Central Asian contacts; the long coastline enabled maritime trade with East/SE Asia, Europe, and Africa, and later European navigation enabled colonisation.",

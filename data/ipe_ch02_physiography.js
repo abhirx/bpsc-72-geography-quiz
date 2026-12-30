@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "ipe_ch02_physiography",
   "chapterNumber": 16,
@@ -30,9 +29,9 @@ window.BPSC_CHAPTERS.push({
       "text": "Which geological fault in West Bengal separates the Meghalaya & Karbi Anglong Plateau (NE extension of the Peninsular Block) from the Chotanagpur Plateau?",
       "options": [
         "Himalayan Frontal Fault",
-        "Narmada Rift",
-        "Malda Fault (Malda Gap)",
-        "Bhima Fault"
+        "Narmada Rift Valley",
+        "Malda Fault",
+        "Bhima Rift Fault"
       ],
       "answer": 2,
       "explanation": "The Peninsular Block extends NE to Meghalaya (Garo, Khasi, Jaintia hills) and Karbi Anglong (Assam), separated from Chotanagpur/Rajmahal hills by the Malda Fault in West Bengal (later filled by river alluvium).",
@@ -63,10 +62,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "How does the directional orientation of the Himalayan ranges change from NW India to Nagaland–Manipur–Mizoram?",
       "options": [
-        "SW–NE in NW India and NW–SE in Nagaland",
-        "Strictly East–West throughout India",
-        "North–South in Kashmir and East–West in Mizoram",
-        "NW–SE in NW India → E–W in Darjiling & Sikkim → SW–NE in Arunachal Pradesh → N–S in Nagaland, Manipur & Mizoram"
+        "SW–NE in NW India; NW–SE in Nagaland–Mizoram",
+        "Strictly East–West from Kashmir to Arunachal",
+        "N–S in Kashmir; East–West in Nagaland–Mizoram",
+        "NW–SE in NW → E–W in Sikkim → SW–NE in AR → N–S in NE"
       ],
       "answer": 3,
       "explanation": "NCERT p. 11: NW–SE (NW India) → E–W (Darjiling & Sikkim) → SW–NE/NW curve (Arunachal Pradesh) → N–S (Nagaland, Manipur, Mizoram).",
@@ -81,7 +80,7 @@ window.BPSC_CHAPTERS.push({
       "text": "Arrange the four physiographic belts of the Northern Plains from NORTH (Shiwalik foothills) to SOUTH, and identify where mountain streams disappear vs re-emerge:",
       "options": [
         "Tarai → Bhabar → Khadar → Bhangar",
-        "Bhabar → Tarai → Bhangar (old alluvium) → Khadar (new alluvium)",
+        "Bhabar → Tarai → Bhangar → Khadar",
         "Bhabar → Bhangar → Tarai → Khadar",
         "Khadar → Bhangar → Tarai → Bhabar"
       ],
@@ -97,10 +96,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which states/UT form the water divide between the Indus and Ganga river systems, and at which town does the Brahmaputra take an almost 90° southward turn into Bangladesh?",
       "options": [
-        "Water divide: Haryana & Delhi | Brahmaputra 90° turn: Dhubri (Assam)",
-        "Water divide: Rajasthan & Gujarat | Brahmaputra 90° turn: Dibrugarh",
-        "Water divide: Bihar & UP | Brahmaputra 90° turn: Guwahati",
-        "Water divide: Punjab & Himachal | Brahmaputra 90° turn: Sadiya"
+        "Haryana & Delhi | Dhubri",
+        "Rajasthan & Gujarat | Dibrugarh",
+        "Bihar & UP | Guwahati",
+        "Punjab & Himachal | Sadiya"
       ],
       "answer": 0,
       "explanation": "Haryana and Delhi form the water divide between the Indus and Ganga basins. The Brahmaputra flows NE→SW through Assam and takes a sharp ~90° southward turn at Dhubri before entering Bangladesh.",
@@ -114,10 +113,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which is the HIGHEST peak of the Peninsular Plateau, and which is the second highest—along with their exact hill ranges?",
       "options": [
-        "Highest: Anaimudi (2,695 m, Anaimalai Hills) | Second: Dodabetta (2,637 m, Nilgiri Hills)",
-        "Highest: Guru Shikhar (2,695 m, Aravalli) | Second: Anaimudi (2,637 m)",
-        "Highest: Dodabetta (2,695 m, Nilgiris) | Second: Mahendragiri (2,637 m)",
-        "Highest: Anaimudi (2,695 m, Cardamom Hills) | Second: Kalsubai (2,637 m)"
+        "Anaimudi (Anaimalai) | Dodabetta (Nilgiris)",
+        "Guru Shikhar (Aravalli) | Anaimudi (Nilgiris)",
+        "Dodabetta (Nilgiris) | Mahendragiri (E. Ghats)",
+        "Anaimudi (Cardamom) | Kalsubai (Sahyadri)"
       ],
       "answer": 0,
       "explanation": "Anaimudi (2,695 m) on the Anaimalai Hills is the highest peak of Peninsular India, followed by Dodabetta (2,637 m) on the Nilgiri Hills (where Western & Eastern Ghats meet!). Western Ghats increase in height from north to south.",
@@ -131,10 +130,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Match the local names of the Western Ghats and major ranges of the Eastern Ghats from NCERT p. 12–13:",
       "options": [
-        "Western Ghats: Javadi & Nallamala | Eastern Ghats: Sahyadri & Cardamom",
-        "Western Ghats: Satpura & Maikal | Eastern Ghats: Anaimalai & Nilgiris",
-        "Western Ghats: Sahyadri (Maharashtra), Nilgiris (KA/TN), Anaimalai & Cardamom (Kerala) | Eastern Ghats: Javadi, Palconda, Nallamala, Veliconda, Mahendragiri",
-        "Eastern Ghats are higher and more continuous than Western Ghats"
+        "WG: Javadi & Nallamala | EG: Sahyadri & Cardamom",
+        "WG: Satpura & Maikal | EG: Anaimalai & Nilgiris",
+        "WG: Sahyadri & Nilgiris | EG: Javadi & Nallamala",
+        "Eastern Ghats are higher & continuous than W. Ghats"
       ],
       "answer": 2,
       "explanation": "Western Ghats (avg ~1,500 m, continuous, higher N→S) = Sahyadri, Nilgiris, Anaimalai, Cardamom. Eastern Ghats (discontinuous, eroded by east-flowing rivers) = Javadi, Palconda, Nallamala, Veliconda, Mahendragiri. Both meet at Nilgiris.",
@@ -165,10 +164,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which mineral resources are specifically listed in NCERT as rich reserves of the Meghalaya Plateau (Garo, Khasi, Jaintia Hills)?",
       "options": [
-        "Copper, zinc, bauxite, and tin",
-        "Mica, thorium, salt, and silver",
-        "Coal, iron ore, sillimanite, limestone, and uranium",
-        "Gold, diamonds, petroleum, and gypsum"
+        "Copper, zinc, bauxite & tin",
+        "Mica, thorium, salt & silver",
+        "Coal, iron, sillimanite & uranium",
+        "Gold, diamonds, petroleum & gypsum"
       ],
       "answer": 2,
       "explanation": "Similar to the Chotanagpur Plateau, the Meghalaya Plateau is rich in coal, iron ore, sillimanite, limestone, and uranium. Heavy SW monsoon rainfall has eroded Cherrapunji down to bare rocky surfaces.",
@@ -183,9 +182,9 @@ window.BPSC_CHAPTERS.push({
       "text": "What evidence proves that the Great Indian Desert (Marusthali, <150 mm rain/yr) was under the sea during the Mesozoic era?",
       "options": [
         "Volcanic basalt dykes near Bikaner",
-        "180-million-year-old wood fossils at Aakal Wood Fossils Park and marine deposits around Brahmsar near Jaisalmer",
-        "Coral atolls in the Luni river",
-        "Glacial tillite near Pushkar"
+        "Aakal wood fossils & Brahmsar marine beds",
+        "Submerged coral atolls in Luni valley",
+        "Permian glacial tillite near Pushkar"
       ],
       "answer": 1,
       "explanation": "Wood fossils (~180 million years old) at Aakal and marine deposits around Brahmsar near Jaisalmer corroborate Mesozoic marine submergence. The desert slopes north toward Sindh and south toward Rann of Kachchh (drained by ephemeral Luni).",
@@ -199,10 +198,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Why does India's Western Coastal Plain have more natural ports/harbours (Kandla, Mazagaon, Nhava Sheva, Marmagao, Mangalore, Cochin) than the Eastern Coastal Plain?",
       "options": [
-        "Because the East Coast is submerged",
-        "Because the West Coast forms huge deltas",
-        "Because the East Coast has no rivers",
-        "Because the West Coast is a SUBMERGED narrow coastal plain, whereas the East Coast is a broader EMERGENT coast with a 500-km-wide continental shelf"
+        "East Coast is submerged while West Coast is emergent",
+        "West Coast rivers build large deltas for deep ports",
+        "East Coast completely lacks perennial river estuaries",
+        "West Coast is submerged; East Coast is broad & emergent"
       ],
       "answer": 3,
       "explanation": "West coast = submerged, narrow (narrowest in middle), natural harbours, NO deltas, Kayals (backwaters) on Malabar coast (Nehru Trophy Vallamkali boat race in Punnamada Kayal, Kerala). East coast = emergent, broader, major deltas, 500 km shelf → fewer natural harbours.",
@@ -233,7 +232,7 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "In NCERT Class XI (2025–26 Reprint, p. 15), which channel is stated as broadly dividing the Lakshadweep & Minicoy coral islands (36 islands, 11 inhabited) between Amini (north) and Canannore (south)?",
       "options": [
-        "Nine Degree Channel (updated in NCERT 2025–26 Reprint)",
+        "Nine Degree Channel",
         "Duncan Passage",
         "Palk Strait",
         "Ten Degree Channel"
@@ -250,10 +249,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which irregular line marks the NORTHERN boundary of India's ancient, rigid Peninsular Block (composed of gneisses and granites since the Cambrian period)?",
       "options": [
-        "Along the Narmada river only",
-        "From Kachchh along the western flank of the Aravalli Range near Delhi, then roughly parallel to the Yamuna and Ganga up to the Rajmahal Hills and Ganga delta",
-        "Along the Tropic of Cancer strictly",
-        "From Mumbai to Chennai"
+        "Along the Narmada–Son rift valley line",
+        "Kachchh → Aravalli → Delhi → Yamuna–Ganga → Rajmahal",
+        "Strictly along the Tropic of Cancer line",
+        "From Mumbai coast east to Chennai coast"
       ],
       "answer": 1,
       "explanation": "NCERT p. 8: Kachchh → W. flank of Aravallis near Delhi → parallel to Yamuna & Ganga → Rajmahal Hills & Ganga delta (plus NE extensions Karbi Anglong & Meghalaya, and Rajasthan in west).",
@@ -318,10 +317,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "What proves the general slope (elevation tilt) of the Peninsular Plateau is from WEST to EAST, and which soil dominates its western and northwestern parts?",
       "options": [
-        "Southward flow of the Chambal | Desert soil dominates",
-        "Eastward flow of major Peninsular rivers into the Bay of Bengal | Black soil dominates W & NW Deccan",
-        "Westward flow of the Narmada | Alluvial soil dominates",
-        "Northward flow of the Kaveri | Laterite soil dominates"
+        "Southward Chambal flow | Desert soil dominates",
+        "Eastward Peninsular rivers | Black soil in W/NW",
+        "Westward Narmada flow | Alluvial soil dominates",
+        "Northward Kaveri flow | Laterite soil dominates"
       ],
       "answer": 1,
       "explanation": "Rising from 150 m to 600–900 m, the Peninsular Plateau tilts W→E (shown by east-flowing rivers); its W & NW parts have an emphatic presence of black soil, plus quartzite dykes serving as natural water-storage sites.",
@@ -335,10 +334,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which three ranges form the NORTHERN border of the Deccan Plateau, and which ranges bound the Central Highlands on the west and east?",
       "options": [
-        "Deccan N-border: Satpura, Maikal range & Mahadeo hills | Central Highlands: Aravalli (West) to Rajmahal Hills",
-        "Deccan N-border: Vindhyas only | Central Highlands: Nilgiris to Garo Hills",
-        "Deccan N-border: Aravalli | Central Highlands: Western Ghats to Eastern Ghats",
-        "Deccan N-border: Kaimur | Central Highlands: Shiwalik to Satpura"
+        "Deccan N: Satpura–Maikal–Mahadeo | Central: Aravalli–Rajmahal",
+        "Deccan N: Vindhyas only | Central: Nilgiris–Garo Hills",
+        "Deccan N: Aravalli Range | Central: W. Ghats–E. Ghats",
+        "Deccan N: Kaimur Hills | Central: Shiwalik–Satpura"
       ],
       "answer": 0,
       "explanation": "Deccan Plateau is bordered by Western Ghats (W), Eastern Ghats (E), and Satpura–Maikal–Mahadeo (N). Central Highlands (700–1,000 m, sloping N/NE) run from Aravallis (W) to Rajmahal Hills (E).",
@@ -355,7 +354,7 @@ window.BPSC_CHAPTERS.push({
         "Konkan → Kathiawar → Malabar → Coromandel",
         "Kachchh → Coromandel → Konkan → Malabar",
         "Malabar → Konkan → Goan → Kathiawar",
-        "Kachchh & Kathiawar coast (Gujarat) → Konkan coast (Maharashtra) → Goan coast (Goa/Karnataka) → Malabar coast (Kerala)"
+        "Kachchh–Kathiawar → Konkan → Goan → Malabar"
       ],
       "answer": 3,
       "explanation": "Western coast N→S: Kachchh & Kathiawar (Gujarat) → Konkan (Maharashtra) → Goan coast → Malabar coast (Karnataka & Kerala, famous for Kayals/backwaters & Punnamada Kayal boat race).",
@@ -369,10 +368,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which two principal groups of islets belong to the Andaman & Nicobar Islands (Bay of Bengal), and what type of rainfall and vegetation do these islands have?",
       "options": [
-        "Ritchie's Archipelago and Labyrinth Island | Convectional rainfall and Equatorial vegetation",
-        "Minicoy and Kavaratti | Winter cyclonic rain and Thorn forest",
-        "Amini and Canannore | Orographic snowfall and Tundra",
-        "Sagar and Majuli | Monsoon deciduous"
+        "Ritchie's & Labyrinth | Convectional rain, Equatorial",
+        "Minicoy & Kavaratti | Winter cyclonic rain, Thorn",
+        "Amini & Canannore | Orographic snow, Alpine Tundra",
+        "Sagar & Majuli | Monsoon rain, Tropical Deciduous"
       ],
       "answer": 0,
       "explanation": "NCERT p. 15: Bay of Bengal islands (~572 islets, 6°N–14°N, 92°E–94°E) include Ritchie's Archipelago and Labyrinth Island, receiving convectional rainfall with equatorial vegetation.",
@@ -420,10 +419,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Which TWO volcanic islands lie in Indian territory in the Andaman & Nicobar region (one active, one dormant)?",
       "options": [
-        "Barren Island and Narcondam Island",
-        "Minicoy and Kavaratti",
-        "Sagar Island and Majuli",
-        "Pamban and Rameshwaram"
+        "Barren and Narcondam Islands",
+        "Minicoy and Kavaratti Islands",
+        "Sagar and Majuli Islands",
+        "Pamban and Rameshwaram Islands"
       ],
       "answer": 0,
       "explanation": "BPSC 71st (2025) PYQ! Barren Island is India's only active volcano, while Narcondam Island (also in Andaman Sea) is an extinct/dormant volcanic island.",

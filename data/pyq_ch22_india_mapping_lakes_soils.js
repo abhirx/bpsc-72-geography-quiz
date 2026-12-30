@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "pyq_ch22_india_mapping_lakes_soils",
   "chapterNumber": 22,
@@ -80,10 +79,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Arrange these mountain ranges of Peninsular India from NORTH to SOUTH:",
       "options": [
-        "Vindhya → Ajanta → Satpura → Cardamom → Anaimalai",
+        "Vindhya → Ajanta → Satpura → Nilgiri → Cardamom → Anaimalai",
         "Vindhya → Satpura → Ajanta → Nilgiri → Anaimalai → Cardamom",
-        "Satpura → Vindhya → Nilgiri → Ajanta → Cardamom",
-        "Vindhya → Satpura → Cardamom → Anaimalai → Nilgiri"
+        "Satpura → Vindhya → Nilgiri → Ajanta → Anaimalai → Cardamom",
+        "Vindhya → Satpura → Cardamom → Anaimalai → Nilgiri → Ajanta"
       ],
       "answer": 1,
       "explanation": "Moving N→S: Vindhya → (Narmada) → Satpura → (Tapi) → Ajanta → Nilgiri → Anaimalai → Cardamom Hills (southernmost).",
@@ -98,7 +97,7 @@ window.BPSC_CHAPTERS.push({
       "text": "Arrange the four major Purvachal (North-East) hill ranges from NORTH to SOUTH:",
       "options": [
         "Naga Hills → Patkai Bum → Mizo Hills → Manipur Hills",
-        "Patkai Bum → Naga Hills → Manipur Hills → Mizo (Lushai) Hills",
+        "Patkai Bum → Naga Hills → Manipur Hills → Mizo Hills",
         "Mizo Hills → Manipur Hills → Naga Hills → Patkai Bum",
         "Patkai Bum → Manipur Hills → Naga Hills → Mizo Hills"
       ],
@@ -148,9 +147,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Arrange the following Eastern Ghats hill ranges from NORTH to SOUTH:",
       "options": [
-        "Nallamala → Mahendragiri → Javadi → Palkonda",
-        "Javadi → Palkonda → Nallamala → Mahendragiri",
-        "Veliconda → Nallamala → Mahendragiri → Javadi",
+        "Nallamala → Mahendragiri → Veliconda → Javadi → Palkonda",
+        "Javadi → Palkonda → Veliconda → Nallamala → Mahendragiri",
+        "Veliconda → Nallamala → Mahendragiri → Palkonda → Javadi",
         "Mahendragiri → Nallamala → Veliconda → Palkonda → Javadi"
       ],
       "answer": 3,
@@ -165,10 +164,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "What is \"Loktak\" (famous for floating phumdis and Keibul Lamjao National Park in Manipur)?",
       "options": [
-        "High-altitude glacial tarn in Ladakh",
-        "Saline playa lake in Rajasthan",
-        "Brackish-water lagoon in Odisha",
-        "Largest freshwater lake in North-East India"
+        "High-altitude glacial lake in Ladakh",
+        "Inland saline playa in Rajasthan",
+        "Brackish coastal lagoon in Odisha",
+        "Largest freshwater lake in NE India"
       ],
       "answer": 3,
       "explanation": "BPSC 71st (2025) PYQ! Loktak Lake (Manipur) is the largest freshwater lake in NE India, famous for floating phumdis and Keibul Lamjao (world's only floating National Park, home to Sangai deer).",
@@ -301,10 +300,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Why is Black Cotton Soil (Regur) of the Deccan Plateau called \"self-ploughing\" soil?",
       "options": [
-        "Because its clayey texture swells and turns sticky when wet, and shrinks creating wide cracks when dry",
-        "Because it is constantly eroded by rivers",
-        "Because earthworms never live in it",
-        "Because it contains high sand content"
+        "Clay swells when wet and cracks deeply when dry",
+        "Seasonal river floods plough the topsoil yearly",
+        "Dense earthworm colonies turn the soil naturally",
+        "High coarse sand content keeps it loose and airy"
       ],
       "answer": 0,
       "explanation": "Regur/Black soil (derived from Deccan basalt) swells when wet and cracks deeply when dry—aerating itself (\"self-ploughing\") and retaining moisture long for cotton.",
@@ -318,10 +317,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Laterite soil (from Latin \"later\" = brick) develops under which climatic conditions, and which crops thrive on it in Kerala, Karnataka, and Tamil Nadu?",
       "options": [
-        "Polar tundra | Saffron",
-        "High temperature & high rainfall causing intense leaching (silica washed away) | Tea, Coffee, and Cashew nuts",
+        "Polar tundra climate | Saffron & Apple",
+        "Hot wet leaching climate | Tea, Coffee & Cashew",
         "Arid desert climate | Wheat & Mustard",
-        "Low rainfall alluvial plains | Jute & Rice"
+        "Dry alluvial plains | Jute & Paddy"
       ],
       "answer": 1,
       "explanation": "Intense leaching in high-temp, heavy-rain areas washes away lime & silica, leaving iron/aluminium-rich Laterite (poor in organic matter, N, P, Ca). Ideal for cashew nuts (red laterite), tea & coffee.",
@@ -335,10 +334,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "What gives Red Soil its characteristic reddish colour, and why does it turn YELLOW?",
       "options": [
-        "High humus content | turns yellow in winter",
-        "Volcanic ash | turns yellow in dry summers",
-        "Presence of limestone | turns yellow due to sand",
-        "Wide diffusion of iron in crystalline & metamorphic rocks | looks yellow when in a hydrated form"
+        "High organic humus | turns yellow in winter",
+        "Basaltic volcanic ash | turns yellow in summer",
+        "Limestone nodules | turns yellow with coarse sand",
+        "Iron diffusion in rocks | turns yellow when hydrated"
       ],
       "answer": 3,
       "explanation": "Red soil develops on crystalline igneous/metamorphic rocks (low rainfall E & S Deccan); iron diffusion gives the red colour, turning yellow when hydrated.",
@@ -352,9 +351,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which of the following are ALL ores of IRON (as tested in BPSC 70th 2024 PYQ)?",
       "options": [
-        "Galena, Sphalerite, Cinnabar",
-        "Bauxite, Cryolite, Corundum",
-        "Pitchblende, Monazite, Thorianite",
+        "Galena, Sphalerite, Cinnabar, Argentite",
+        "Bauxite, Cryolite, Corundum, Diaspore",
+        "Pitchblende, Monazite, Thorianite, Carnotite",
         "Haematite, Magnetite, Limonite, Siderite"
       ],
       "answer": 3,
@@ -371,7 +370,7 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "Cuddapah system | Bihar",
         "Dharwar system | Rajasthan",
-        "Gondwana system | Jharkhand (Singhbhum)",
+        "Gondwana system | Jharkhand",
         "Vindhyan system | Odisha"
       ],
       "answer": 2,

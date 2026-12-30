@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bpsc72-geo-quiz-hub-v5';
+const CACHE_NAME = 'bpsc72-geo-quiz-hub-v6';
 const ASSETS = [
   './',
   './index.html',

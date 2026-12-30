@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "fpg_ch05_geomorphic",
   "chapterNumber": 5,
@@ -33,10 +32,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In geomorphology, what is the difference between Degradation, Aggradation, and Gradation?",
       "options": [
-        "Degradation = wearing down of relief/elevations; Aggradation = filling up of basins/depressions; Gradation = wearing down of relief variations through erosion",
-        "Endogenic forces cause degradation while exogenic forces build mountains",
-        "Gradation is purely an endogenic process",
-        "Degradation = filling depressions; Aggradation = wearing down elevations"
+        "Degradation: wears relief; Aggradation: fills basins; Gradation: levels relief",
+        "Endogenic forces degrade relief while exogenic forces build mountains",
+        "Gradation is an internal endogenic process without surface erosion",
+        "Degradation: fills basins; Aggradation: wears down high elevations"
       ],
       "answer": 0,
       "explanation": "Endogenic forces are mainly land-building; exogenic forces are mainly land-wearing, causing degradation (wearing down elevations) and aggradation (filling depressions).",
@@ -50,10 +49,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "How does Orogeny differ from Epeirogeny under Diastrophism?",
       "options": [
-        "Orogeny = continental building (simple warping); Epeirogeny = mountain building (severe folding)",
-        "Orogeny = mountain building through severe folding in long narrow belts; Epeirogeny = continental building via uplift/warping of large crustal parts",
-        "Orogeny is exogenic; Epeirogeny is endogenic",
-        "Neither causes metamorphism"
+        "Orogeny: continental warping; Epeirogeny: mountain folding",
+        "Orogeny: mountain folding; Epeirogeny: continental uplift",
+        "Orogeny: exogenic erosion; Epeirogeny: endogenic uplift",
+        "Orogeny: rapid volcanism; Epeirogeny: chemical weathering"
       ],
       "answer": 1,
       "explanation": "Diastrophism includes orogeny (mountain building via severe folding), epeirogeny (continent building via broad uplift/warping), earthquakes, and plate tectonics. All induce PVT changes causing metamorphism.",
@@ -67,10 +66,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "What are the main sources of internal energy driving endogenic geomorphic processes?",
       "options": [
-        "Radioactivity, rotational and tidal friction, and primordial heat from Earth's origin",
-        "Gravity and atmospheric pressure alone",
-        "Solar insolation and wind gradients",
-        "Photosynthesis and chemical solution"
+        "Radioactivity, tidal friction & primordial heat",
+        "Surface gravity and atmospheric pressure gradients",
+        "Solar insolation and planetary wind circulation",
+        "Photosynthesis, carbonation & chemical solution"
       ],
       "answer": 0,
       "explanation": "Endogenic energy comes mainly from radioactivity, rotational & tidal friction, and primordial heat—inducing diastrophism and volcanism via geothermal gradients.",
@@ -101,10 +100,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why is Weathering described as an \"in-situ\" (on-site) process?",
       "options": [
-        "Because it occurs only inside the mantle",
-        "Because it requires glaciers to transport boulders",
-        "Because it happens only in limestone caves",
-        "Because rocks undergo mechanical disintegration and chemical decomposition with very little or no motion/transportation of materials"
+        "It occurs exclusively inside the upper mantle",
+        "It depends on glaciers to carry rock boulders",
+        "It takes place only inside limestone caverns",
+        "Rocks break down on-site with minimal transport"
       ],
       "answer": 3,
       "explanation": "Weathering breaks down rocks mechanically and chemically on-site with negligible movement—unlike erosion, which actively acquires and transports rock debris.",
@@ -135,10 +134,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Regarding \"Exfoliation\", which statement from NCERT p. 41 is strictly accurate?",
       "options": [
-        "Exfoliation is a chemical weathering process",
-        "Exfoliation occurs exclusively in tropical rainforests",
-        "Exfoliation domes form only by frost wedging",
-        "Exfoliation is a RESULT, not a process; exfoliation domes result from unloading while tors result from thermal expansion"
+        "It is a chemical weathering process in granite",
+        "It occurs exclusively in humid tropical forests",
+        "Exfoliation domes form strictly by frost wedging",
+        "It is a result: domes by unloading, tors by heating"
       ],
       "answer": 3,
       "explanation": "NCERT explicitly highlights: \"Exfoliation is a result but not a process.\" Flaking off of curved sheets yields smooth rounded surfaces—exfoliation domes (unloading) and tors (thermal expansion).",
@@ -152,10 +151,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "What is \"Enrichment\" in the context of the economic significance of weathering?",
       "options": [
-        "Adding chemical fertilizers to farmland",
-        "Deposition of river silt on floodplains",
-        "Removal of unwanted materials via leaching by groundwater, concentrating valuable ores to economically viable levels",
-        "Volcanic injection of gold veins"
+        "Adding chemical fertilizers to leached farmland",
+        "Deposition of fertile river silt on floodplains",
+        "Leaching of unwanted matter to concentrate ores",
+        "Volcanic injection of gold veins into bedrock"
       ],
       "answer": 2,
       "explanation": "Weathering leaches away soluble/less valuable materials, enriching and concentrating residual ores like iron, manganese, aluminium (bauxite), and copper for economic mining.",
@@ -169,10 +168,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Which of the following statements about Mass Movements is INCORRECT?",
       "options": [
-        "Weathering is NOT a pre-requisite for mass movement (though it aids it)",
-        "Running water, glaciers, wind, and waves actively participate as geomorphic agents in mass movements",
-        "Mass movements transfer rock debris downslope under the direct influence of gravity",
-        "Mass movements do not come under erosion"
+        "Weathering aids mass movement but is not a pre-requisite",
+        "Water, glaciers, wind, and waves act as its geomorphic agents",
+        "Rock debris moves downslope directly under gravity's pull",
+        "Mass movements are classified separately from erosion"
       ],
       "answer": 1,
       "explanation": "No geomorphic agent (running water, wind, glacier, waves) carries debris in mass movements—gravity alone acts directly (though debris may carry air/water/ice with it). Hence mass movements are NOT erosion.",
@@ -186,10 +185,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "In landslide classification, how does a \"Slump\" differ from a \"Debris Slide\"?",
       "options": [
-        "Slump has no rotation; Debris slide rotates backward",
-        "Slump involves slipping of rock debris WITH backward rotation; Debris slide is rapid rolling/sliding WITHOUT backward rotation",
-        "Debris slide affects only hard bedrock",
-        "Slump occurs only underwater"
+        "Slump slides without rotation; Debris slide rotates backward",
+        "Slump slips with backward rotation; Debris slide lacks rotation",
+        "Slump affects only loose soil; Debris slide affects hard bedrock",
+        "Slump occurs only underwater; Debris slide occurs on dry cliffs"
       ],
       "answer": 1,
       "explanation": "Slump = slipping of one or more debris units with backward rotation; Debris slide = rapid rolling/sliding without backward rotation; Rockslide = sliding along bedding/joint/fault planes; Rock fall = free fall from superficial face.",
@@ -203,10 +202,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Why do landslides and debris avalanches still occur in the tectonically stable, hard-rock Western Ghats and Nilgiris (bordering TN, Karnataka, Kerala)?",
       "options": [
-        "Because they have steep vertical cliffs/escarpments, pronounced mechanical weathering, and heavy rainfall over short periods",
-        "Because of active volcanic eruptions",
-        "Because of glacial melting",
-        "Because they are made of unconsolidated sedimentary rocks like the Himalayas"
+        "Steep escarpments, mechanical weathering & heavy short rains",
+        "Frequent active volcanic eruptions along coastal fault lines",
+        "Seasonal glacial melting across high Nilgiri plateau peaks",
+        "Unconsolidated young sedimentary beds like the Himalayas"
       ],
       "answer": 0,
       "explanation": "While the Himalayas face frequent landslides due to tectonic activity and sedimentary/unconsolidated rocks, the stable Western Ghats & Nilgiris suffer rockfalls/landslides due to steep escarpments, mechanical weathering, and intense short-duration rainfall.",
@@ -254,9 +253,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Match these three soil-forming processes from NCERT p. 45:\n1. Eluviation\n2. Illuviation\n3. Desilication",
       "options": [
-        "1: Upward capillary rise of salts | 2: Humus decay | 3: Nitrogen fixation",
-        "1: Downward transport of soil components by water | 2: Deposition of those components down below | 3: Removal of silica in wet equatorial climates",
-        "1: Removal of silica | 2: Downward transport | 3: Deposition below",
+        "1: Capillary salt rise | 2: Humus decay | 3: Nitrogen fixation",
+        "1: Downward water transport | 2: Subsoil deposition | 3: Silica removal",
+        "1: Silica removal | 2: Downward transport | 3: Subsoil deposition",
         "1: Mechanical breaking | 2: Chemical oxidation | 3: Wind deflation"
       ],
       "answer": 1,
@@ -288,10 +287,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why is humus accumulation higher in sub-arctic and tundra climates than in humid tropical/equatorial climates?",
       "options": [
-        "Because intense bacterial activity in warm humid tropics rapidly consumes dead organic matter, leaving low humus, whereas cold climates slow bacterial decay so peat/humus accumulates",
-        "Because tundra has denser rainforests",
-        "Because Rhizobium destroys humus in the tropics",
-        "Because equatorial soils lack moisture"
+        "Slow bacterial decay in cold climates preserves humus",
+        "Tundra regions support much denser broadleaf forests",
+        "Rhizobium bacteria destroy all soil humus in tropics",
+        "Equatorial rains wash away bedrock before soil forms"
       ],
       "answer": 0,
       "explanation": "High temperature and moisture in humid tropics drive intense bacterial decomposition that consumes organic matter rapidly (low humus); cold climates suppress bacterial action, allowing humus/peat accumulation.",

@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "fpg_ch08_solar_heat",
   "chapterNumber": 8,
@@ -46,10 +45,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Which regions of the Earth receive the MAXIMUM insolation at the surface, and why does the Equator receive comparatively LESS?",
       "options": [
-        "Subtropical deserts receive maximum insolation due to least cloudiness; the Equator receives comparatively less due to heavy cloud cover",
-        "Equator receives maximum; subtropical deserts receive less",
-        "Poles receive maximum in June",
-        "Oceans receive more insolation than continents at the same latitude"
+        "Subtropical deserts (clear skies); Equator gets less",
+        "Equator gets maximum (overhead Sun); deserts get less",
+        "Polar circles get maximum insolation in June solstice",
+        "Oceans receive more insolation than land at same lat"
       ],
       "answer": 0,
       "explanation": "Surface insolation ranges from ~320 W/m² in the tropics to ~70 W/m² at the poles. Maximum insolation occurs over subtropical deserts (least cloudiness), not the cloudy Equator. Continents also receive more than oceans at the same latitude.",
@@ -64,9 +63,9 @@ window.BPSC_CHAPTERS.push({
       "text": "Which process causes the blue colour of the sky and the red colour of the rising and setting sun?",
       "options": [
         "Terrestrial radiation",
-        "Scattering of visible light by very small suspended particles in the troposphere",
-        "Conduction",
-        "Advection"
+        "Atmospheric scattering",
+        "Thermal conduction",
+        "Horizontal advection"
       ],
       "answer": 1,
       "explanation": "Very small suspended particles in the troposphere scatter the visible spectrum both to space and toward Earth—producing blue skies and red sunrises/sunsets.",
@@ -97,10 +96,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "The Earth's atmosphere is MAINLY heated directly by (NCERT Exercise):",
       "options": [
-        "Long-wave terrestrial radiation radiated from the Earth's surface (from below)",
+        "Long-wave terrestrial radiation",
         "Scattered solar radiation",
-        "Short-wave incoming solar radiation",
-        "Reflected solar radiation (albedo)"
+        "Short-wave solar radiation",
+        "Reflected albedo radiation"
       ],
       "answer": 0,
       "explanation": "The atmosphere is largely transparent to short-wave insolation and is heated indirectly from BELOW by long-wave terrestrial radiation absorbed by CO2 and other greenhouse gases.",
@@ -131,10 +130,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "Of the 51 units radiated back by Earth's surface as terrestrial radiation, how do they return to space to balance the 65 absorbed units?",
       "options": [
-        "All 65 units are trapped permanently",
-        "34 units go directly to space; 17 absorbed by atmosphere",
-        "17 units go directly to space; 34 units are absorbed by atmosphere",
-        "51 units go directly to space; 14 from atmosphere"
+        "All 65 units remain trapped permanently in air",
+        "34 units go to space; 17 absorbed by atmosphere",
+        "17 units go to space; 34 absorbed by atmosphere",
+        "51 units go to space; 14 absorbed by atmosphere"
       ],
       "answer": 2,
       "explanation": "Earth radiates 51 units: 17 directly to space + 34 absorbed by atmosphere (6 direct + 9 convection/turbulence + 19 latent heat of condensation). Atmosphere radiates 14+34 = 48 units to space; 17+48 = 65!",
@@ -149,9 +148,9 @@ window.BPSC_CHAPTERS.push({
       "text": "Between which latitudes does the Earth–atmosphere system have a SURPLUS net radiation balance (redistributed poleward by winds and ocean currents)?",
       "options": [
         "Between 60°N and 60°S",
-        "Between 23.5°N and 23.5°S only",
+        "Between 23.5°N and 23.5°S",
         "Only in the Northern Hemisphere",
-        "Between 40°N and 40°S (with a net deficit poleward of 40°)"
+        "Between 40°N and 40°S"
       ],
       "answer": 3,
       "explanation": "Fig. 8.3 (p. 70) shows a net radiation surplus between 40°N and 40°S and a net deficit near the poles; winds and ocean currents transfer this surplus heat poleward.",
@@ -165,10 +164,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "In January (Northern Hemisphere winter), how do Isotherms bend over the North Atlantic Ocean versus over the Eurasian continent?",
       "options": [
-        "Bend only in the Southern Hemisphere",
-        "Bend SOUTH over the North Atlantic and NORTH over Siberia",
-        "Run strictly straight parallel to latitudes",
-        "Bend NORTH over the North Atlantic and SOUTH over Europe/Siberia (cold landmass)"
+        "Bend only across the Southern Hemisphere",
+        "Bend south over North Atlantic, north over Siberia",
+        "Run strictly straight parallel to latitude lines",
+        "Bend north over North Atlantic, south over Siberia"
       ],
       "answer": 3,
       "explanation": "In January, warm Gulf Stream & North Atlantic Drift push isotherms northward over the North Atlantic, while cold continental interiors push isotherms sharply southward over Europe and Siberia. In the Southern Hemisphere (ocean-dominated), isotherms run nearly parallel to latitudes.",
@@ -183,9 +182,9 @@ window.BPSC_CHAPTERS.push({
       "text": "Where on Earth is the HIGHEST annual range of temperature (>60°C between Jan & July) recorded, and where is the LEAST range (~3°C) found?",
       "options": [
         "Highest: North Atlantic | Least: Central Asia",
-        "Highest: NE Eurasia (continentality) | Least: between 20°S and 15°N",
+        "Highest: NE Eurasia | Least: 20°S to 15°N",
         "Highest: Sahara Desert | Least: Antarctica",
-        "Highest: Amazon Basin | Least: Siberia"
+        "Highest: Amazon Basin | Least: Central Siberia"
       ],
       "answer": 1,
       "explanation": "Due to extreme continentality, north-eastern Eurasia (Siberia) records >60°C annual temperature range, while the tropical oceanic belt between 20°S and 15°N has the least range (~3°C).",
@@ -216,10 +215,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In hills and mountains, what is \"Air Drainage\", and how does it benefit crops on valley slopes?",
       "options": [
-        "Strong katabatic winds causing wildfires",
-        "Upward convection creating hailstorms",
-        "Warm air sinking into valleys",
-        "Heavy, dense cold night air flowing downslope under gravity into valley bottoms with warm air above"
+        "Strong katabatic winds triggering forest wildfires",
+        "Rapid upward convection generating summer hail",
+        "Warm moist valley air sinking onto mountain peaks",
+        "Dense cold night air draining down into valleys"
       ],
       "answer": 3,
       "explanation": "Cold dense air flows down mountain slopes like water into valley bottoms (valley inversion), leaving warmer air above and protecting orchards/plants on slopes from frost.",
@@ -233,10 +232,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "What does Planck's Law (highlighted in NCERT p. 73 box) state about radiation emitted by a body?",
       "options": [
-        "The hotter a body, the less energy it radiates and the longer the wavelength",
-        "The hotter a body, the MORE energy it radiates and the SHORTER the wavelength of that radiation",
-        "Cold bodies radiate short-wave radiation",
-        "All bodies radiate identical wavelengths regardless of temperature"
+        "Hotter body radiates less energy at longer wavelengths",
+        "Hotter body radiates more energy at shorter wavelengths",
+        "Cold bodies radiate short-wave ultraviolet energy",
+        "All bodies radiate identical wavelengths at any heat"
       ],
       "answer": 1,
       "explanation": "Planck's Law: Hotter body → more energy radiated + shorter wavelength (explaining why hot Sun emits short-wave insolation while cooler Earth emits long-wave terrestrial radiation).",
@@ -284,9 +283,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why do higher latitudes receive less solar energy per unit area from slant sun rays than lower latitudes receiving vertical rays?",
       "options": [
-        "Slant rays spread over a larger surface area AND pass through a greater depth of atmosphere",
-        "Slant rays have longer wavelengths",
-        "Atmosphere is absent over the equator",
+        "Spread over larger area & thicker air path",
+        "Slant sun rays possess longer wavelengths",
+        "Atmospheric gases are absent at the equator",
         "Slant rays travel slower than vertical rays"
       ],
       "answer": 0,
@@ -321,7 +320,7 @@ window.BPSC_CHAPTERS.push({
         "+10°C to +15°C",
         "0°C to −5°C",
         "−80°C uniformly",
-        "−18°C to −48°C (due to extreme continentality in Siberia)"
+        "−18°C to −48°C"
       ],
       "answer": 3,
       "explanation": "In January, equatorial oceans average >27°C, tropics >24°C, mid-latitudes 2°C to 0°C, and Eurasian continental interior −18°C to −48°C.",
@@ -335,10 +334,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "What is \"Specific Heat\" as defined in the NCERT Ch. 8 box, and why does it make coastal areas more equable than continental interiors?",
       "options": [
-        "Temperature difference between warmest and coldest months",
-        "Heat radiated by clouds at night",
-        "Energy needed to raise the temperature of 1 gram of a substance by 1°C",
-        "Energy required to freeze 1 kg of ice"
+        "Temperature gap between warmest and coldest months",
+        "Heat radiated back by low clouds during night",
+        "Energy to raise 1 g of a substance by 1°C",
+        "Energy required to freeze 1 kg of pure water"
       ],
       "answer": 2,
       "explanation": "Specific heat = energy needed to raise 1 g of a substance by 1°C. Water heats and cools much more slowly than land, moderating coastal temperatures via sea/land breezes.",
@@ -352,10 +351,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Although Earth receives slightly MORE solar insolation at Perihelion (3 Jan) than at Aphelion (4 July), why does this NOT cause noticeable daily weather changes?",
       "options": [
-        "Because clouds block 100% of sunlight in January",
-        "Because its effect is masked by larger factors like land–sea distribution and atmospheric circulation",
-        "Because oceans absorb no heat in January",
-        "Because Earth stops rotating at perihelion"
+        "Thick clouds block all incoming sunlight in January",
+        "Land–sea contrast & circulation mask its small effect",
+        "World oceans absorb almost no heat during January",
+        "Earth's axial rotation slows down at perihelion"
       ],
       "answer": 1,
       "explanation": "NCERT p. 67 explains that the slight solar output variation between 3 Jan (147M km) and 4 July (152M km) is masked by land–sea distribution and atmospheric circulation.",

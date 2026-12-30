@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "fpg_ch07_atmosphere",
   "chapterNumber": 7,
@@ -42,10 +41,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "At what heights do (i) Carbon dioxide & Water vapour disappear, and (ii) Oxygen become almost negligible in the atmosphere (NCERT Exercise)?",
       "options": [
-        "CO2 & Water vapour: up to 90 km | Oxygen negligible: at 120 km",
-        "CO2 & Water vapour: up to 120 km | Oxygen negligible: at 90 km",
-        "Both disappear at 32 km",
-        "CO2 & Water vapour: up to 50 km | Oxygen negligible: at 90 km"
+        "CO2 & H2O: up to 90 km | Oxygen negligible: 120 km",
+        "CO2 & H2O: up to 120 km | Oxygen negligible: 90 km",
+        "CO2 & H2O: up to 32 km | Oxygen negligible: 32 km",
+        "CO2 & H2O: up to 50 km | Oxygen negligible: 90 km"
       ],
       "answer": 0,
       "explanation": "NCERT p. 64: Carbon dioxide and water vapour are found only up to 90 km, while Oxygen becomes almost negligible at a height of 120 km.",
@@ -59,10 +58,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why is Carbon Dioxide (CO2) meteorologically crucial and largely responsible for the greenhouse effect?",
       "options": [
-        "It absorbs all ultraviolet rays between 10 and 50 km",
-        "It is transparent to incoming short-wave solar radiation but opaque to outgoing long-wave terrestrial radiation",
-        "It is opaque to incoming solar radiation and transparent to terrestrial radiation",
-        "It accounts for 78% of the atmosphere"
+        "Absorbs ultraviolet rays between 10 and 50 km",
+        "Transparent to solar rays; opaque to terrestrial rays",
+        "Opaque to solar rays; transparent to terrestrial rays",
+        "Accounts for nearly 78% of the dry atmosphere"
       ],
       "answer": 1,
       "explanation": "CO2 lets incoming short-wave solar radiation pass through, but absorbs and reflects back outgoing long-wave terrestrial radiation—warming the lower atmosphere (greenhouse effect).",
@@ -76,10 +75,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "Between which altitudes is Ozone primarily found, and what is the maximum volume percentage of Water Vapour in warm wet tropics vs cold dry deserts/poles?",
       "options": [
-        "Ozone: 10–50 km | Water vapour: up to 4% (tropics) vs <1% (deserts/poles)",
-        "Ozone: 0–10 km | Water vapour: constant 4% everywhere",
-        "Ozone: 50–80 km | Water vapour: up to 21% (tropics) vs 4% (poles)",
-        "Ozone: 80–400 km | Water vapour: up to 10% (tropics)"
+        "Ozone: 10–50 km | H2O: up to 4% (tropics), <1% (poles)",
+        "Ozone: 0–10 km | H2O: uniform 4% across all latitudes",
+        "Ozone: 50–80 km | H2O: up to 21% (tropics), 4% (poles)",
+        "Ozone: 80–400 km | H2O: up to 10% (tropics), 2% (poles)"
       ],
       "answer": 0,
       "explanation": "Ozone is found between 10 and 50 km (absorbing UV rays). Water vapour decreases with altitude and from equator to poles: up to 4% by volume in warm wet tropics, <1% in dry deserts/poles.",
@@ -93,10 +92,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Where is the HIGHER concentration of dust particles found in the atmosphere, and what crucial meteorological role do dust & salt particles play?",
       "options": [
-        "Highest in the stratosphere | Reflect radio waves",
-        "Highest in subtropical and temperate regions | Act as hygroscopic nuclei around which water vapour condenses to form clouds",
-        "Uniform across all latitudes | Cause greenhouse warming only",
-        "Highest in equatorial & polar regions | Absorb UV rays"
+        "Stratosphere | Reflect high-frequency radio waves",
+        "Subtropics & temperate | Hygroscopic nuclei for clouds",
+        "Uniform globally | Trap outgoing terrestrial radiation",
+        "Equator & poles | Absorb incoming ultraviolet radiation"
       ],
       "answer": 1,
       "explanation": "Dust particles (sea salts, fine soil, ash, pollen, soot, meteor dust) are concentrated in the lower atmosphere—highest in subtropical & temperate regions (dry winds) vs equatorial/polar regions—and act as hygroscopic nuclei for cloud formation.",
@@ -127,10 +126,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "What is the normal lapse rate in the Troposphere, and where is the Tropopause COLDER—over the Equator or over the Poles?",
       "options": [
-        "1°C per 165 m | Colder over the Equator (−80°C) than over the Poles (−45°C)",
-        "1°C per 1,000 m | Warmer over the Equator (+10°C)",
-        "6.5°C per 100 m | Same temperature (−50°C) everywhere",
-        "1°C per 165 m | Colder over the Poles (−80°C) than over the Equator (−45°C)"
+        "1°C/165 m | Colder over Equator (−80°C) than Poles (−45°C)",
+        "1°C/1,000 m | Warmer over Equator (+10°C) than Poles (−20°C)",
+        "6.5°C/100 m | Uniform −50°C over both Equator and Poles",
+        "1°C/165 m | Colder over Poles (−80°C) than Equator (−45°C)"
       ],
       "answer": 0,
       "explanation": "Classic UPSC/BPSC trap! Temperature falls 1°C every 165 m (6.5°C/km). Because the troposphere is much taller over the equator (18 km vs 8 km at poles), air cools longer—reaching −80°C at the equatorial tropopause vs −45°C at the polar tropopause!",
@@ -161,10 +160,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which gas constitutes the largest portion of Earth's atmosphere, and why does water vapour act like a thermal blanket for the Earth?",
       "options": [
-        "Argon | Water vapour cools the stratosphere",
-        "Nitrogen (~78%) | Water vapour absorbs part of incoming insolation and preserves Earth's radiated heat, preventing extreme heat or cold",
-        "Carbon dioxide | Water vapour blocks only short-wave light",
-        "Oxygen (~21%) | Water vapour reflects all UV rays"
+        "Argon (~1%) | Water vapour cools the upper stratosphere",
+        "Nitrogen (~78%) | Water vapour absorbs & preserves Earth's heat",
+        "Carbon dioxide | Water vapour blocks incoming short-wave light",
+        "Oxygen (~21%) | Water vapour reflects all solar UV rays"
       ],
       "answer": 1,
       "explanation": "Nitrogen is the most abundant gas in the atmosphere. Water vapour (0–4% by volume, decreasing with altitude and poleward) absorbs part of insolation and preserves terrestrial heat, acting like a blanket and influencing air stability/instability.",
@@ -195,10 +194,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "On what two primary physical properties is the atmospheric column divided into five distinct layers, and why is the Tropopause named a \"pause\"?",
       "options": [
-        "Humidity and wind speed | Because winds stop completely",
-        "Density and temperature | Because temperature remains nearly constant at the tropopause boundary separating troposphere and stratosphere",
-        "Pressure and rainfall | Because clouds stop forming at 50 km",
-        "Oxygen and nitrogen ratio | Because gravity ends there"
+        "Humidity & wind speed | Winds cease at the boundary",
+        "Density & temperature | Temperature stays nearly constant",
+        "Pressure & rainfall | Cloud formation ends at 50 km",
+        "Oxygen & nitrogen ratio | Earth's gravity ends there"
       ],
       "answer": 1,
       "explanation": "Atmospheric density is highest near the surface and falls with altitude; the five layers are demarcated by temperature conditions. At the tropopause, temperature stops falling and stays nearly constant.",
@@ -213,9 +212,9 @@ window.BPSC_CHAPTERS.push({
       "text": "In which atmospheric layer does temperature drop to its LOWEST point (reaching −100°C at ~80 km altitude)?",
       "options": [
         "Stratosphere",
-        "Ionosphere / Thermosphere",
+        "Thermosphere",
         "Troposphere",
-        "Mesosphere (at the Mesopause)"
+        "Mesosphere"
       ],
       "answer": 3,
       "explanation": "In the Mesosphere (50–80 km), temperature decreases again with height and plunges to −100°C at 80 km (mesopause)—making it the coldest layer of the atmosphere!",
@@ -247,8 +246,8 @@ window.BPSC_CHAPTERS.push({
       "text": "Although Earth's atmosphere has five layers, which layers are geographers primarily concerned with according to NCERT p. 66?",
       "options": [
         "Ionosphere and Exosphere",
-        "Only the Thermosphere",
-        "The first two layers (Troposphere and Stratosphere)",
+        "Thermosphere and Exosphere",
+        "Troposphere and Stratosphere",
         "Mesosphere and Exosphere"
       ],
       "answer": 2,

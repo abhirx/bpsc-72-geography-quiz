@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "fpg_ch09_circulation",
   "chapterNumber": 9,
@@ -30,9 +29,9 @@ window.BPSC_CHAPTERS.push({
       "text": "What is the average atmospheric pressure at mean sea level, and at what approximate rate does pressure decrease with height in the lower atmosphere?",
       "options": [
         "1,000 mb | ~10 mb per 1 m rise",
-        "540.48 mb | ~5 mb per 100 m rise",
-        "1,013.2 mb | ~1 mb per 10 m rise in elevation",
-        "898.76 mb | ~1 mb per 165 m rise"
+        "540.5 mb | ~5 mb per 100 m rise",
+        "1,013.2 mb | ~1 mb per 10 m rise",
+        "898.8 mb | ~1 mb per 165 m rise"
       ],
       "answer": 2,
       "explanation": "Average sea-level pressure is 1,013.2 mb (Table 9.1: 1,013.25 mb at sea level → 898.76 mb at 1 km → 540.48 mb at 5 km → 265 mb at 10 km). Pressure falls ~1 mb per 10 m.",
@@ -46,10 +45,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Although the vertical pressure gradient force is much larger than the horizontal pressure gradient, why do we NOT experience strong upward winds?",
       "options": [
-        "Because Coriolis force cancels vertical motion",
-        "Because it is generally balanced by a nearly equal and opposite gravitational force",
-        "Because friction stops vertical winds",
-        "Because air pressure increases with altitude"
+        "Coriolis force cancels out vertical air motion",
+        "Nearly equal opposite gravity balances it",
+        "Surface friction stops all vertical ascent",
+        "Atmospheric pressure increases with altitude"
       ],
       "answer": 1,
       "explanation": "The large upward vertical pressure gradient force is balanced by the downward pull of gravity, preventing violent upward gusts.",
@@ -80,10 +79,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Why do Tropical Cyclones NOT form right at the Equator?",
       "options": [
-        "Sea surface temperature is below 27°C at the equator",
-        "There is no water vapour at the equator",
-        "Coriolis force is ZERO at the equator, so winds blow perpendicular to isobars and fill the low pressure instead of intensifying into a spiral",
-        "Surface friction is maximum over the equatorial oceans"
+        "Sea surface temperature stays below 27°C there",
+        "Equatorial air lacks sufficient water vapour",
+        "Zero Coriolis force prevents spiral rotation",
+        "Ocean surface friction peaks at the equator"
       ],
       "answer": 2,
       "explanation": "Without Coriolis deflection at the equator, winds blow straight across isobars into the low-pressure centre, filling it instead of spiralling around it.",
@@ -97,9 +96,9 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In the upper atmosphere (2–3 km above the surface, free from surface friction), when straight isobars allow Pressure Gradient Force to balance Coriolis Force, the resulting wind blows:",
       "options": [
-        "Parallel to the isobars—known as a Geostrophic Wind",
-        "Strictly from east to west",
-        "Perpendicular to the isobars (Trade Wind)",
+        "Parallel to isobars (Geostrophic Wind)",
+        "Strictly east-to-west (Easterly Jet)",
+        "Perpendicular to isobars (Trade Wind)",
         "Vertically downward (Katabatic Wind)"
       ],
       "answer": 0,
@@ -114,10 +113,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "What is the direction of wind circulation around a Cyclone (Low pressure) and an Anticyclone (High pressure) in the Northern Hemisphere (Table 9.2)?",
       "options": [
-        "Both Clockwise",
-        "Cyclone (Low): Clockwise | Anticyclone (High): Anticlockwise",
-        "Cyclone (Low): Anticlockwise | Anticyclone (High): Clockwise",
-        "Both Anticlockwise"
+        "Cyclone: Clockwise | Anticyclone: Clockwise",
+        "Cyclone: Clockwise | Anticyclone: Anticlockwise",
+        "Cyclone: Anticlockwise | Anticyclone: Clockwise",
+        "Cyclone: Anticlockwise | Anticyclone: Anticlockwise"
       ],
       "answer": 2,
       "explanation": "Table 9.2: Northern Hemisphere — Cyclone (Low) = Anticlockwise (converging & rising), Anticyclone (High) = Clockwise (subsiding & diverging). Opposite in the Southern Hemisphere.",
@@ -134,7 +133,7 @@ window.BPSC_CHAPTERS.push({
         "Equatorial High → Subtropical Low → Sub-polar High → Polar Low",
         "Equatorial Low → Polar High → Subtropical High → Sub-polar Low",
         "Subtropical High → Equatorial Low → Sub-polar Low → Polar High",
-        "Equatorial Low (0°) → Subtropical High (30°N/S) → Sub-polar Low (60°N/S) → Polar High (90°N/S)"
+        "Equatorial Low → Subtropical High → Sub-polar Low → Polar High"
       ],
       "answer": 3,
       "explanation": "Global pressure belts alternate: Equatorial Low (ITCZ, 0°), Subtropical High (30°N/S), Sub-polar Low (60°N/S), Polar High (90°). They shift north in NH summer and south in NH winter with the Sun.",
@@ -148,10 +147,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "In the ENSO (El Nino–Southern Oscillation) phenomenon, what happens off the coast of Peru in South America?",
       "options": [
-        "Warm water from the central Pacific drifts toward the South American coast, replacing the cool Peruvian (Humboldt) current, linked to pressure seesaw between Central Pacific and Australia",
-        "Monsoon rainfall in India always increases",
-        "Cold Antarctic water replaces the warm Peruvian current",
-        "Trade winds become extraordinarily strong"
+        "Warm Pacific water replaces cool Peruvian current",
+        "Indian southwest monsoon rainfall always surges",
+        "Cold Antarctic water replaces cool Peruvian current",
+        "Southeast trade winds grow unusually strong"
       ],
       "answer": 0,
       "explanation": "El Nino is the appearance of warm central Pacific water off Peru replacing the cool Peruvian current; coupled with Central Pacific–Australia pressure changes (Southern Oscillation), it forms ENSO.",
@@ -200,9 +199,9 @@ window.BPSC_CHAPTERS.push({
       "text": "In an Extra-Tropical Cyclone, when the faster-moving cold front overtakes the warm front and completely lifts the warm air mass above the land surface, what is formed?",
       "options": [
         "Stationary front",
-        "Occluded front (leading to dissipation of the cyclone)",
-        "Inter-Tropical Convergence Zone",
-        "Eye wall"
+        "Occluded front",
+        "Inter-Tropical Convergence",
+        "Cyclone eye wall"
       ],
       "answer": 1,
       "explanation": "Extra-tropical cyclones form along the polar front; when the faster cold front overtakes the warm front and lifts warm air fully off the ground, an occluded front forms and the cyclone dissipates.",
@@ -216,10 +215,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "BPSC Trap",
       "text": "Compare Extra-Tropical Cyclones with Tropical Cyclones on origin, fronts, and direction of movement:",
       "options": [
-        "Extra-tropical cyclones have higher wind velocities than tropical cyclones",
-        "Tropical cyclones cover a much larger area than extra-tropical cyclones",
-        "Extra-tropical: have clear frontal system, form over land & sea, move WEST to EAST | Tropical: NO frontal system, form ONLY over warm seas (>27°C), move EAST to WEST",
-        "Extra-tropical: move east to west, only over seas | Tropical: have fronts, move west to east"
+        "Extra-tropical: higher wind velocities than tropical cyclones",
+        "Tropical: cover much larger area than extra-tropical cyclones",
+        "Extra-tropical: fronts, land/sea, W→E | Tropical: no fronts, sea, E→W",
+        "Extra-tropical: E→W, sea only | Tropical: clear fronts, W→E"
       ],
       "answer": 2,
       "explanation": "Extra-tropical = fronts present, land+sea origin, larger area, move West→East. Tropical = no fronts, warm oceans (>27°C) only, dissipate on land, higher wind speeds (up to 250 km/h), move East→West.",
@@ -233,10 +232,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Mapping",
       "text": "Match the regional names of Tropical Cyclones with their ocean basins:",
       "options": [
-        "Indian Ocean: Typhoons | Atlantic: Willy-willies | W. Pacific: Hurricanes | W. Australia: Cyclones",
-        "Indian Ocean: Cyclones | Atlantic: Hurricanes | W. Pacific & S. China Sea: Typhoons | W. Australia: Willy-willies",
-        "Atlantic: Typhoons | W. Pacific: Hurricanes | W. Australia: Tornadoes",
-        "Indian Ocean: Hurricanes | W. Australia: Typhoons"
+        "Indian: Typhoons | Atlantic: Willy-willies | W. Pacific: Hurricanes | Australia: Cyclones",
+        "Indian: Cyclones | Atlantic: Hurricanes | W. Pacific: Typhoons | W. Australia: Willy-willies",
+        "Indian: Hurricanes | Atlantic: Typhoons | W. Pacific: Cyclones | W. Australia: Tornadoes",
+        "Indian: Willy-willies | Atlantic: Cyclones | W. Pacific: Hurricanes | W. Australia: Typhoons"
       ],
       "answer": 1,
       "explanation": "NCERT p. 83: Cyclones (Indian Ocean), Hurricanes (Atlantic), Typhoons (Western Pacific & South China Sea), Willy-willies (Western Australia).",
@@ -250,10 +249,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In a mature Tropical Cyclone, what are the contrasting conditions inside the \"Eye\" versus the \"Eye Wall\", and what is the energy source that intensifies the storm?",
       "options": [
-        "Eye = maximum wind speed; Eye Wall = calm; Energy = friction with land",
-        "Eye = rising warm air; Eye Wall = subsiding dry air",
-        "Energy comes from cold ocean currents",
-        "Eye = calm with subsiding air; Eye Wall = maximum wind velocity (up to 250 km/h) & torrential rain; Energy = latent heat of condensation in towering cumulonimbus clouds"
+        "Eye: max wind; Eye Wall: calm; Energy: land friction",
+        "Eye: rising air; Eye Wall: subsiding; Energy: Coriolis",
+        "Eye: heavy rain; Eye Wall: dry air; Energy: cold ocean",
+        "Eye: calm subsiding; Eye Wall: max wind; Energy: latent heat"
       ],
       "answer": 3,
       "explanation": "The Eye is calm with subsiding air; the surrounding Eye Wall has intense spiralling ascent up to the tropopause, peak winds (~250 km/h), and torrential rain powered by condensation in cumulonimbus clouds. Cyclones crossing 20°N generally recurve and turn more destructive.",
@@ -284,10 +283,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In the Tricellular Model of General Atmospheric Circulation (Fig. 9.6), match the three meridional cells with their latitude belts:\n1. Hadley Cell\n2. Ferrel Cell\n3. Polar Cell",
       "options": [
-        "All three occur only in the Northern Hemisphere",
+        "All three cells occur only in Northern Hemisphere",
         "1: 60°–90° | 2: 0°–30° | 3: 30°–60°",
         "1: 30°–60° | 2: 60°–90° | 3: 0°–30°",
-        "1: Tropics | 2: Middle latitudes | 3: Polar latitudes"
+        "1: 0°–30° | 2: 30°–60° | 3: 60°–90°"
       ],
       "answer": 3,
       "explanation": "Tricellular circulation: Hadley Cell (0°–30°, Easterlies/Trades at surface), Ferrel Cell (30°–60°, Westerlies at surface), Polar Cell (60°–90°, Polar Easterlies at surface).",
@@ -301,10 +300,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Compare Sea Breeze and Land Breeze in coastal regions:",
       "options": [
-        "Both blow from land to sea",
-        "Sea Breeze blows at night; Land Breeze blows during day",
-        "Both are upper-tropospheric geostrophic winds",
-        "Sea Breeze blows during DAY from cooler high-pressure sea to warmer low-pressure land; Land Breeze blows at NIGHT from cooler high-pressure land to warmer low-pressure sea"
+        "Both Sea Breeze and Land Breeze blow from land to sea",
+        "Sea Breeze blows at night; Land Breeze blows by day",
+        "Both are upper-tropospheric frictionless geostrophic winds",
+        "Sea Breeze: day, sea→land; Land Breeze: night, land→sea"
       ],
       "answer": 3,
       "explanation": "Land heats faster by day (low pressure → Sea Breeze blows sea→land) and cools faster by night (high pressure → Land Breeze blows land→sea).",
@@ -318,10 +317,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "How does a Valley Breeze (daytime) differ from a Mountain Breeze (nighttime) in mountainous terrain?",
       "options": [
-        "By day, heated mountain slopes pull air UP the valley (Valley Breeze); by night, cooled slopes drain dense air DOWN into the valley",
-        "Both occur only over deserts",
-        "By day, air sinks into valleys; by night, air rises up peaks",
-        "Valley breeze is cold; Mountain breeze is hot"
+        "Day: air rises upslope; Night: drains downslope",
+        "Both valley and mountain breezes occur in deserts",
+        "Day: air sinks into valleys; Night: rises up peaks",
+        "Valley breeze is cold & dry; Mountain breeze warm"
       ],
       "answer": 0,
       "explanation": "Daytime slope heating creates upslope Valley Breeze; nighttime radiative cooling on slopes sends cool air downslope as Mountain Breeze (and from high plateaus/ice fields as Katabatic wind).",
@@ -335,10 +334,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Which instrument measures atmospheric pressure, and up to what height does surface Frictional Force generally influence wind speed?",
       "options": [
-        "Mercury or Aneroid Barometer | Frictional force extends up to 1–3 km elevation",
-        "Anemometer | Up to 100 m only",
-        "Seismograph | Up to 18 km",
-        "Hygrometer | Up to 50 km"
+        "Barometer | Friction acts up to 1–3 km",
+        "Anemometer | Friction acts up to 100 m",
+        "Seismograph | Friction acts up to 18 km",
+        "Hygrometer | Friction acts up to 50 km"
       ],
       "answer": 0,
       "explanation": "Atmospheric pressure is measured by a mercury or aneroid barometer (in millibars). Surface friction slows winds up to 1–3 km elevation and is minimal over the sea.",
@@ -352,10 +351,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "How many major Air Mass types are recognised by NCERT based on five homogeneous source regions?",
       "options": [
-        "4 types: Equatorial, Monsoon, Desert, and Tundra",
-        "5 types: Maritime Tropical (mT), Continental Tropical (cT), Maritime Polar (mP), Continental Polar (cP), and Continental Arctic (cA)",
-        "3 types: Warm, Cold, and Occluded",
-        "2 types: Cyclone and Anticyclone"
+        "4 types: Equatorial, Monsoon, Desert & Tundra",
+        "5 types: mT, cT, mP, cP & cA",
+        "3 types: Warm, Cold & Occluded",
+        "2 types: Cyclonic & Anticyclonic"
       ],
       "answer": 1,
       "explanation": "Five air masses: mT (warm tropical/subtropical oceans), cT (subtropical hot deserts), mP (cold high-latitude oceans), cP (very cold snow-covered high-lat continents), cA (permanently ice-covered Arctic/Antarctic).",
@@ -369,10 +368,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In an Extra-Tropical Cyclone, what cloud/weather contrast occurs along a Warm Front versus a Cold Front?",
       "options": [
-        "Cold fronts produce no clouds at all",
-        "Fronts occur mainly at the Equator",
-        "Warm air glides gently over cold air ahead of a warm front, whereas a cold front pushes warm air sharply upward producing towering cumulus clouds",
-        "Warm fronts move faster than cold fronts"
+        "Cold fronts produce no clouds or rainfall at all",
+        "Frontal systems occur mainly along the Equator",
+        "Warm front: gentle glide; Cold front: sharp uplift",
+        "Warm fronts always move faster than cold fronts"
       ],
       "answer": 2,
       "explanation": "Along a warm front, warm air glides over cold air giving a cloud sequence; along a faster-moving cold front, cold air wedges under warm air forcing rapid uplift and cumulus clouds until occlusion occurs.",
@@ -403,10 +402,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Numerical",
       "text": "Over the Bay of Bengal, Arabian Sea, and Indian Ocean, what is the typical diameter of a tropical cyclonic storm, its daily speed, and the latitude beyond which it generally recurves?",
       "options": [
-        "Diameter: 600–1,200 km | Speed: 300–500 km/day | Recurves after crossing 20°N",
-        "Diameter: 150 km | Speed: 1,000 km/day | Never recurves",
-        "Diameter: 50–100 km | Speed: 2,000 km/day | Recurves at 5°N",
-        "Diameter: 3,000 km | Speed: 50 km/day | Recurves at 45°N"
+        "600–1,200 km | 300–500 km/day | Recurves >20°N",
+        "150–300 km | 1,000 km/day | Never recurves",
+        "50–100 km | 2,000 km/day | Recurves at 5°N",
+        "3,000 km | 50 km/day | Recurves at 45°N"
       ],
       "answer": 0,
       "explanation": "NCERT p. 83: Eye/circulating core = 150–250 km; overall Indian Ocean storm diameter = 600–1,200 km; forward movement = 300–500 km/day; storms crossing 20°N generally recurve and turn more destructive.",

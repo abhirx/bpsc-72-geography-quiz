@@ -1,5 +1,4 @@
 window.BPSC_CHAPTERS = window.BPSC_CHAPTERS || [];
-
 window.BPSC_CHAPTERS.push({
   "id": "fpg_ch02_earth_origin",
   "chapterNumber": 2,
@@ -29,7 +28,7 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "Who originally proposed the Nebular Hypothesis, and who revised it in 1796?",
       "options": [
-        "Proposed by Immanuel Kant; revised by Laplace (1796)",
+        "Proposed by Immanuel Kant; revised by Laplace",
         "Proposed by Otto Schmidt; revised by Edwin Hubble",
         "Proposed by Laplace; revised by Immanuel Kant",
         "Proposed by Fred Hoyle; revised by Carl Weizascar"
@@ -47,7 +46,7 @@ window.BPSC_CHAPTERS.push({
       "text": "In 1950, who revised the Nebular Hypothesis proposing a solar nebula of hydrogen, helium, and dust forming a disk-shaped cloud via friction and collision?",
       "options": [
         "McKenzie and Parker",
-        "Otto Schmidt (Russia) and Carl Weizascar (Germany)",
+        "Otto Schmidt and Carl Weizascar",
         "James Jeans and Harold Jeffrey",
         "Chamberlain and Moulton"
       ],
@@ -80,10 +79,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "Why does NCERT say the inflating-balloon analogy for the expanding universe is only \"partially correct\"?",
       "options": [
-        "Because balloons expand at the speed of light",
-        "Because space between galaxies is shrinking",
-        "Because on a balloon the marked points themselves expand, whereas observations show galaxies themselves do NOT expand",
-        "Because galaxies move closer together over time"
+        "Balloons expand faster than the speed of light",
+        "Space between distant galaxies is contracting",
+        "Marked points expand, whereas galaxies do not",
+        "Galaxies drift closer to each other over time"
       ],
       "answer": 2,
       "explanation": "While the space between galaxies increases, observations do not support the expansion of the galaxies themselves—unlike painted dots on an inflating balloon.",
@@ -99,8 +98,8 @@ window.BPSC_CHAPTERS.push({
       "options": [
         "4.6 billion years ago | within 3 minutes",
         "4.6 billion years ago | within 300,000 years",
-        "13.7 billion years ago | within the first 3 minutes",
-        "13.7 billion years ago | after 5–6 billion years"
+        "13.7 billion years ago | within 3 minutes",
+        "13.7 billion years ago | after 5 billion years"
       ],
       "answer": 2,
       "explanation": "The Big Bang occurred ~13.7 billion years ago. Within the first 3 minutes, the first atom began to form; within 300,000 years, temperature dropped to 4,500 K and the universe became transparent.",
@@ -115,7 +114,7 @@ window.BPSC_CHAPTERS.push({
       "text": "What was Fred Hoyle's alternative to the Expanding Universe (Big Bang) theory?",
       "options": [
         "Planetesimal Hypothesis",
-        "Steady State Concept (universe roughly the same at any point of time)",
+        "Steady State Concept",
         "Convectional Current Theory",
         "Tidal Hypothesis"
       ],
@@ -132,7 +131,7 @@ window.BPSC_CHAPTERS.push({
       "text": "A \"Light Year\" is a measure of what, and what is its value in kilometres?",
       "options": [
         "Speed | 300,000 km/s",
-        "Distance | 149,598,000 km",
+        "Distance | 149.6 million km",
         "Time | 300,000 seconds",
         "Distance | 9.461 × 10^12 km"
       ],
@@ -182,10 +181,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "In the formation of planets, what are \"planetesimals\"?",
       "options": [
-        "Small rounded bodies formed by cohesion of condensed matter around a gas core, which later accrete into planets",
-        "Comets orbiting outside the Kuiper belt",
-        "Fragments of exploded moons",
-        "Gaseous nebulae made of pure helium"
+        "Small rounded bodies accreting into planets",
+        "Icy comets orbiting outside the Kuiper belt",
+        "Rocky fragments of shattered natural moons",
+        "Dense gaseous nebulae of pure helium gas"
       ],
       "answer": 0,
       "explanation": "Condensed matter around a rotating gas core develops via cohesion into small rounded bodies called planetesimals, which collide and accrete under gravity to form planets.",
@@ -233,10 +232,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Core Fact",
       "text": "What is \"degassing\" in the evolution of Earth's atmosphere, and which gas was almost absent during this stage?",
       "options": [
-        "Escape of helium into space; Water vapour was absent",
-        "Outpouring of gases and water vapour from Earth's hot interior; free Oxygen was very little",
-        "Absorption of CO2 by oceans; Nitrogen was absent",
-        "Release of O2 by cyanobacteria; Methane was absent"
+        "Escape of light gases; water vapour was absent",
+        "Outpouring of interior gases; free O2 was minimal",
+        "Absorption of CO2 by oceans; nitrogen was absent",
+        "Release of O2 by algae; methane was absent"
       ],
       "answer": 1,
       "explanation": "Degassing is the outpouring of water vapour, N2, CO2, methane, and ammonia from Earth's cooling interior via volcanism—with very little free oxygen.",
@@ -284,10 +283,10 @@ window.BPSC_CHAPTERS.push({
       "badge": "Conceptual",
       "text": "During Stage 2 of atmospheric evolution, what caused the massive rainfall that filled Earth's depressions to create the oceans?",
       "options": [
-        "Comet impacts alone",
-        "Melting of polar ice caps",
-        "Condensation of volcanically released water vapour as Earth cooled, aided by CO2 dissolving in rainwater to lower temperatures further",
-        "Photosynthesis by blue-green algae"
+        "Repeated impacts of water-rich icy comets",
+        "Rapid melting of Earth's early polar ice caps",
+        "Cooling and condensation of volcanic water vapour",
+        "Oxygen release by early blue-green algae"
       ],
       "answer": 2,
       "explanation": "As Earth cooled, water vapour from degassing condensed; atmospheric CO2 dissolved in rainwater, further lowering temperatures, causing more condensation and torrential rain that formed oceans within 500 million years.",
