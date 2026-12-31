@@ -292,13 +292,14 @@
         <div class="brand-icon">G</div>
         <div>
           <div class="brand-title">BPSC 72nd Geography</div>
-          <div class="brand-sub">NCERT Class XI (Physical &amp; India) · SRS &amp; Exam Hub · v7</div>
+          <div class="brand-sub">NCERT Class XI (Physical &amp; India) · SRS &amp; Exam Hub · v8</div>
         </div>
       </div>
       <div class="row">
         <button id="btn-nav-home" type="button" class="btn hidden">← Hub</button>
         <button id="btn-nav-analytics" type="button" class="btn">📊 Analytics</button>
         <button id="btn-nav-hooks" type="button" class="btn">Hooks</button>
+        <button id="btn-nav-user" type="button" class="btn">👤 Set User</button>
         <button id="btn-nav-backup" type="button" class="btn">Backup</button>
         <button id="btn-theme" type="button" class="btn" title="Toggle Dark Mode">🌙</button>
       </div>
@@ -435,6 +436,7 @@
         <div class="nav-footer">
           <button id="btn-prev" type="button" class="btn" style="padding:10px 14px;">← Prev</button>
           <span id="auto-next-hint" style="font-size:12px;font-weight:600;color:var(--muted);"></span>
+          <button id="btn-next" type="button" class="btn btn-dark" style="padding:10px 18px;">Next →</button>
         </div>
       </article>
     </section>
@@ -576,6 +578,27 @@
       </div>
     </div>
 
+        <!-- USERNAME CLOUD SYNC MODAL -->
+    <div id="user-modal" class="modal-backdrop hidden">
+      <div class="modal-box">
+        <div class="between" style="margin-bottom:8px;">
+          <h3 style="font-size:15px;font-weight:800;">👤 Username Cloud Sync (No Login)</h3>
+          <button id="btn-close-user" type="button" class="btn" style="padding:4px 10px;">✕</button>
+        </div>
+        <p style="font-size:12px;color:var(--muted);margin-bottom:10px;">Pick a username (2–24 letters/numbers, e.g. <strong>abhishek</strong>). No password needed — your progress auto-syncs across phone, tablet, and laptop.</p>
+        <input id="user-handle-input" type="text" class="search-input" style="margin-bottom:8px;" placeholder="Enter username (e.g. abhishek)" autocomplete="off" autocapitalize="none" spellcheck="false" />
+        <div id="user-sync-status" style="font-size:12px;font-weight:600;color:var(--muted);margin-bottom:10px;">Not set — progress saved locally on this device only.</div>
+        <div class="row" style="margin-bottom:10px;">
+          <button id="btn-save-user" type="button" class="btn btn-primary" style="flex:1;">Use Username &amp; Sync</button>
+          <button id="btn-sync-now" type="button" class="btn">Sync Now</button>
+        </div>
+        <div class="row" style="padding-top:10px;border-top:1px solid var(--border-soft);">
+          <button id="btn-copy-user-link" type="button" class="btn" style="flex:1;">🔗 Copy Direct Link (?u=...)</button>
+          <button id="btn-clear-user" type="button" class="btn">Switch / Clear</button>
+        </div>
+      </div>
+    </div>
+
     <!-- BACKUP / RESTORE MODAL -->
     <div id="backup-modal" class="modal-backdrop hidden">
       <div class="modal-box">
@@ -600,29 +623,29 @@
   </div>
 
   <!-- Load NCERT Class XI Geography Chapter Data Files -->
-  <script src="data/fpg_ch01_discipline.js?v=7"></script>
-  <script src="data/fpg_ch02_earth_origin.js?v=7"></script>
-  <script src="data/fpg_ch03_interior.js?v=7"></script>
-  <script src="data/fpg_ch04_oceans_continents.js?v=7"></script>
-  <script src="data/fpg_ch05_geomorphic.js?v=7"></script>
-  <script src="data/fpg_ch06_landforms.js?v=7"></script>
-  <script src="data/fpg_ch07_atmosphere.js?v=7"></script>
-  <script src="data/fpg_ch08_solar_heat.js?v=7"></script>
-  <script src="data/fpg_ch09_circulation.js?v=7"></script>
-  <script src="data/fpg_ch10_water_atm.js?v=7"></script>
-  <script src="data/fpg_ch11_world_climate.js?v=7"></script>
-  <script src="data/fpg_ch12_oceans.js?v=7"></script>
-  <script src="data/fpg_ch13_ocean_movements.js?v=7"></script>
-  <script src="data/fpg_ch14_biodiversity.js?v=7"></script>
-  <script src="data/ipe_ch01_location.js?v=7"></script>
-  <script src="data/ipe_ch02_physiography.js?v=7"></script>
-  <script src="data/ipe_ch03_drainage.js?v=7"></script>
-  <script src="data/ipe_ch04_climate.js?v=7"></script>
-  <script src="data/ipe_ch05_vegetation.js?v=7"></script>
-  <script src="data/ipe_ch06_hazards.js?v=7"></script>
-  <script src="data/pyq_ch21_upsc_statement_traps.js?v=7"></script>
-  <script src="data/pyq_ch22_india_mapping_lakes_soils.js?v=7"></script>
-  <script src="data/pyq_ch23_bihar_special_geo.js?v=7"></script>
+  <script src="data/fpg_ch01_discipline.js?v=8"></script>
+  <script src="data/fpg_ch02_earth_origin.js?v=8"></script>
+  <script src="data/fpg_ch03_interior.js?v=8"></script>
+  <script src="data/fpg_ch04_oceans_continents.js?v=8"></script>
+  <script src="data/fpg_ch05_geomorphic.js?v=8"></script>
+  <script src="data/fpg_ch06_landforms.js?v=8"></script>
+  <script src="data/fpg_ch07_atmosphere.js?v=8"></script>
+  <script src="data/fpg_ch08_solar_heat.js?v=8"></script>
+  <script src="data/fpg_ch09_circulation.js?v=8"></script>
+  <script src="data/fpg_ch10_water_atm.js?v=8"></script>
+  <script src="data/fpg_ch11_world_climate.js?v=8"></script>
+  <script src="data/fpg_ch12_oceans.js?v=8"></script>
+  <script src="data/fpg_ch13_ocean_movements.js?v=8"></script>
+  <script src="data/fpg_ch14_biodiversity.js?v=8"></script>
+  <script src="data/ipe_ch01_location.js?v=8"></script>
+  <script src="data/ipe_ch02_physiography.js?v=8"></script>
+  <script src="data/ipe_ch03_drainage.js?v=8"></script>
+  <script src="data/ipe_ch04_climate.js?v=8"></script>
+  <script src="data/ipe_ch05_vegetation.js?v=8"></script>
+  <script src="data/ipe_ch06_hazards.js?v=8"></script>
+  <script src="data/pyq_ch21_upsc_statement_traps.js?v=8"></script>
+  <script src="data/pyq_ch22_india_mapping_lakes_soils.js?v=8"></script>
+  <script src="data/pyq_ch23_bihar_special_geo.js?v=8"></script>
 
   <script>
     const CHAPTERS = window.BPSC_CHAPTERS || [];
@@ -693,6 +716,7 @@
 
     function saveStore() {
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (e) {}
+      if (typeof scheduleCloudSync === 'function') scheduleCloudSync();
     }
 
     function applyTheme() {
@@ -1075,6 +1099,8 @@
       } else { fb.classList.add('hidden'); }
 
       document.getElementById('btn-prev').disabled = session.idx === 0;
+      const nextBtn = document.getElementById('btn-next');
+      if (nextBtn) nextBtn.textContent = session.idx === qs.length - 1 ? 'Finish & Review →' : 'Next →';
     }
 
     function handleAnswer(q, optIdx) {
@@ -1515,6 +1541,7 @@
       else store.flagged.push(q.id);
       saveStore(); renderQuiz();
     });
+    document.getElementById('btn-next').addEventListener('click', () => advanceNext());
     document.getElementById('btn-prev').addEventListener('click', () => {
       clearAutoAdvance();
       if (session.idx > 0) { session.idx--; session.qSec = 0; session.pendingConf = 'sure'; renderQuiz(); }
@@ -1627,12 +1654,252 @@
         swReloading = true;
         location.reload();
       });
-      navigator.serviceWorker.register('./sw.js?v=7').then((reg) => {
+      navigator.serviceWorker.register('./sw.js?v=8').then((reg) => {
         reg.update().catch(() => {});
       }).catch(() => {});
     }
 
+
+    // === USERNAME-BASED CLOUD SYNC (Cloudflare KV, Zero Login) ===
+    const USER_STORAGE_KEY = 'bpsc72_username';
+    const USER_RE = /^[a-z0-9_-]{2,24}$/;
+    let cloudState = { user: '', status: 'idle', timer: null, lastSynced: 0, configured: true };
+
+    function normalizeHandle(raw) {
+      const u = String(raw || '').trim().toLowerCase();
+      return USER_RE.test(u) ? u : '';
+    }
+
+    function updateUserUI(msg) {
+      const btn = document.getElementById('btn-nav-user');
+      const statusEl = document.getElementById('user-sync-status');
+      const inputEl = document.getElementById('user-handle-input');
+      if (btn) {
+        if (!cloudState.user) {
+          btn.textContent = '👤 Set User';
+          btn.className = 'btn';
+        } else {
+          const icon = cloudState.status === 'syncing' ? '↻' : (cloudState.status === 'ok' ? '✓' : (cloudState.status === 'unconfigured' || cloudState.status === 'error' ? '⚠' : ''));
+          btn.textContent = `👤 ${cloudState.user}${icon ? ' · ' + icon : ''}`;
+          btn.className = cloudState.status === 'ok' ? 'btn btn-indigo-on' : 'btn';
+        }
+      }
+      if (inputEl && document.activeElement !== inputEl && cloudState.user) {
+        inputEl.value = cloudState.user;
+      }
+      if (statusEl) {
+        if (msg) statusEl.textContent = msg;
+        else if (!cloudState.user) statusEl.textContent = 'Not set — progress saved locally on this device only.';
+        else if (cloudState.status === 'syncing') statusEl.textContent = `Syncing "${cloudState.user}" with cloud…`;
+        else if (cloudState.status === 'ok') statusEl.textContent = `Synced "${cloudState.user}" across devices ✓`;
+        else if (cloudState.status === 'unconfigured') statusEl.textContent = 'Local only — bind QUIZ_KV namespace in Cloudflare Worker Settings.';
+        else if (cloudState.status === 'error') statusEl.textContent = 'Offline / sync paused — saved locally, will retry automatically.';
+      }
+    }
+
+    function mergeRemoteIntoLocal(remote) {
+      if (!remote || typeof remote !== 'object') return false;
+      let changed = false;
+      const rAns = remote.answers || {};
+      const rSrs = remote.srs || {};
+      const rConf = remote.confidence || {};
+      const rTime = remote.qTime || {};
+      const rFirst = remote.firstAttempted || {};
+
+      Object.keys(rAns).forEach(id => {
+        const localDue = (store.srs[id] && store.srs[id].nextDue) || 0;
+        const remDue = (rSrs[id] && rSrs[id].nextDue) || 0;
+        if (store.answers[id] === undefined || remDue > localDue) {
+          store.answers[id] = rAns[id];
+          if (rConf[id] !== undefined) store.confidence[id] = rConf[id];
+          changed = true;
+        }
+      });
+      Object.keys(rSrs).forEach(id => {
+        const localDue = (store.srs[id] && store.srs[id].nextDue) || 0;
+        if (!store.srs[id] || (rSrs[id] && rSrs[id].nextDue > localDue)) {
+          store.srs[id] = rSrs[id];
+          changed = true;
+        }
+      });
+      Object.keys(rTime).forEach(id => {
+        if ((rTime[id] || 0) > (store.qTime[id] || 0)) { store.qTime[id] = rTime[id]; changed = true; }
+      });
+      if (store.firstAttempted) {
+        Object.keys(rFirst).forEach(id => {
+          if (!store.firstAttempted[id] || String(rFirst[id]) < String(store.firstAttempted[id])) {
+            store.firstAttempted[id] = rFirst[id];
+            changed = true;
+          }
+        });
+      }
+      if (Array.isArray(remote.flagged)) {
+        const mergedFlags = Array.from(new Set([...(store.flagged || []), ...remote.flagged]));
+        if (mergedFlags.length !== (store.flagged || []).length) { store.flagged = mergedFlags; changed = true; }
+      }
+      return changed;
+    }
+
+    async function pullCloudProgress(silent = false) {
+      if (!cloudState.user) return;
+      cloudState.status = 'syncing';
+      updateUserUI();
+      try {
+        const res = await fetch('/api/progress?user=' + encodeURIComponent(cloudState.user), { cache: 'no-store' });
+        if (res.status === 503) {
+          cloudState.status = 'unconfigured';
+          updateUserUI();
+          return;
+        }
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const payload = await res.json();
+        if (payload.found && payload.data) {
+          const changed = mergeRemoteIntoLocal(payload.data);
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (e) {}
+          if (changed && typeof render === 'function') render();
+        }
+        // Push local merged state back so new device + old device stay in sync
+        await pushCloudProgress(false);
+        cloudState.status = 'ok';
+        cloudState.lastSynced = Date.now();
+        updateUserUI();
+        if (!silent) showToast(`Synced as "${cloudState.user}" ✓`);
+      } catch (e) {
+        cloudState.status = 'error';
+        updateUserUI();
+      }
+    }
+
+    async function pushCloudProgress(replace = false) {
+      if (!cloudState.user) return;
+      try {
+        const body = replace ? { ...store, replace: true } : store;
+        const res = await fetch('/api/progress?user=' + encodeURIComponent(cloudState.user), {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(body)
+        });
+        if (res.status === 503) { cloudState.status = 'unconfigured'; updateUserUI(); return; }
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        cloudState.status = 'ok';
+        cloudState.lastSynced = Date.now();
+        updateUserUI();
+      } catch (e) {
+        cloudState.status = 'error';
+        updateUserUI();
+      }
+    }
+
+    function scheduleCloudSync() {
+      if (!cloudState.user) return;
+      clearTimeout(cloudState.timer);
+      cloudState.status = 'syncing';
+      updateUserUI();
+      cloudState.timer = setTimeout(() => { pushCloudProgress(false); }, 1500);
+    }
+
+    function activateUsername(raw, updateUrl = true) {
+      const u = normalizeHandle(raw);
+      if (!u) {
+        showToast('Use 2–24 letters, numbers, _ or - (e.g. abhishek)');
+        return false;
+      }
+      cloudState.user = u;
+      try { localStorage.setItem(USER_STORAGE_KEY, u); } catch (e) {}
+      if (updateUrl && window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.set('u', u);
+        window.history.replaceState({}, '', url.toString());
+      }
+      updateUserUI();
+      pullCloudProgress(false);
+      return true;
+    }
+
+    function initUsernameSync() {
+      const params = new URLSearchParams(window.location.search);
+      const fromUrl = normalizeHandle(params.get('u') || params.get('user'));
+      let saved = '';
+      try { saved = normalizeHandle(localStorage.getItem(USER_STORAGE_KEY)); } catch (e) {}
+      const active = fromUrl || saved;
+      if (active) {
+        cloudState.user = active;
+        try { localStorage.setItem(USER_STORAGE_KEY, active); } catch (e) {}
+        if (!fromUrl && window.history && window.history.replaceState) {
+          const url = new URL(window.location.href);
+          url.searchParams.set('u', active);
+          window.history.replaceState({}, '', url.toString());
+        }
+        updateUserUI();
+        pullCloudProgress(true);
+      } else {
+        updateUserUI();
+      }
+
+      const openBtn = document.getElementById('btn-nav-user');
+      const modal = document.getElementById('user-modal');
+      if (openBtn && modal) {
+        openBtn.addEventListener('click', () => {
+          document.getElementById('user-handle-input').value = cloudState.user || '';
+          updateUserUI();
+          modal.classList.remove('hidden');
+          setTimeout(() => document.getElementById('user-handle-input').focus(), 50);
+        });
+        document.getElementById('btn-close-user').addEventListener('click', () => modal.classList.add('hidden'));
+        modal.addEventListener('click', (e) => { if (e.target === modal) modal.classList.add('hidden'); });
+        document.getElementById('btn-save-user').addEventListener('click', () => {
+          if (activateUsername(document.getElementById('user-handle-input').value, true)) {
+            modal.classList.add('hidden');
+          }
+        });
+        document.getElementById('user-handle-input').addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') document.getElementById('btn-save-user').click();
+        });
+        document.getElementById('btn-sync-now').addEventListener('click', () => {
+          if (!cloudState.user) {
+            activateUsername(document.getElementById('user-handle-input').value, true);
+          } else {
+            pullCloudProgress(false);
+          }
+        });
+        document.getElementById('btn-copy-user-link').addEventListener('click', () => {
+          const u = normalizeHandle(document.getElementById('user-handle-input').value) || cloudState.user;
+          if (!u) { showToast('Enter a username first'); return; }
+          const url = new URL(window.location.href);
+          url.searchParams.set('u', u);
+          const link = url.toString();
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(link).then(() => showToast('Direct link copied!'));
+          } else {
+            showToast(link);
+          }
+        });
+        document.getElementById('btn-clear-user').addEventListener('click', () => {
+          cloudState.user = '';
+          cloudState.status = 'idle';
+          clearTimeout(cloudState.timer);
+          try { localStorage.removeItem(USER_STORAGE_KEY); } catch (e) {}
+          const url = new URL(window.location.href);
+          url.searchParams.delete('u');
+          url.searchParams.delete('user');
+          if (window.history && window.history.replaceState) window.history.replaceState({}, '', url.toString());
+          document.getElementById('user-handle-input').value = '';
+          updateUserUI();
+          showToast('Switched to local-only mode');
+        });
+      }
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'hidden' && cloudState.user && navigator.sendBeacon) {
+          clearTimeout(cloudState.timer);
+          const blob = new Blob([JSON.stringify(store)], { type: 'application/json' });
+          navigator.sendBeacon('/api/progress?user=' + encodeURIComponent(cloudState.user), blob);
+        }
+      });
+    }
+
     loadStore();
+    initUsernameSync();
     render();
   </script>
 </body>
