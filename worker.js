@@ -1,13 +1,21 @@
-const KEY_PREFIX = 'geo:';
+const DEFAULT_HUB = 'geo';
+const ALLOWED_HUBS = new Set(['ca', 'geo']);
 const USER_RE = /^[a-z0-9_-]{2,24}$/;
 const MAX_BODY_BYTES = 512 * 1024;
+
+const CORS_HEADERS = {
+  'Access-Control-Allow-Origin': '*',
+  'Access-Control-Allow-Methods': 'GET, PUT, POST, OPTIONS',
+  'Access-Control-Allow-Headers': 'Content-Type'
+};
 
 function jsonResponse(obj, status = 200) {
   return new Response(JSON.stringify(obj), {
     status,
     headers: {
       'Content-Type': 'application/json; charset=utf-8',
-      'Cache-Control': 'no-store'
+      'Cache-Control': 'no-store',
+      ...CORS_HEADERS
     }
   });
 }
@@ -15,6 +23,11 @@ function jsonResponse(obj, status = 200) {
 function normalizeUser(raw) {
   const u = String(raw || '').trim().toLowerCase();
   return USER_RE.test(u) ? u : null;
+}
+
+function normalizeHub(raw) {
+  const h = String(raw || '').trim().toLowerCase();
+  return ALLOWED_HUBS.has(h) ? h : DEFAULT_HUB;
 }
 
 function mergeProgress(existing, incoming) {
@@ -78,6 +91,9 @@ export default {
     const url = new URL(request.url);
 
     if (url.pathname === '/api/progress') {
+      if (request.method === 'OPTIONS') {
+        return new Response(null, { status: 204, headers: CORS_HEADERS });
+      }
       if (!env.QUIZ_KV) {
         return jsonResponse({ ok: false, configured: false, error: 'QUIZ_KV binding not configured yet' }, 503);
       }
@@ -85,11 +101,12 @@ export default {
       if (!user) {
         return jsonResponse({ ok: false, error: 'Username must be 2–24 chars (a-z, 0-9, _, -)' }, 400);
       }
-      const key = KEY_PREFIX + user;
+      const hub = normalizeHub(url.searchParams.get('hub'));
+      const key = `${hub}:${user}`;
 
       if (request.method === 'GET') {
         const data = await env.QUIZ_KV.get(key, 'json');
-        return jsonResponse({ ok: true, user, found: !!data, data: data || null });
+        return jsonResponse({ ok: true, user, hub, found: !!data, data: data || null });
       }
 
       if (request.method === 'PUT' || request.method === 'POST') {
@@ -104,7 +121,7 @@ export default {
         const existing = await env.QUIZ_KV.get(key, 'json');
         const merged = mergeProgress(existing, body);
         await env.QUIZ_KV.put(key, JSON.stringify(merged));
-        return jsonResponse({ ok: true, user, updatedAt: merged.updatedAt });
+        return jsonResponse({ ok: true, user, hub, updatedAt: merged.updatedAt });
       }
 
       return jsonResponse({ ok: false, error: 'Method not allowed' }, 405);

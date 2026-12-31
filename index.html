@@ -292,7 +292,7 @@
         <div class="brand-icon">G</div>
         <div>
           <div class="brand-title">BPSC 72nd Geography</div>
-          <div class="brand-sub">NCERT Class XI (Physical &amp; India) · SRS &amp; Exam Hub · v8</div>
+          <div class="brand-sub">NCERT Class XI (Physical &amp; India) · SRS &amp; Exam Hub · v9</div>
         </div>
       </div>
       <div class="row">
@@ -623,29 +623,29 @@
   </div>
 
   <!-- Load NCERT Class XI Geography Chapter Data Files -->
-  <script src="data/fpg_ch01_discipline.js?v=8"></script>
-  <script src="data/fpg_ch02_earth_origin.js?v=8"></script>
-  <script src="data/fpg_ch03_interior.js?v=8"></script>
-  <script src="data/fpg_ch04_oceans_continents.js?v=8"></script>
-  <script src="data/fpg_ch05_geomorphic.js?v=8"></script>
-  <script src="data/fpg_ch06_landforms.js?v=8"></script>
-  <script src="data/fpg_ch07_atmosphere.js?v=8"></script>
-  <script src="data/fpg_ch08_solar_heat.js?v=8"></script>
-  <script src="data/fpg_ch09_circulation.js?v=8"></script>
-  <script src="data/fpg_ch10_water_atm.js?v=8"></script>
-  <script src="data/fpg_ch11_world_climate.js?v=8"></script>
-  <script src="data/fpg_ch12_oceans.js?v=8"></script>
-  <script src="data/fpg_ch13_ocean_movements.js?v=8"></script>
-  <script src="data/fpg_ch14_biodiversity.js?v=8"></script>
-  <script src="data/ipe_ch01_location.js?v=8"></script>
-  <script src="data/ipe_ch02_physiography.js?v=8"></script>
-  <script src="data/ipe_ch03_drainage.js?v=8"></script>
-  <script src="data/ipe_ch04_climate.js?v=8"></script>
-  <script src="data/ipe_ch05_vegetation.js?v=8"></script>
-  <script src="data/ipe_ch06_hazards.js?v=8"></script>
-  <script src="data/pyq_ch21_upsc_statement_traps.js?v=8"></script>
-  <script src="data/pyq_ch22_india_mapping_lakes_soils.js?v=8"></script>
-  <script src="data/pyq_ch23_bihar_special_geo.js?v=8"></script>
+  <script src="data/fpg_ch01_discipline.js?v=9"></script>
+  <script src="data/fpg_ch02_earth_origin.js?v=9"></script>
+  <script src="data/fpg_ch03_interior.js?v=9"></script>
+  <script src="data/fpg_ch04_oceans_continents.js?v=9"></script>
+  <script src="data/fpg_ch05_geomorphic.js?v=9"></script>
+  <script src="data/fpg_ch06_landforms.js?v=9"></script>
+  <script src="data/fpg_ch07_atmosphere.js?v=9"></script>
+  <script src="data/fpg_ch08_solar_heat.js?v=9"></script>
+  <script src="data/fpg_ch09_circulation.js?v=9"></script>
+  <script src="data/fpg_ch10_water_atm.js?v=9"></script>
+  <script src="data/fpg_ch11_world_climate.js?v=9"></script>
+  <script src="data/fpg_ch12_oceans.js?v=9"></script>
+  <script src="data/fpg_ch13_ocean_movements.js?v=9"></script>
+  <script src="data/fpg_ch14_biodiversity.js?v=9"></script>
+  <script src="data/ipe_ch01_location.js?v=9"></script>
+  <script src="data/ipe_ch02_physiography.js?v=9"></script>
+  <script src="data/ipe_ch03_drainage.js?v=9"></script>
+  <script src="data/ipe_ch04_climate.js?v=9"></script>
+  <script src="data/ipe_ch05_vegetation.js?v=9"></script>
+  <script src="data/ipe_ch06_hazards.js?v=9"></script>
+  <script src="data/pyq_ch21_upsc_statement_traps.js?v=9"></script>
+  <script src="data/pyq_ch22_india_mapping_lakes_soils.js?v=9"></script>
+  <script src="data/pyq_ch23_bihar_special_geo.js?v=9"></script>
 
   <script>
     const CHAPTERS = window.BPSC_CHAPTERS || [];
@@ -1654,7 +1654,7 @@
         swReloading = true;
         location.reload();
       });
-      navigator.serviceWorker.register('./sw.js?v=8').then((reg) => {
+      navigator.serviceWorker.register('./sw.js?v=9').then((reg) => {
         reg.update().catch(() => {});
       }).catch(() => {});
     }
@@ -1662,6 +1662,11 @@
 
     // === USERNAME-BASED CLOUD SYNC (Cloudflare KV, Zero Login) ===
     const USER_STORAGE_KEY = 'bpsc72_username';
+    const CLOUD_HUB_ID = 'geo';
+    function getCloudApiUrl(u) {
+      const base = location.hostname.endsWith('.workers.dev') ? '' : ('https:' + '//' + 'bpsc-72-current-quiz.abhirx99.workers.dev');
+      return `${base}/api/progress?hub=${CLOUD_HUB_ID}&user=${encodeURIComponent(u)}`;
+    }
     const USER_RE = /^[a-z0-9_-]{2,24}$/;
     let cloudState = { user: '', status: 'idle', timer: null, lastSynced: 0, configured: true };
 
@@ -1745,7 +1750,7 @@
       cloudState.status = 'syncing';
       updateUserUI();
       try {
-        const res = await fetch('/api/progress?user=' + encodeURIComponent(cloudState.user), { cache: 'no-store' });
+        const res = await fetch(getCloudApiUrl(cloudState.user), { cache: 'no-store' });
         if (res.status === 503) {
           cloudState.status = 'unconfigured';
           updateUserUI();
@@ -1774,7 +1779,7 @@
       if (!cloudState.user) return;
       try {
         const body = replace ? { ...store, replace: true } : store;
-        const res = await fetch('/api/progress?user=' + encodeURIComponent(cloudState.user), {
+        const res = await fetch(getCloudApiUrl(cloudState.user), {
           method: 'PUT',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(body)
@@ -1893,7 +1898,7 @@
         if (document.visibilityState === 'hidden' && cloudState.user && navigator.sendBeacon) {
           clearTimeout(cloudState.timer);
           const blob = new Blob([JSON.stringify(store)], { type: 'application/json' });
-          navigator.sendBeacon('/api/progress?user=' + encodeURIComponent(cloudState.user), blob);
+          navigator.sendBeacon(getCloudApiUrl(cloudState.user), blob);
         }
       });
     }
