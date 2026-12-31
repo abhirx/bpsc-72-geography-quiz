@@ -6,5 +6,11 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS"
-  }
+  },
+  "kv_namespaces": [
+    {
+      "binding": "QUIZ_KV",
+      "id": "bae95fbc0ad541468757cde1c93daab5"
+    }
+  ]
 }
